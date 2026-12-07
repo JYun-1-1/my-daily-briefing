@@ -1,11 +1,11 @@
 const CACHE_PREFIX = `mdb:${new URL(self.registration.scope).pathname}:`;
-const SHELL_CACHE = `${CACHE_PREFIX}shell-v3`;
+const SHELL_CACHE = `${CACHE_PREFIX}shell-v4`;
 const DATA_CACHE = `${CACHE_PREFIX}data-v2`;
 const SHELL = [
   "./",
   "./index.html",
-  "./assets/styles.css",
-  "./assets/app.js",
+  "./assets/styles.css?v=4",
+  "./assets/app.js?v=4",
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-192.png",
@@ -15,9 +15,12 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (event) => {
+  // An update must populate the new shell from the deployment, not the browser HTTP cache.
+  const shell = SHELL.map(path => new Request(path, { cache: "reload" }));
+  const data = ["./data/briefing.json", "./data/status.json"].map(path => new Request(path, { cache: "reload" }));
   event.waitUntil(Promise.all([
-    caches.open(SHELL_CACHE).then((cache) => cache.addAll(SHELL)),
-    caches.open(DATA_CACHE).then((cache) => cache.addAll(["./data/briefing.json", "./data/status.json"])),
+    caches.open(SHELL_CACHE).then((cache) => cache.addAll(shell)),
+    caches.open(DATA_CACHE).then((cache) => cache.addAll(data)),
   ]).then(() => self.skipWaiting()));
 });
 

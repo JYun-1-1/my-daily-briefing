@@ -137,17 +137,20 @@ function openCdp(url) {
   };
 }
 
-async function waitForApp(send, timeoutMs = 10000) {
-  const deadline = Date.now() + timeoutMs;
+async function waitForApp(send, query, requireForecasts = true) {
+  const deadline = Date.now() + 15000;
   while (Date.now() < deadline) {
     const result = await send("Runtime.evaluate", {
-      expression: "document.readyState === 'complete' && document.querySelectorAll('#rate-cards .rate-card').length === 2",
+      expression: `location.search === ${JSON.stringify(`?qa=${query}`)}
+        && document.readyState === 'complete'
+        && document.querySelectorAll('#rate-cards .rate-card').length === 2
+        && (!${requireForecasts} || document.querySelectorAll('.rate-forecast').length === 2)`,
       returnByValue: true,
     });
     if (result.result.value) return;
     await sleep(100);
   }
-  throw new Error("App did not finish rendering");
+  throw new Error(`App did not finish rendering (?qa=${query})`);
 }
 
 const inspectLayout = `(() => {
@@ -178,7 +181,7 @@ const inspectLayout = `(() => {
 
 async function evaluate(send, expression) {
   const result = await send("Runtime.evaluate", {expression, returnByValue: true, awaitPromise: true});
-  if (result.exceptionDetails) throw new Error(result.result.description || "Page evaluation failed");
+  if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
   return result.result.value;
 }
 
@@ -200,7 +203,7 @@ try {
   let previousShell = [];
   if (process.env.BRIEFING_QA_PROFILE) {
     await cdp.send("Page.navigate", {url: `${targetUrl}?qa=upgrade`});
-    await waitForApp(cdp.send);
+    await waitForApp(cdp.send, "upgrade", false);
     previousShell = await evaluate(cdp.send, "caches.keys()");
     await evaluate(cdp.send, `(async () => {
       localStorage.clear();
@@ -208,7 +211,7 @@ try {
       await registration.update();
       for (let attempt = 0; attempt < 50; attempt++) {
         const keys = await caches.keys();
-        if (keys.some(key => key.endsWith('shell-v3')) && !keys.some(key => key.endsWith('shell-v2'))) return;
+        if (keys.some(key => key.endsWith('shell-v4')) && !keys.some(key => /shell-v[23]$/.test(key))) return;
         await new Promise(resolve => setTimeout(resolve, 150));
       }
       throw new Error('Updated service worker did not activate');
@@ -225,7 +228,7 @@ try {
       mobile: width <= 412,
     });
     await cdp.send("Page.navigate", { url: `${targetUrl}?qa=${width}` });
-    await waitForApp(cdp.send);
+    await waitForApp(cdp.send, width);
     const evaluated = await cdp.send("Runtime.evaluate", {
       expression: `(() => ({
         width: window.innerWidth,
@@ -281,7 +284,7 @@ try {
       for (const scenario of ["long", "offseason", "live"]) {
         await cdp.send("Network.setExtraHTTPHeaders", {headers: {"x-briefing-qa": scenario}});
         await cdp.send("Page.navigate", {url: `${targetUrl}?qa=${width}-${scenario}`});
-        await waitForApp(cdp.send);
+        await waitForApp(cdp.send, `${width}-${scenario}`);
         const problems = await evaluate(cdp.send, inspectLayout);
         const text = await evaluate(cdp.send, "document.querySelector('#game-cards').textContent");
         const expected = {
@@ -306,7 +309,7 @@ try {
     mobile: true,
   });
   await cdp.send("Page.navigate", { url: `${targetUrl}?qa=interactions` });
-  await waitForApp(cdp.send);
+  await waitForApp(cdp.send, "interactions");
   const interactions = await cdp.send("Runtime.evaluate", {
     expression: `(() => {
       document.querySelector('#economy-more').click();
@@ -348,7 +351,7 @@ try {
   ])`);
   await cdp.send("Network.emulateNetworkConditions", {offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0});
   await cdp.send("Page.navigate", {url: `${targetUrl}?qa=offline`});
-  await waitForApp(cdp.send);
+  await waitForApp(cdp.send, "offline");
   pwa.offline = await evaluate(cdp.send, "navigator.onLine === false && !document.querySelector('#network-banner').hidden");
   pwa.offlineForecasts = await evaluate(cdp.send, "document.querySelectorAll('.rate-forecast > .forecast-list a').length");
   pwa.previousShell = previousShell;
@@ -370,7 +373,7 @@ try {
     || !interactionResult.scheduleOpen
     || !interactionResult.markedRead || !interactionResult.hiddenRead || !interactionResult.resetRead
     || !pwa.cacheMatches || !pwa.offline || !pwa.offlineForecasts
-    || !pwa.caches.some(key => key.endsWith("shell-v3")) || pwa.caches.some(key => key.endsWith("shell-v2"))
+    || !pwa.caches.some(key => key.endsWith("shell-v4")) || pwa.caches.some(key => /shell-v[23]$/.test(key))
   ) {
     process.exitCode = 1;
   }
