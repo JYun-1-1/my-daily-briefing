@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:12:07Z",
-  "checked_at": "2026-12-07T07:12:07Z",
-  "version_id": "20261207T071207Z",
+  "generated_at": "2026-12-07T07:16:24Z",
+  "checked_at": "2026-12-07T07:16:24Z",
+  "version_id": "20261207T071624Z",
   "timezone": "Asia/Seoul",
   "economy": {
     "bok": {
@@ -301,7 +301,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.48
+        "rank": 59.47
       },
       {
         "id": "764e20053f6aa5f4e1cc",
@@ -317,7 +317,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.45
+        "rank": 59.44
       },
       {
         "id": "bc4f056b29ade35fc7bb",
@@ -333,7 +333,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.18
+        "rank": 59.17
       },
       {
         "id": "e87bb119772873816960",
@@ -349,7 +349,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.09
+        "rank": 59.08
       },
       {
         "id": "cf769caf414c5bec806c",
@@ -365,7 +365,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.98
+        "rank": 58.97
       },
       {
         "id": "a67703bad5c77b373d24",
@@ -381,7 +381,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.97
+        "rank": 58.96
       },
       {
         "id": "6927ded9218f7c79b50f",
@@ -397,7 +397,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.97
+        "rank": 58.96
       },
       {
         "id": "17d45de9234f5908588d",
@@ -445,7 +445,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.9
+        "rank": 58.89
       },
       {
         "id": "bcdb76881f3dfcc9b789",
@@ -461,7 +461,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.89
+        "rank": 58.88
       },
       {
         "id": "c37641976a3e85f76116",
@@ -477,7 +477,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.87
+        "rank": 58.86
       },
       {
         "id": "f77686d643d4a50cbcc6",
@@ -493,7 +493,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.82
+        "rank": 58.81
       },
       {
         "id": "7d59b91ed4b5d30d6586",
@@ -525,7 +525,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.75
+        "rank": 58.74
       },
       {
         "id": "5c01aec19d5228fdeccd",
@@ -557,7 +557,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.68
+        "rank": 58.67
       },
       {
         "id": "92328143709be6462f2a",
@@ -573,7 +573,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.58
+        "rank": 58.57
       },
       {
         "id": "1c30fc4d7faceeb7df9b",
@@ -621,7 +621,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.43
+        "rank": 58.42
       },
       {
         "id": "71b66b13b7150478f595",
@@ -637,7 +637,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.41
+        "rank": 58.4
       },
       {
         "id": "065bd1bd735454c022c5",
@@ -669,7 +669,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.4
+        "rank": 58.39
       },
       {
         "id": "b5152197bf01769fdc86",
@@ -685,7 +685,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.4
+        "rank": 58.39
       },
       {
         "id": "48386b6f941e701edc6c",
@@ -717,7 +717,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.38
+        "rank": 58.37
       },
       {
         "id": "e16d60360c262c1fc185",
@@ -733,7 +733,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.36
+        "rank": 58.35
       },
       {
         "id": "34fa1f080bf669a4b1c0",
@@ -749,7 +749,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 58.32
+        "rank": 58.31
       },
       {
         "id": "280c1a4f52b2de053019",
@@ -765,7 +765,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.3
+        "rank": 58.29
       }
     ],
     "texans": [
@@ -783,7 +783,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 47.88
+        "rank": 47.87
       },
       {
         "id": "f1c756c6b2c3dd9822fb",
@@ -847,7 +847,7 @@
         "official": true,
         "score": 34,
         "via_google_news": true,
-        "rank": 43.3
+        "rank": 43.29
       },
       {
         "id": "c0370249fc8c7d3a27eb",
@@ -895,7 +895,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.65
+        "rank": 41.64
       },
       {
         "id": "91c2dd5f1c7d4695df23",
@@ -943,7 +943,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.03
+        "rank": 41.02
       },
       {
         "id": "fd17889cf754a2b0f9b8",
@@ -975,7 +975,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.49
+        "rank": 40.48
       },
       {
         "id": "a77c123e0a93b3f798a7",
@@ -1039,7 +1039,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.94
+        "rank": 37.93
       },
       {
         "id": "3868640544cd8a8b9664",
@@ -1055,7 +1055,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.94
+        "rank": 37.93
       },
       {
         "id": "104b9f57323397934a4f",
@@ -1087,7 +1087,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.9
+        "rank": 37.89
       },
       {
         "id": "329778bafd2ff675264d",
@@ -1103,7 +1103,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.88
+        "rank": 37.87
       },
       {
         "id": "658f61da7af9f76f09de",
@@ -1119,7 +1119,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.86
+        "rank": 37.85
       },
       {
         "id": "4235ae14625e8631fc1b",
@@ -1135,7 +1135,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.86
+        "rank": 37.85
       },
       {
         "id": "c2b4c4e6173ef76e3d4c",
@@ -1151,7 +1151,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.86
+        "rank": 37.85
       },
       {
         "id": "d722058da19dd0a6fbc9",
@@ -1167,7 +1167,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.84
+        "rank": 37.83
       },
       {
         "id": "a5b07edd163566014e9e",
@@ -1183,7 +1183,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.83
+        "rank": 37.82
       },
       {
         "id": "050917db2a9e14ae457b",
@@ -1231,7 +1231,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.82
+        "rank": 37.81
       },
       {
         "id": "2a986bb70657c40de98c",
@@ -1287,70 +1287,70 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
-      "duration_ms": 1399,
+      "checked_at": "2026-12-07T07:16:24Z",
+      "duration_ms": 3280,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
-      "duration_ms": 2561,
+      "checked_at": "2026-12-07T07:16:24Z",
+      "duration_ms": 492,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
-      "duration_ms": 2134,
+      "checked_at": "2026-12-07T07:16:24Z",
+      "duration_ms": 279,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:12:07Z",
+      "checked_at": "2026-12-07T07:16:24Z",
       "item_count": 96,
       "message": null
     }
