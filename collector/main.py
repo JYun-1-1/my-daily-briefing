@@ -10,6 +10,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from .economy import fetch_bok, fetch_fed
+from .forecasts import collect_forecasts, same_article
 from .http import HttpClient, HttpConfig
 from .news import deduplicate_and_rank, fetch_feed
 from .texans import fetch_texans
@@ -115,6 +116,19 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
         else:
             news_result[section] = previous.get("news", {}).get(section, [])
 
+    economy = {"bok": bok, "fed": fed}
+    if settings := config.get("forecasts"):
+        forecasts = collect_forecasts(
+            client, settings, policy_sources, {"kr": bok, "us": fed},
+            previous_economy.get("forecasts", {}), now, statuses, LOGGER,
+        )
+        economy["forecasts"] = forecasts
+        featured = [item for group in forecasts.values() for item in group["items"][:group["initial_count"]]]
+        economy["forecast_news_duplicates"] = [
+            article["id"] for article in news_result["economy"]
+            if any(same_article(article, item) for item in featured)
+        ]
+
     checked_at = iso_utc(now)
     successful_sources = sum(1 for item in statuses if item["ok"])
     generated_at = checked_at if successful_sources else previous.get("generated_at")
@@ -125,7 +139,7 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
         "checked_at": checked_at,
         "version_id": version_id,
         "timezone": config["site"]["timezone"],
-        "economy": {"bok": bok, "fed": fed},
+        "economy": economy,
         "texans": texans,
         "news": news_result,
         "source_status": statuses,

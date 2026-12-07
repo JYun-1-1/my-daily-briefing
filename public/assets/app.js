@@ -102,10 +102,10 @@
     const root = $("#rate-cards");
     root.replaceChildren();
     const economy = state.data.economy || {};
-    root.append(rateCard(economy.bok, "bok"), rateCard(economy.fed, "fed"));
+    root.append(rateCard(economy.bok, "bok", economy.forecasts?.kr), rateCard(economy.fed, "fed", economy.forecasts?.us));
   }
 
-  function rateCard(data, kind) {
+  function rateCard(data, kind, forecasts) {
     const card = el("article", `rate-card ${kind}`);
     const header = el("div", "rate-card-header");
     const flag = el("img", "country-flag");
@@ -115,6 +115,7 @@
     card.append(header);
     if (!data) {
       card.append(el("p", "empty-state", "확인 가능한 데이터 없음"));
+      if (forecasts) card.append(forecastPanel(forecasts));
       return card;
     }
     const value = el("p", "rate-value", data.rate || "—");
@@ -122,13 +123,64 @@
     const facts = el("ul", "rate-facts");
     facts.append(
       fact("다음 결정일", data.next_decision_date ? formatDateOnly(data.next_decision_date) : "공식 일정 미발표"),
-      fact("결정일까지", ddayText(data.dday)),
-      fact("전망", data.outlook?.label || "확인 가능한 전망 데이터 없음")
+      fact("결정일까지", ddayText(data.dday))
     );
     const source = externalLink(data.source_url, "공식 출처 확인", "rate-source");
     card.append(value, decision, facts);
     if (source) card.append(source);
+    card.append(forecastPanel(forecasts, data.outlook));
     return card;
+  }
+
+  function forecastPanel(group, outlook) {
+    const section = el("section", "rate-forecast");
+    section.append(el("h4", "", "금리 전망"));
+    const structured = outlook?.type && outlook.type !== "unavailable" && outlook.label;
+    if (structured) {
+      const labels = {market: "시장 내재", survey: "전문가 설문", official: "중앙은행 공식 전망"};
+      const label = [labels[outlook.type], outlook.label].filter(Boolean).join(" · ");
+      section.append(externalLink(outlook.source_url, label, "forecast-target") || el("p", "forecast-target", label));
+    }
+    const items = group?.items || [];
+    if (!items.length) {
+      if (!structured) section.append(el("p", "forecast-empty", "최근 확인된 금리 전망 기사 없음"));
+      return section;
+    }
+    const count = group.initial_count ?? 2;
+    section.append(forecastList(items.slice(0, count)));
+    if (items.length > count) {
+      const more = el("details", "forecast-more");
+      more.append(el("summary", "", "금리 전망 더 보기"), forecastList(items.slice(count)));
+      section.append(more);
+    }
+    return section;
+  }
+
+  function forecastList(items) {
+    const kinds = {survey: "설문", official: "공식 전망", institution: "기관 전망", interview: "인터뷰", analysis: "분석"};
+    const list = el("ul", "forecast-list");
+    for (const item of items) {
+      const article = el("li");
+      const link = externalLink(item.url, item.title);
+      if (!link) continue;
+      const publication = el("time", "", item.publication_date.replaceAll("-", "."));
+      publication.dateTime = item.publication_date;
+      const meta = el("p", "forecast-meta");
+      meta.append(el("span", "", item.source), publication);
+      if (item.via_google_news) meta.append(el("span", "", "Google News 경유"));
+      const meeting = item.meeting_date?.replaceAll("-", ".");
+      const timing = item.scope === "next"
+        ? `다음 회의 · ${meeting}`
+        : item.target_label || meeting || "일반 금리 전망";
+      const freshness = item.stale ? "이전 수집 자료" : item.older ? "이전 기사" : null;
+      article.append(
+        link,
+        meta,
+        el("p", "forecast-target", [kinds[item.kind], timing, freshness].filter(Boolean).join(" · ")),
+      );
+      list.append(article);
+    }
+    return list;
   }
 
   function fact(label, value) {
@@ -240,7 +292,9 @@
 
   function renderNewsSection(section, root, countNode, moreButton) {
     const allItems = state.data.news?.[section] || [];
+    const forecastDuplicates = new Set(section === "economy" ? state.data.economy?.forecast_news_duplicates : []);
     const filtered = allItems.filter((item) => {
+      if (!state.bookmarksOnly && !state.bookmarks.has(item.id) && forecastDuplicates.has(item.id)) return false;
       if (state.hideRead && state.read.has(item.id)) return false;
       if (state.bookmarksOnly && !state.bookmarks.has(item.id)) return false;
       return true;

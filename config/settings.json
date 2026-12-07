@@ -10,6 +10,37 @@
     "retention_days": 30,
     "title_similarity_threshold": 0.91
   },
+  "forecasts": {
+    "recent_days": 14,
+    "retention_days": 30,
+    "kr": {
+      "initial_count": 2,
+      "max_count": 8,
+      "publishers": ["einfomax.co.kr", "yna.co.kr", "hankyung.com", "mk.co.kr", "sedaily.com", "asiae.co.kr", "chosun.com", "edaily.co.kr", "newsis.com", "ajunews.com", "ajupress.com", "joongang.co.kr", "hani.co.kr", "fnnews.com", "heraldcorp.com", "khan.co.kr", "donga.com", "mt.co.kr", "thebell.co.kr"],
+      "feeds": [
+        {"id": "forecast-kr-infomax", "name": "연합인포맥스", "type": "rss", "url": "https://news.einfomax.co.kr/rss/S1N16.xml", "timezone": "Asia/Seoul"},
+        {"id": "forecast-kr-polls", "name": "Google News", "type": "google_news", "locale": "ko", "country": "KR", "query": "(금통위 OR 한국은행 OR 한은) (\"전문가 설문\" OR POLL OR 컨센서스 OR \"조건부 금리전망\") when:30d"},
+        {"id": "forecast-kr-analysis", "name": "Google News", "type": "google_news", "locale": "ko", "country": "KR", "query": "(한국은행 OR 한은 OR 금통위 OR 기준금리) (\"금리 전망\" OR \"인하 전망\" OR \"인상 전망\" OR \"동결 전망\" OR \"최종금리\" OR \"내년 기준금리\") when:30d"}
+      ],
+      "references": [
+        {"title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"", "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327", "source": "연합인포맥스", "published_at": "2026-12-07T12:20:00+09:00", "kind": "institution", "target_label": "2027년"},
+        {"title": "[금통위 리뷰] 다올證 \"내년 1분기 추가 인상…최종금리 3.50% 전망 유지\"", "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446851", "source": "연합인포맥스", "published_at": "2026-11-26T19:28:00+09:00", "kind": "institution", "target_label": "2027년 1분기"}
+      ]
+    },
+    "us": {
+      "initial_count": 2,
+      "max_count": 8,
+      "publishers": ["reuters.com", "cnbc.com", "bloomberg.com", "wsj.com", "ft.com", "apnews.com", "investing.com", "marketwatch.com", "morningstar.com", "kiplinger.com", "abnamro.com", "ing.com", "usbank.com", "pnc.com", "cmegroup.com", "finance.yahoo.com"],
+      "feeds": [
+        {"id": "forecast-us-polls", "name": "Google News", "type": "google_news", "locale": "en", "country": "US", "query": "(Fed OR FOMC) (\"Reuters poll\" OR \"economists poll\" OR \"economists expect\" OR consensus) when:30d"},
+        {"id": "forecast-us-analysis", "name": "Google News", "type": "google_news", "locale": "en", "country": "US", "query": "(Fed OR FOMC OR \"Federal Reserve\") (\"rate forecast\" OR \"rate outlook\" OR \"dot plot\" OR \"rate expectations\" OR \"rate cut forecast\" OR \"rate hike\" OR \"hold rates\" OR FedWatch) when:30d"}
+      ],
+      "references": [
+        {"title": "Fed to raise interest rates this month and again early next year", "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281", "source": "Reuters · Investing.com", "published_at": "2026-12-02T07:22:00-05:00", "kind": "survey", "meeting_date": "2026-12-09"},
+        {"title": "FOMC Preview - December's hike should be the last", "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last", "source": "ABN AMRO", "published_at": "2026-12-02T13:30:00+01:00", "kind": "institution", "meeting_date": "2026-12-09"}
+      ]
+    }
+  },
   "http": {
     "timeout_seconds": 20,
     "retries": 2,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:16:24Z",
-  "checked_at": "2026-12-07T07:16:24Z",
-  "version_id": "20261207T071624Z",
+  "generated_at": "2026-12-07T07:31:46Z",
+  "checked_at": "2026-12-07T07:31:46Z",
+  "version_id": "20261207T073146Z",
   "timezone": "Asia/Seoul",
   "economy": {
     "bok": {
@@ -208,7 +208,268 @@
           "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       ]
-    }
+    },
+    "forecasts": {
+      "kr": {
+        "initial_count": 2,
+        "items": [
+          {
+            "title": "통화정책방향 관련 총재 기자간담회 (2026.11)",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000169/view.do?nttId=11067131&menuNo=201295&programType=multiCont",
+            "source": "한국은행 · 조건부 전망",
+            "published_at": "2026-11-25T15:00:00Z",
+            "source_id": "forecast-kr-official",
+            "target_label": "6개월 후 (2027년 5월)",
+            "id": "af92c0779cc514d2bbf8",
+            "kind": "official",
+            "scope": "official",
+            "publication_date": "2026-11-26",
+            "meeting_date": null,
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327",
+            "source": "연합인포맥스",
+            "published_at": "2026-12-07T12:20:00+09:00",
+            "source_id": "forecast-kr-verified-link",
+            "target_label": "2027년",
+            "id": "b99bca64985883630042",
+            "kind": "institution",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "[금통위 리뷰] 다올證 \"내년 1분기 추가 인상…최종금리 3.50% 전망 유지\"",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446851",
+            "source": "연합인포맥스",
+            "published_at": "2026-11-26T19:28:00+09:00",
+            "source_id": "forecast-kr-verified-link",
+            "target_label": "2027년 1분기",
+            "id": "e3623753f937a5b74678",
+            "kind": "institution",
+            "scope": "general",
+            "publication_date": "2026-11-26",
+            "meeting_date": null,
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "한은 '매파 점도표'에 추가 인상 무게…증권가 \"속도는 불확실\"(종합)",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRGlDM0VwQVMyN2VBTG9lYXRBalR0T1g3QjVpWlluQnZoZG8zR2sxRjE4dXEtZ0c2eVlKYjZLTWQwZzF5Y0dCQUlHaU1tenNKOHpUOWVVSG5KSDjSAWBBVV95cUxQWWNYSkJ5MWtvZS14WDlmT0ZQbndmTTRrSmVpV3NZV2p3eTh4dm9QbUd1TG5XcFRRTlc1YVhNSm1BNFNlYjBzaHlSaGF3LU03eFhaZV81SVd1VUpFb3o1V3Y?oc=5",
+            "source": "연합뉴스",
+            "published_at": "2026-11-26T06:39:21Z",
+            "source_id": "forecast-kr-polls",
+            "id": "5ab2e822f8ad41dbfae1",
+            "kind": "institution",
+            "scope": "general",
+            "publication_date": "2026-11-26",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "[경제 포커스] 한은 금통위원 “불확실성 커져 기준금리 전망 ‘점도표’는 양날의 검”",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjlJN19ULVE2LTlYM1A2UXo0SE5ZaTNScXN2TXlRZGs3V1dob1BJNVpUYUpKN2hMMTIxb0ZJdzdZaW9fVlRwSm5wdndmWnMyell2c2hDNEVBVXI3VDAzRl9laVVFWlR2TEIyQks3cGZSVmZHcjdNQUhuR2xxTzQyOVkwVzRRd9IBmgFBVV95cUxOYkpFZlpaeG50VGgzcmZZOU9USzctWktkRDV1dkFEVzFaTUFCSF9UV0VWTDd6aHFrZDhxbjdLNVVkc3BsbGRmUEh0SnpSTU10SHNVbzJhUzBqbnY4RE5NRzVIUWlwZEVkU19CUU9jY0FHMXBMRmFOTjJQNnYyN1FfZzBENUNKdUo4dlNnT0lQU093RWQzNTBJVk5n?oc=5",
+            "source": "Chosunbiz",
+            "published_at": "2026-12-07T06:11:15Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "b8517c8ebe035bd976bc",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "김진일 금통위원 “소수의견 두명, 전망 리스크·취약계층 우려”…최종금리엔 말 아껴",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZEtZVk5xRFE5SG9oUWFVeUNYQ1U5aXh6NjdOUjk4UXFsVXJuMmlBRW5YNm16ODZ1RVZGOEFqSzA1ZVFSbnBVTjc5a0pUNEZGWVhZTmZ3?oc=5",
+            "source": "헤럴드경제",
+            "published_at": "2026-12-07T06:10:59Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "05ebe6748f5148886e17",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "김진일 금통위원 \"점도표, 약속 아닌 조건부…불확실성 클수록 소통 강화해야\"",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1NBbk1nZ1lPX2VMcnFaelFSY2RSNFRYd1hSMGNZYk5DY21Lb3cxNFpuQy0ybEpQTm0yOVFSclpOYjFaX2plbjZLQlpxYmNlZzRyNXpYZ1QwU09iZnJJRHBPUXQycFVSdXFMaVRGNHFvcTBGbGlfN1I1amlUMWNfSg?oc=5",
+            "source": "이데일리",
+            "published_at": "2026-12-07T06:00:04Z",
+            "source_id": "forecast-kr-polls",
+            "id": "ec6f9a99b16bb2046b7e",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "김진일 금통위원 \"K-점도표, 높은 불확실성 속 양날의 검\"",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4X9IBeEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4Xw?oc=5",
+            "source": "뉴시스",
+            "published_at": "2026-12-07T06:00:00Z",
+            "source_id": "forecast-kr-polls",
+            "id": "dad5ef7e516ec1345c41",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          }
+        ]
+      },
+      "us": {
+        "initial_count": 2,
+        "items": [
+          {
+            "title": "Fed to raise interest rates this month and again early next year",
+            "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281",
+            "source": "Reuters · Investing.com",
+            "published_at": "2026-12-02T07:22:00-05:00",
+            "source_id": "forecast-us-verified-link",
+            "verified_meeting_date": "2026-12-09",
+            "id": "88697df89bf7ff2639e0",
+            "kind": "survey",
+            "scope": "next",
+            "publication_date": "2026-12-02",
+            "meeting_date": "2026-12-09",
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Summary of Economic Projections",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+            "source": "Federal Reserve",
+            "published_at": "2026-09-16T04:00:00Z",
+            "source_id": "forecast-us-official",
+            "target_label": "2026–2029년 말 · 장기",
+            "id": "840a10e40bc177d7c095",
+            "kind": "official",
+            "scope": "official",
+            "publication_date": "2026-09-16",
+            "meeting_date": null,
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "FOMC Preview - December's hike should be the last",
+            "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last",
+            "source": "ABN AMRO",
+            "published_at": "2026-12-02T13:30:00+01:00",
+            "source_id": "forecast-us-verified-link",
+            "verified_meeting_date": "2026-12-09",
+            "id": "e792c79815eedc5b4415",
+            "kind": "institution",
+            "scope": "next",
+            "publication_date": "2026-12-02",
+            "meeting_date": "2026-12-09",
+            "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5",
+            "source": "Yahoo Finance",
+            "published_at": "2026-12-03T18:07:02Z",
+            "source_id": "forecast-us-analysis",
+            "id": "62425fc37990fe098167",
+            "kind": "analysis",
+            "scope": "next",
+            "publication_date": "2026-12-03",
+            "meeting_date": "2026-12-09",
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Asia stocks subdued as AI concerns, Fed rate outlook weigh",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDExTU5RTVhHYnZjc0xFZVc4eE14bWxBd3J6VHFiRHgxaHd6eVppSXZYbk5UX1dGX25FSGJ0VzBaVFFVNEZPdnJCdjFuYjN4VEVweGNhRE1GekZvOUNrYUFGVXdVVWExSXF6V1ZiWUk1QmtlVnJhVURCWFVJcEJmWnhfc2pPVHp3VTJYRzNmTm9sbHEzcUxaZkZNQ1M?oc=5",
+            "source": "Yahoo Finance",
+            "published_at": "2026-12-07T03:55:00Z",
+            "source_id": "forecast-us-analysis",
+            "id": "d8e501eaf448f4e77b76",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-06",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Morning Call Sheet: AI growth concerns, Nvidia scrutiny and Fed rate outlook",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMW5ub0hOTTdzRlBBaFlPd095QlpUZU1faXRGVDhPWi1KYVdBd253bVp3cFprRzl3bjR3UkFxM1BTOGNRck14U3RKU2lGeHVrb2lXYzRMSjNkdEw4S3B3dnc4MXZVel9GSEFBOUJMMVRQb0xPRDJrdndULXh5cm1HbEg0eVZvTGpqQmpnV3JQOVBWeDBrcHFvZG5rdjQwRVk5cU5NVGNNZ1ZFVWFoZFI1dWdMTk1RQnJQ?oc=5",
+            "source": "CNBC",
+            "published_at": "2026-12-04T12:37:00Z",
+            "source_id": "forecast-us-analysis",
+            "id": "100792b06f46165097b0",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-04",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+            "source": "Reuters",
+            "published_at": "2026-12-04T10:02:00Z",
+            "source_id": "forecast-us-analysis",
+            "id": "d91ae90aa60654c9d424",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-04",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjNka25IcFQ0VG9fX0ZOMkhmVXdFbVNxSk9Ma09vNzA0VUx5dkpseVNySWxWNldGWmJzcF9HSFFHSzdBTXItV1Bqd09QaVc5dVU4akxvdW9xZnFDSElPak1sQmlKRlRkZGhaT2NkcDJwczJLOWNhQXZDd05ObjVEY2tqR1hOVnpJLWI0MTFDN0JZNk1GY0FJ?oc=5",
+            "source": "Yahoo Finance",
+            "published_at": "2026-12-04T09:50:07Z",
+            "source_id": "forecast-us-analysis",
+            "id": "f8bd696e76bbc209537e",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-04",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          }
+        ]
+      }
+    },
+    "forecast_news_duplicates": [
+      "c4e7a252f0987cc54a44"
+    ]
   },
   "texans": {
     "season": 2026,
@@ -269,7 +530,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.54
+        "rank": 59.51
       },
       {
         "id": "7f5fb2f2a4542355d4af",
@@ -285,7 +546,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.51
+        "rank": 59.49
       },
       {
         "id": "0a59875a32bbce877e23",
@@ -301,7 +562,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.47
+        "rank": 59.45
       },
       {
         "id": "764e20053f6aa5f4e1cc",
@@ -317,7 +578,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.44
+        "rank": 59.42
       },
       {
         "id": "bc4f056b29ade35fc7bb",
@@ -333,7 +594,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.17
+        "rank": 59.15
       },
       {
         "id": "e87bb119772873816960",
@@ -349,7 +610,23 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.08
+        "rank": 59.06
+      },
+      {
+        "id": "73705db4075489923bb0",
+        "title": "한국은행에서 열린 김진일 금융통회위원 기자간담회",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44cFN4MmxNM1FjU3VYMlhLRHdRcmdmZU52Zjc4Nm1veU1DcDB0Z1g4LVZScGFtNVFWaW9HX2FfamMwZGZobnVoeXluc2RPak1TaUVGb1RSTFRaU3pj?oc=5",
+        "source": "뉴스핌",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-07T07:27:00Z",
+        "summary": "한국은행에서 열린 김진일 금융통회위원 기자간담회 뉴스핌",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "via_google_news": true,
+        "rank": 58.99
       },
       {
         "id": "cf769caf414c5bec806c",
@@ -365,7 +642,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.97
+        "rank": 58.95
       },
       {
         "id": "a67703bad5c77b373d24",
@@ -381,7 +658,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.96
+        "rank": 58.94
       },
       {
         "id": "6927ded9218f7c79b50f",
@@ -397,7 +674,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.96
+        "rank": 58.94
       },
       {
         "id": "17d45de9234f5908588d",
@@ -413,7 +690,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.96
+        "rank": 58.93
       },
       {
         "id": "0ad4aa680c44b7810f02",
@@ -429,7 +706,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.94
+        "rank": 58.91
       },
       {
         "id": "5589706595d94da8a6a3",
@@ -445,7 +722,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.89
+        "rank": 58.87
       },
       {
         "id": "bcdb76881f3dfcc9b789",
@@ -461,7 +738,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.88
+        "rank": 58.86
       },
       {
         "id": "c37641976a3e85f76116",
@@ -477,7 +754,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.86
+        "rank": 58.84
       },
       {
         "id": "f77686d643d4a50cbcc6",
@@ -493,7 +770,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.81
+        "rank": 58.79
       },
       {
         "id": "7d59b91ed4b5d30d6586",
@@ -509,7 +786,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.79
+        "rank": 58.77
       },
       {
         "id": "2bf246c1e3848d8da0d8",
@@ -525,7 +802,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.74
+        "rank": 58.72
       },
       {
         "id": "5c01aec19d5228fdeccd",
@@ -541,7 +818,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.74
+        "rank": 58.71
       },
       {
         "id": "c4e7a252f0987cc54a44",
@@ -557,7 +834,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.67
+        "rank": 58.65
       },
       {
         "id": "92328143709be6462f2a",
@@ -573,7 +850,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.57
+        "rank": 58.55
       },
       {
         "id": "1c30fc4d7faceeb7df9b",
@@ -589,7 +866,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.48
+        "rank": 58.46
       },
       {
         "id": "548c33aa12724972abb0",
@@ -605,7 +882,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.46
+        "rank": 58.44
       },
       {
         "id": "95aa0d5bae61eb6ca182",
@@ -621,7 +898,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.42
+        "rank": 58.4
       },
       {
         "id": "71b66b13b7150478f595",
@@ -637,7 +914,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.4
+        "rank": 58.38
       },
       {
         "id": "065bd1bd735454c022c5",
@@ -653,7 +930,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.4
+        "rank": 58.38
       },
       {
         "id": "e5bae31b228ef9113f3d",
@@ -669,7 +946,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.39
+        "rank": 58.37
       },
       {
         "id": "b5152197bf01769fdc86",
@@ -685,7 +962,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.39
+        "rank": 58.37
       },
       {
         "id": "48386b6f941e701edc6c",
@@ -701,7 +978,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.39
+        "rank": 58.36
       },
       {
         "id": "28538cf62d0b25654697",
@@ -717,7 +994,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.37
+        "rank": 58.35
       },
       {
         "id": "e16d60360c262c1fc185",
@@ -733,7 +1010,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.35
+        "rank": 58.33
       },
       {
         "id": "34fa1f080bf669a4b1c0",
@@ -748,22 +1025,6 @@
         "category": "통화정책",
         "official": false,
         "score": 42,
-        "via_google_news": true,
-        "rank": 58.31
-      },
-      {
-        "id": "280c1a4f52b2de053019",
-        "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제히 하락",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ueDhUNF94cHBEMTh1STc5VGdXYVo0d3ctMkJUeXoyczVWR1dQOGI0aUtTRHlZWmJNOXBGY3hHQXVfVndhNlJ5QWhXNHQwd1ZaZThFUHdSSk9JTDF5YkFrclhMUVl5Rzg1a3fSAWZBVV95cUxNaGZfVjBJNXZrd08zdC1ORVpFQnFyUUh4TjhlX2RQUFA3NzNUM1NWNVBwYk94b0tQYnU2M3V4N0wwSVRxS25tb19Ba1RFZVhsQVM3dk84cDJjM1dvbmNEakZpOHplQ3c?oc=5",
-        "source": "SBS 뉴스",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-06T22:46:18Z",
-        "summary": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제히 하락 SBS 뉴스",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
         "via_google_news": true,
         "rank": 58.29
       }
@@ -783,7 +1044,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 47.87
+        "rank": 47.85
       },
       {
         "id": "f1c756c6b2c3dd9822fb",
@@ -799,7 +1060,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 47.15
+        "rank": 47.13
       },
       {
         "id": "c45397e4f95527909d2b",
@@ -815,7 +1076,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 46.95
+        "rank": 46.92
       },
       {
         "id": "58606cba2d64b0547c76",
@@ -831,7 +1092,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 44.91
+        "rank": 44.88
       },
       {
         "id": "eca2306eea70f5807764",
@@ -847,7 +1108,23 @@
         "official": true,
         "score": 34,
         "via_google_news": true,
-        "rank": 43.29
+        "rank": 43.27
+      },
+      {
+        "id": "d693ce3cd9217a8618f3",
+        "title": "Injury Roundup: Steelers Lose Backfield Piece In Win Over Texans",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0g4TVN3aDVRWm5WWGZOeklZWGRqQ3VQQWFtMjhucVQxa3N0NmpZbFA1akZob1NTMC1sbVpYWDhwT1l0MVpuYmxxQlZseTFqcGRGRldhUUtJdmhadGtPblZ2ZVlpNzd0VXQ3QkxabmN0NzZPdXYtTEJSRTZaVHZKMWctVUlxM2F5ZHJQeGpkVUN1b3QzWklXbjFjZUFrajg?oc=5",
+        "source": "Steelers Depot",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-07T07:10:24Z",
+        "summary": "Injury Roundup: Steelers Lose Backfield Piece In Win Over Texans Steelers Depot",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "via_google_news": true,
+        "rank": 41.97
       },
       {
         "id": "c0370249fc8c7d3a27eb",
@@ -863,23 +1140,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.88
-      },
-      {
-        "id": "d693ce3cd9217a8618f3",
-        "title": "Injury Roundup: Steelers Lose Backfield Piece In Win Over Texans",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0g4TVN3aDVRWm5WWGZOeklZWGRqQ3VQQWFtMjhucVQxa3N0NmpZbFA1akZob1NTMC1sbVpYWDhwT1l0MVpuYmxxQlZseTFqcGRGRldhUUtJdmhadGtPblZ2ZVlpNzd0VXQ3QkxabmN0NzZPdXYtTEJSRTZaVHZKMWctVUlxM2F5ZHJQeGpkVUN1b3QzWklXbjFjZUFrajg?oc=5",
-        "source": "Steelers Depot",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-07T04:30:00Z",
-        "summary": "Injury Roundup: Steelers Lose Backfield Piece In Win Over Texans Steelers Depot",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "via_google_news": true,
-        "rank": 41.77
+        "rank": 41.86
       },
       {
         "id": "50c31888c72dbfe546c3",
@@ -895,7 +1156,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.64
+        "rank": 41.62
       },
       {
         "id": "91c2dd5f1c7d4695df23",
@@ -911,7 +1172,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.44
+        "rank": 41.41
       },
       {
         "id": "98de1c127e09d9b885bc",
@@ -927,7 +1188,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.42
+        "rank": 41.4
       },
       {
         "id": "a1847e889e0558939de6",
@@ -943,7 +1204,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.02
+        "rank": 41.0
       },
       {
         "id": "fd17889cf754a2b0f9b8",
@@ -959,7 +1220,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.83
+        "rank": 40.81
       },
       {
         "id": "e070a5c368510a8090a0",
@@ -975,7 +1236,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.48
+        "rank": 40.46
       },
       {
         "id": "a77c123e0a93b3f798a7",
@@ -991,7 +1252,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 39.13
+        "rank": 39.11
       },
       {
         "id": "c307d06ba1f51fe75715",
@@ -1007,7 +1268,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 38.69
+        "rank": 38.67
       },
       {
         "id": "654488ea76b8b73039e4",
@@ -1023,7 +1284,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.95
+        "rank": 37.93
       },
       {
         "id": "1e2b4084bfce778b5002",
@@ -1039,7 +1300,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.93
+        "rank": 37.91
       },
       {
         "id": "3868640544cd8a8b9664",
@@ -1055,7 +1316,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.93
+        "rank": 37.91
       },
       {
         "id": "104b9f57323397934a4f",
@@ -1071,7 +1332,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.92
+        "rank": 37.9
       },
       {
         "id": "80514f756fae96dbdb44",
@@ -1087,7 +1348,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.89
+        "rank": 37.87
       },
       {
         "id": "329778bafd2ff675264d",
@@ -1103,7 +1364,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.87
+        "rank": 37.85
       },
       {
         "id": "658f61da7af9f76f09de",
@@ -1119,7 +1380,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.85
+        "rank": 37.83
       },
       {
         "id": "4235ae14625e8631fc1b",
@@ -1135,7 +1396,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.85
+        "rank": 37.83
       },
       {
         "id": "c2b4c4e6173ef76e3d4c",
@@ -1151,7 +1412,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.85
+        "rank": 37.83
       },
       {
         "id": "d722058da19dd0a6fbc9",
@@ -1167,7 +1428,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.83
+        "rank": 37.81
       },
       {
         "id": "a5b07edd163566014e9e",
@@ -1183,7 +1444,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.82
+        "rank": 37.8
       },
       {
         "id": "050917db2a9e14ae457b",
@@ -1199,7 +1460,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.82
+        "rank": 37.8
       },
       {
         "id": "37c16e7ae387048dd641",
@@ -1215,7 +1476,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.82
+        "rank": 37.8
       },
       {
         "id": "d0728feee551c8db404c",
@@ -1231,7 +1492,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.81
+        "rank": 37.79
       },
       {
         "id": "2a986bb70657c40de98c",
@@ -1247,7 +1508,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.79
+        "rank": 37.76
       },
       {
         "id": "97e406b6817990bbf766",
@@ -1263,7 +1524,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.78
+        "rank": 37.76
       },
       {
         "id": "f246e9c9d017d2e33ddd",
@@ -1279,7 +1540,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.78
+        "rank": 37.76
       }
     ]
   },
@@ -1287,71 +1548,120 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
-      "duration_ms": 3280,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "duration_ms": 2823,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
-      "duration_ms": 492,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "duration_ms": 2962,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
-      "duration_ms": 279,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "duration_ms": 1693,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:16:24Z",
+      "checked_at": "2026-12-07T07:31:46Z",
       "item_count": 96,
+      "message": null
+    },
+    {
+      "id": "forecast-kr-official",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 1,
+      "message": null
+    },
+    {
+      "id": "forecast-kr-infomax",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 20,
+      "message": null
+    },
+    {
+      "id": "forecast-kr-polls",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 22,
+      "message": null
+    },
+    {
+      "id": "forecast-kr-analysis",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 24,
+      "message": null
+    },
+    {
+      "id": "forecast-us-official",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 1,
+      "message": null
+    },
+    {
+      "id": "forecast-us-polls",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 25,
+      "message": null
+    },
+    {
+      "id": "forecast-us-analysis",
+      "ok": true,
+      "checked_at": "2026-12-07T07:31:46Z",
+      "item_count": 53,
       "message": null
     }
   ]

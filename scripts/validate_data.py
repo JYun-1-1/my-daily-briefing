@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -44,6 +44,29 @@ def validate() -> None:
     assert data.get("texans"), "Texans data missing"
     assert re.fullmatch(r"\d+(?:\.\d+)?%", data["economy"]["bok"]["rate"])
     assert re.fullmatch(r"\d+(?:\.\d+)?–\d+(?:\.\d+)?%", data["economy"]["fed"]["rate"])
+
+    if groups := data["economy"].get("forecasts"):
+        config = read(ROOT / "config/settings.json")["forecasts"]
+        assert set(groups) == {"kr", "us"}
+        for region, policy in (("kr", "bok"), ("us", "fed")):
+            group = groups[region]
+            assert group["initial_count"] == config[region]["initial_count"]
+            assert 1 <= group["initial_count"] <= config[region]["max_count"]
+            assert len(group["items"]) <= config[region]["max_count"]
+            assert len({article["id"] for article in group["items"]}) == len(group["items"])
+            for article in group["items"]:
+                assert article["title"] and article["source"] and article["url"]
+                assert_url(article["url"], f"{region} forecast")
+                date.fromisoformat(article["publication_date"])
+                assert article["scope"] in {"general", "next", "official"}
+                if article["scope"] == "next":
+                    assert article["meeting_date"]
+                    assert article["meeting_date"] == data["economy"][policy]["next_decision_date"]
+                if article["scope"] == "official":
+                    assert article["target_label"]
+        general_ids = {item["id"] for item in data["news"]["economy"]}
+        assert set(data["economy"]["forecast_news_duplicates"]) <= general_ids
+        print(f"validated forecasts: {len(groups['kr']['items'])} KR, {len(groups['us']['items'])} US")
 
     for section in ("economy", "texans"):
         ids = set()

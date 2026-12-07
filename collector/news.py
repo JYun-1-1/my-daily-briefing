@@ -4,6 +4,7 @@ from datetime import UTC, datetime, timedelta
 from urllib.parse import quote_plus
 
 import feedparser
+from zoneinfo import ZoneInfo
 
 from .http import HttpClient
 from .utils import (
@@ -73,13 +74,22 @@ def fetch_feed(client: HttpClient, source: dict, section: str) -> list[dict]:
             title, publisher = infer_source_from_title(raw_title, source["name"])
             publisher = clean_text(entry.get("source", {}).get("title"), 100) or publisher
         summary = clean_text(entry.get("summary") or entry.get("description"), 420)
-        published = parse_datetime(entry.get("published") or entry.get("updated"))
+        published_text = entry.get("published") or entry.get("updated")
+        published = parse_datetime(published_text)
+        if published and source.get("timezone"):
+            # This publisher emits local ISO datetimes without an offset.
+            try:
+                local = datetime.fromisoformat(published_text)
+            except ValueError:
+                local = None
+            if local and local.tzinfo is None:
+                published = local.replace(tzinfo=ZoneInfo(source["timezone"]))
         author = clean_text(entry.get("author"), 100) or None
         category = source.get("category", section)
         score = 0
         if section == "economy":
             category, score = classify_economy(f"{title} {summary}", category)
-        else:
+        elif section == "texans":
             lowered = f"{title} {summary}".casefold()
             if "houston texans" not in lowered and "texans" not in lowered:
                 continue
@@ -90,8 +100,9 @@ def fetch_feed(client: HttpClient, source: dict, section: str) -> list[dict]:
             {
                 "id": stable_id(raw_url, title),
                 "title": title,
-                "url": normalize_url(raw_url),
+                "url": raw_url if section == "forecast" else normalize_url(raw_url),
                 "source": publisher,
+                **({"publisher_url": entry.get("source", {}).get("href")} if section == "forecast" else {}),
                 "source_id": source["id"],
                 "author": author,
                 "published_at": iso_utc(published),

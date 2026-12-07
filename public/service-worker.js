@@ -1,5 +1,5 @@
 const CACHE_PREFIX = `mdb:${new URL(self.registration.scope).pathname}:`;
-const SHELL_CACHE = `${CACHE_PREFIX}shell-v2`;
+const SHELL_CACHE = `${CACHE_PREFIX}shell-v3`;
 const DATA_CACHE = `${CACHE_PREFIX}data-v2`;
 const SHELL = [
   "./",

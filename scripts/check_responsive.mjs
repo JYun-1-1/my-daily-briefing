@@ -20,7 +20,7 @@ const viewports = [360, 390, 412, 768, 1280];
 if (!chrome) throw new Error("Chrome 또는 Edge 실행 파일을 찾지 못했습니다.");
 
 mkdirSync(outputDir, { recursive: true });
-const profileDir = mkdtempSync(join(root, "work", "browser-qa-"));
+const profileDir = process.env.BRIEFING_QA_PROFILE || mkdtempSync(join(root, "work", "browser-qa-"));
 
 function fixture(payload, scenario) {
   const last = payload.texans.last_game || {};
@@ -197,6 +197,23 @@ try {
   await cdp.send("Page.enable");
   await cdp.send("Runtime.enable");
   await cdp.send("Network.enable");
+  let previousShell = [];
+  if (process.env.BRIEFING_QA_PROFILE) {
+    await cdp.send("Page.navigate", {url: `${targetUrl}?qa=upgrade`});
+    await waitForApp(cdp.send);
+    previousShell = await evaluate(cdp.send, "caches.keys()");
+    await evaluate(cdp.send, `(async () => {
+      localStorage.clear();
+      const registration = await navigator.serviceWorker.ready;
+      await registration.update();
+      for (let attempt = 0; attempt < 50; attempt++) {
+        const keys = await caches.keys();
+        if (keys.some(key => key.endsWith('shell-v3')) && !keys.some(key => key.endsWith('shell-v2'))) return;
+        await new Promise(resolve => setTimeout(resolve, 150));
+      }
+      throw new Error('Updated service worker did not activate');
+    })()`);
+  }
 
   const results = [];
   const fixtures = [];
@@ -225,7 +242,27 @@ try {
       }))()`,
       returnByValue: true,
     });
-    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout)});
+    const forecasts = await evaluate(cdp.send, `(async () => {
+      const {economy} = await (await fetch('./data/briefing.json')).json();
+      return [...document.querySelectorAll('.rate-card')].map((card, index) => {
+        const group = economy.forecasts[index ? 'us' : 'kr'];
+        const list = card.querySelector('.rate-forecast > .forecast-list');
+        const anchors = [...list.querySelectorAll('a')];
+        const summary = card.querySelector('.forecast-more summary');
+        const details = summary?.parentElement;
+        const visibleMatches = anchors.length === Math.min(group.initial_count, group.items.length)
+          && anchors.every((link, i) => link.href === new URL(group.items[i].url).href && link.textContent === group.items[i].title);
+        summary?.click();
+        const expandedMatches = group.items.length <= group.initial_count || Boolean(details?.open
+          && details.querySelectorAll('li').length === group.items.length - group.initial_count);
+        summary?.click();
+        const inside = [...card.querySelectorAll('.rate-forecast, .forecast-list a, .forecast-meta, .forecast-target')]
+          .every(node => node.scrollWidth <= node.clientWidth);
+        return {visible: anchors.length, visibleMatches, expandedMatches, inside};
+      });
+    })()`);
+    const texansTitle = await evaluate(cdp.send, "document.querySelector('#texans-title').textContent");
+    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout), forecasts, texansTitle});
     await cdp.send("Emulation.setScrollbarsHidden", {hidden: true});
     const {cssContentSize} = await cdp.send("Page.getLayoutMetrics");
     await capture(cdp.send, `briefing-${width}.png`, {x: 0, y: 0, width, height: cssContentSize.height, scale: 1});
@@ -304,7 +341,8 @@ try {
       }
       const status = await (await fetch('./data/status.json')).json();
       const cached = await caches.match('./data/status.json');
-      return {scope: registration.scope, version: status.version_id, cacheMatches: (await cached.json()).version_id === status.version_id};
+      return {scope: registration.scope, version: status.version_id, cacheMatches: (await cached.json()).version_id === status.version_id,
+        caches: await caches.keys()};
     }),
     new Promise((_, reject) => setTimeout(() => reject(new Error("Service worker not ready")), 15000))
   ])`);
@@ -312,6 +350,8 @@ try {
   await cdp.send("Page.navigate", {url: `${targetUrl}?qa=offline`});
   await waitForApp(cdp.send);
   pwa.offline = await evaluate(cdp.send, "navigator.onLine === false && !document.querySelector('#network-banner').hidden");
+  pwa.offlineForecasts = await evaluate(cdp.send, "document.querySelectorAll('.rate-forecast > .forecast-list a').length");
+  pwa.previousShell = previousShell;
 
   cdp.close();
   const report = { viewports: results, fixtures, interactions: interactions.result.value, pwa };
@@ -320,6 +360,7 @@ try {
   const interactionResult = interactions.result.value;
   if (
     results.some((item) => item.problems.length || item.rates !== 2 || item.gameCards !== 2 || !item.economyVisible || !item.texansVisible)
+    || results.some(item => item.texansTitle !== "Team Briefing" || item.forecasts.some(group => !group.visible || !group.visibleMatches || !group.expandedMatches || !group.inside))
     || fixtures.some(item => item.problems.length)
     || interactionResult.expandedEconomyCount <= 8
     || interactionResult.bookmarkFilterPressed !== "true"
@@ -328,7 +369,8 @@ try {
     || interactionResult.bookmarkStorageCount !== 1
     || !interactionResult.scheduleOpen
     || !interactionResult.markedRead || !interactionResult.hiddenRead || !interactionResult.resetRead
-    || !pwa.cacheMatches || !pwa.offline
+    || !pwa.cacheMatches || !pwa.offline || !pwa.offlineForecasts
+    || !pwa.caches.some(key => key.endsWith("shell-v3")) || pwa.caches.some(key => key.endsWith("shell-v2"))
   ) {
     process.exitCode = 1;
   }
