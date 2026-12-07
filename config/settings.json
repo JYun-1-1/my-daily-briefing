@@ -1,0 +1,106 @@
+{
+  "site": {
+    "name": "My Daily Briefing",
+    "timezone": "Asia/Seoul",
+    "language": "ko-KR"
+  },
+  "news": {
+    "initial_count": 8,
+    "max_count": 32,
+    "retention_days": 30,
+    "title_similarity_threshold": 0.91
+  },
+  "http": {
+    "timeout_seconds": 20,
+    "retries": 2,
+    "user_agent": "MyDailyBriefing/1.0 (+personal non-commercial news reader)"
+  },
+  "sources": {
+    "economy_news": [
+      {
+        "id": "bok-monetary",
+        "name": "한국은행 통화정책 보도자료",
+        "type": "rss",
+        "url": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690",
+        "category": "통화정책",
+        "official": true,
+        "enabled": true
+      },
+      {
+        "id": "bok-statistics",
+        "name": "한국은행 경제통계 보도자료",
+        "type": "rss",
+        "url": "https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264",
+        "category": "경제지표",
+        "official": true,
+        "enabled": true
+      },
+      {
+        "id": "fed-monetary",
+        "name": "Federal Reserve Monetary Policy",
+        "type": "rss",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "category": "통화정책",
+        "official": true,
+        "enabled": true
+      },
+      {
+        "id": "google-economy-ko",
+        "name": "Google News · 한국 경제",
+        "type": "google_news",
+        "query": "(한국은행 OR 기준금리 OR 금융통화위원회 OR 물가 OR 환율 OR 국채금리 OR 경제성장률)",
+        "locale": "ko",
+        "country": "KR",
+        "category": "경제",
+        "official": false,
+        "enabled": true
+      },
+      {
+        "id": "google-economy-us",
+        "name": "Google News · U.S. Economy",
+        "type": "google_news",
+        "query": "(Federal Reserve OR FOMC OR US inflation OR CPI OR PCE OR jobs report OR Treasury yields)",
+        "locale": "en",
+        "country": "US",
+        "category": "경제",
+        "official": false,
+        "enabled": true
+      }
+    ],
+    "texans_news": [
+      {
+        "id": "google-texans-official",
+        "name": "Google News · Houston Texans Official",
+        "type": "google_news",
+        "query": "site:houstontexans.com/news \"Houston Texans\"",
+        "locale": "en",
+        "country": "US",
+        "category": "구단 공식",
+        "official": true,
+        "enabled": true
+      },
+      {
+        "id": "google-texans",
+        "name": "Google News · Houston Texans",
+        "type": "google_news",
+        "query": "\"Houston Texans\" (roster OR injury OR trade OR game OR draft OR coach OR contract)",
+        "locale": "en",
+        "country": "US",
+        "category": "Texans",
+        "official": false,
+        "enabled": true
+      }
+    ],
+    "policy": {
+      "bok_rate": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
+      "bok_schedule": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear={year}",
+      "fed_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    "nfl": {
+      "games": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "teams": "https://raw.githubusercontent.com/nflverse/nflverse-pbp/master/teams_colors_logos.csv",
+      "attribution": "nflverse (CC-BY 4.0)"
+    }
+  }
+}
+

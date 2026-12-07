@@ -1,0 +1,68 @@
+from __future__ import annotations
+
+import json
+import re
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlsplit
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def assert_url(value: str | None, label: str) -> None:
+    if value is None:
+        return
+    parts = urlsplit(value)
+    assert parts.scheme in {"http", "https"} and parts.netloc, f"invalid URL in {label}: {value}"
+
+
+def validate() -> None:
+    data = read(ROOT / "data" / "briefing.json")
+    status = read(ROOT / "data" / "status.json")
+    public_data = read(ROOT / "public" / "data" / "briefing.json")
+    public_status = read(ROOT / "public" / "data" / "status.json")
+    assert data == public_data, "canonical and public briefing.json differ"
+    assert status == public_status, "canonical and public status.json differ"
+    assert data["schema_version"] == 1
+    assert status["schema_version"] == 1
+    success = datetime.fromisoformat(data["generated_at"].replace("Z", "+00:00"))
+    assert status["generated_at"] == data["generated_at"]
+    assert status["version_id"] == data["version_id"]
+    if "checked_at" in data:
+        checked = datetime.fromisoformat(data["checked_at"].replace("Z", "+00:00"))
+        assert status["checked_at"] == data["checked_at"]
+        assert checked >= success
+        if status["successful_sources"] == 0:
+            assert status["economy_new_count"] == status["texans_new_count"] == 0
+    assert data.get("economy", {}).get("bok"), "BOK policy data missing"
+    assert data.get("economy", {}).get("fed"), "Fed policy data missing"
+    assert data.get("texans"), "Texans data missing"
+    assert re.fullmatch(r"\d+(?:\.\d+)?%", data["economy"]["bok"]["rate"])
+    assert re.fullmatch(r"\d+(?:\.\d+)?–\d+(?:\.\d+)?%", data["economy"]["fed"]["rate"])
+
+    for section in ("economy", "texans"):
+        ids = set()
+        for item in data.get("news", {}).get(section, []):
+            assert item["id"] not in ids, f"duplicate article id in {section}: {item['id']}"
+            ids.add(item["id"])
+            assert item.get("title"), f"missing title in {section}"
+            assert_url(item.get("url"), f"{section} article")
+            for field in ("title", "summary"):
+                value = item.get(field) or ""
+                assert "<script" not in value.casefold(), f"unsafe markup in {section} {field}"
+
+    print(
+        f"validated {len(data['news']['economy'])} economy and "
+        f"{len(data['news']['texans'])} Texans articles; "
+        f"{status['successful_sources']} sources successful"
+    )
+
+
+if __name__ == "__main__":
+    validate()
+

@@ -1,0 +1,203 @@
+:root {
+  --white: #ffffff;
+  --light-gray: #f4f6f8;
+  --sports-blue: #2464a6;
+  --light-blue: #eaf2fb;
+  --text: #172b3a;
+  --muted: #64748b;
+  --divider: #e2e8f0;
+  --h-town: #8bc9ee;
+  --h-town-pale: #eaf6fd;
+  --battle-red: #c8102e;
+  --deep-steel: #03202f;
+  --success: #137a52;
+  --warning: #9a5b00;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(15 23 42 / 7%);
+  font-family: Inter, Pretendard, "Noto Sans KR", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+body { margin: 0; min-width: 320px; background: var(--white); color: var(--text); font-size: 1rem; line-height: 1.55; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.shell { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+.skip-link { position: fixed; top: -5rem; left: 1rem; z-index: 100; padding: .75rem 1rem; border-radius: .5rem; background: var(--deep-steel); color: white; }
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 3px solid rgb(36 100 166 / 35%); outline-offset: 3px; }
+
+.site-header { border-bottom: 1px solid var(--divider); background: var(--white); }
+.header-inner { min-height: 4.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; letter-spacing: .02em; }
+.brand-mark { width: 2.15rem; height: 2.15rem; display: grid; place-items: center; border: 2px solid var(--sports-blue); border-bottom-color: var(--battle-red); border-radius: .45rem; color: var(--deep-steel); font-weight: 900; }
+.brand strong, .brand small { display: block; line-height: 1.05; }
+.brand strong { font-size: .9rem; }
+.brand small { margin-top: .2rem; color: var(--sports-blue); font-size: .72rem; font-weight: 800; letter-spacing: .15em; }
+.update-meta { text-align: right; }
+.update-meta strong, .update-meta span { display: block; }
+.update-meta strong { font-size: .85rem; }
+.update-meta span { color: var(--muted); font-size: .76rem; }
+
+.quick-nav { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--divider); background: rgb(255 255 255 / 96%); backdrop-filter: blur(10px); }
+.quick-nav-inner { min-height: 3rem; display: flex; align-items: center; justify-content: space-between; gap: .8rem; overflow: hidden; }
+.anchor-links, .view-actions { display: flex; align-items: center; gap: .35rem; }
+.anchor-links a { padding: .48rem .55rem; color: var(--deep-steel); font-size: .8rem; font-weight: 850; letter-spacing: .06em; text-decoration: none; }
+.anchor-links a:first-child { color: var(--sports-blue); }
+.anchor-links a:last-child { color: var(--battle-red); }
+.text-button { min-height: 2.1rem; padding: .3rem .55rem; border: 1px solid var(--divider); border-radius: 999px; background: white; color: var(--muted); font-size: .75rem; cursor: pointer; white-space: nowrap; }
+.text-button[aria-pressed="true"] { border-color: var(--sports-blue); background: var(--light-blue); color: var(--sports-blue); font-weight: 700; }
+.network-banner { padding: .55rem 1rem; background: #fff4d6; color: #6f4300; text-align: center; font-size: .83rem; font-weight: 700; }
+.data-alert { margin-top: 1rem; padding: .75rem 1rem; border: 1px solid #fed7aa; border-radius: .6rem; background: #fff7ed; color: #9a3412; font-size: .85rem; }
+
+.section { padding: 2.1rem 0 2.8rem; scroll-margin-top: 6rem; }
+.economy-section { background: var(--light-gray); }
+.section-heading { margin-bottom: 1.15rem; display: flex; align-items: end; justify-content: space-between; gap: 2rem; }
+.section-heading h1, .section-heading h2 { margin: .12rem 0 0; font-size: clamp(1.45rem, 4vw, 2.1rem); line-height: 1.2; letter-spacing: -.035em; }
+.section-heading p { max-width: 28rem; margin: 0; color: var(--muted); font-size: .88rem; }
+.eyebrow { color: var(--sports-blue); font-size: .74rem; font-weight: 850; letter-spacing: .12em; }
+
+.rate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.rate-card {
+  --nation-blue: #0047a0;
+  --nation-red: #cd2e3a;
+  --nation-tint: #f1f6fc;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border: 1px solid var(--divider);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: linear-gradient(90deg, var(--nation-blue) 0 70%, var(--nation-red) 70%) top / 100% 3px no-repeat, white;
+}
+.rate-card.fed { --nation-blue: #3c3b6e; --nation-red: #b31942; --nation-tint: #f1f4fa; }
+.rate-card-header { display: flex; align-items: center; gap: .45rem; min-height: 1.6rem; }
+.rate-card-header h3 { margin: 0; font-size: .9rem; }
+.country-flag { flex: 0 0 auto; width: 1.6rem; height: 1.1rem; object-fit: contain; border: 1px solid var(--divider); border-radius: .2rem; }
+.rate-value { margin: .6rem 0 .25rem; color: var(--deep-steel); font-size: clamp(1.55rem, 5.7vw, 2.65rem); font-weight: 850; font-variant-numeric: tabular-nums; letter-spacing: -.05em; line-height: 1.12; white-space: nowrap; }
+.rate-decision { margin: 0; color: var(--muted); font-size: .76rem; }
+.rate-facts { margin: .9rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--divider); }
+.rate-facts li { padding: .52rem .48rem; display: flex; align-items: start; justify-content: space-between; gap: .5rem; border-bottom: 1px solid var(--divider); font-size: .78rem; }
+.rate-facts li:first-child { background: var(--nation-tint); }
+.rate-facts span { color: var(--muted); }
+.rate-facts strong { text-align: right; }
+.rate-source { align-self: start; margin-top: auto; padding-top: .7rem; color: var(--nation-blue); font-size: .76rem; font-weight: 700; }
+
+.schedule-grid { margin-top: .75rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.schedule-card { border: 1px solid var(--divider); border-radius: .75rem; background: white; overflow: hidden; }
+.schedule-card summary { padding: .8rem .9rem; display: flex; align-items: center; justify-content: space-between; gap: .5rem; cursor: pointer; font-size: .84rem; font-weight: 800; list-style: none; }
+.schedule-card summary::-webkit-details-marker { display: none; }
+.schedule-card summary::after { content: "+"; color: var(--sports-blue); font-size: 1.15rem; }
+.schedule-card[open] summary::after { content: "−"; }
+.schedule-card ul { margin: 0; padding: 0 .9rem .75rem; list-style: none; }
+.schedule-card li { min-height: 2.6rem; padding: .45rem 0; display: grid; grid-template-columns: 5.5rem 1fr auto; align-items: center; gap: .4rem; border-top: 1px solid var(--divider); font-size: .75rem; }
+.schedule-card li.next { margin-inline: -.45rem; padding-inline: .45rem; border-radius: .4rem; background: var(--light-blue); }
+.schedule-status { color: var(--muted); }
+.schedule-result { font-weight: 750; }
+
+.news-heading { margin: 2.1rem 0 .65rem; display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
+.news-heading h2 { margin: .05rem 0 0; font-size: 1.25rem; letter-spacing: -.025em; }
+.count-label { color: var(--muted); font-size: .76rem; }
+.news-list { border-top: 2px solid var(--text); }
+.news-card { position: relative; padding: 1rem .15rem; display: grid; grid-template-columns: 1fr auto; gap: .7rem; border-bottom: 1px solid var(--divider); background: transparent; }
+.news-card.is-read { opacity: .62; }
+.news-meta { margin-bottom: .35rem; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .55rem; color: var(--muted); font-size: .72rem; }
+.category-chip { color: var(--sports-blue); font-weight: 800; }
+.new-chip { padding: .08rem .32rem; border-radius: .25rem; background: var(--battle-red); color: white; font-size: .62rem; font-weight: 900; letter-spacing: .05em; }
+.official-label { color: var(--success); font-weight: 750; }
+.news-card h3 { max-width: 52rem; margin: 0; font-size: 1rem; line-height: 1.42; letter-spacing: -.018em; }
+.news-card h3 a { text-decoration-thickness: 1px; text-decoration-color: transparent; text-underline-offset: .2em; }
+.news-card h3 a:hover { color: var(--sports-blue); text-decoration-color: currentColor; }
+.news-summary { max-width: 52rem; margin: .4rem 0 0; color: #4d6170; font-size: .82rem; line-height: 1.55; }
+.news-byline { margin: .45rem 0 0; color: var(--muted); font-size: .7rem; }
+.bookmark-button { width: 2.35rem; height: 2.35rem; display: grid; place-items: center; border: 1px solid var(--divider); border-radius: 50%; background: white; color: var(--muted); cursor: pointer; }
+.bookmark-button[aria-pressed="true"] { border-color: var(--battle-red); color: var(--battle-red); background: #fff4f6; }
+.empty-state { padding: 2rem 1rem; border-bottom: 1px solid var(--divider); color: var(--muted); text-align: center; font-size: .88rem; }
+.more-button { width: 100%; margin-top: .8rem; padding: .72rem 1rem; border: 1px solid var(--sports-blue); border-radius: .6rem; background: white; color: var(--sports-blue); font-weight: 800; cursor: pointer; }
+.skeleton { position: relative; overflow: hidden; background: #e8edf2; }
+.skeleton::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgb(255 255 255 / 55%), transparent); animation: shimmer 1.3s infinite; transform: translateX(-100%); }
+.card-placeholder { height: 15rem; border-radius: var(--radius); }
+@keyframes shimmer { to { transform: translateX(100%); } }
+
+.texans-section { position: relative; background: var(--white); overflow: hidden; }
+.texans-accent { height: .55rem; border-top: .18rem solid var(--h-town); border-bottom: .18rem solid var(--battle-red); background: var(--white); }
+.texans-heading .eyebrow { color: var(--battle-red); }
+.team-overview { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: .75rem; }
+.record-block { padding: .8rem; display: flex; flex-direction: column; justify-content: center; border: 1px solid var(--h-town); border-left: 4px solid var(--battle-red); border-radius: var(--radius); background-color: var(--h-town-pale); background-image: repeating-linear-gradient(0deg, transparent 0 21px, rgb(139 201 238 / 16%) 21px 22px); }
+.record-block span, .record-block small { color: var(--deep-steel); font-size: .72rem; font-weight: 800; letter-spacing: .07em; }
+.record-block strong { margin: .25rem 0; color: var(--deep-steel); font-size: clamp(1.55rem, 6vw, 2.45rem); line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.game-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.game-card { min-width: 0; padding: .75rem .85rem; border: 1px solid var(--divider); border-top: 3px solid var(--h-town); border-radius: var(--radius); background: white; box-shadow: var(--shadow); }
+.game-card-header { display: flex; justify-content: space-between; align-items: baseline; gap: .25rem; color: var(--muted); font-size: .7rem; font-weight: 800; white-space: nowrap; }
+.game-card-header strong { color: var(--battle-red); }
+.matchup { margin-top: .6rem; display: flex; align-items: center; gap: .5rem; min-width: 0; }
+.opponent-logo, .logo-fallback { flex: 0 0 auto; width: 2.2rem; height: 2.2rem; object-fit: contain; }
+.logo-fallback { display: grid; place-items: center; border-radius: 50%; background: var(--h-town-pale); color: var(--deep-steel); font-size: .7rem; font-weight: 850; }
+.opponent-info { min-width: 0; }
+.matchup h3 { margin: 0; font-size: .85rem; line-height: 1.25; white-space: nowrap; }
+.matchup p { margin: .2rem 0 0; color: var(--muted); font-size: .72rem; }
+.game-score, .game-date { margin: .7rem 0 .1rem; color: var(--deep-steel); line-height: 1.15; font-weight: 850; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.game-score { font-size: clamp(1.25rem, 5.7vw, 1.65rem); }
+.game-date { font-size: clamp(1.125rem, 4.8vw, 1.4rem); }
+.game-time, .game-status { margin: .2rem 0 0; font-size: .75rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.game-status { color: var(--muted); }
+.texans-news-heading .eyebrow, .texans-section .category-chip { color: var(--battle-red); }
+.texans-section .news-list { border-top-color: var(--deep-steel); }
+.texans-more { border-color: var(--battle-red); color: var(--battle-red); }
+
+.site-footer { padding: 1.6rem 0 calc(1.6rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--divider); background: var(--deep-steel); color: white; }
+.footer-inner { display: grid; grid-template-columns: 1fr auto; gap: 1rem 2rem; align-items: start; }
+.footer-inner strong { font-size: .84rem; letter-spacing: .08em; }
+.footer-inner p { max-width: 38rem; margin: .35rem 0 0; color: #c7d5dc; font-size: .72rem; }
+.footer-inner details { grid-column: 1 / -1; font-size: .75rem; }
+.footer-inner summary { cursor: pointer; color: var(--h-town); font-weight: 700; }
+#source-status-list { margin-top: .6rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .3rem .8rem; color: #c7d5dc; }
+.source-failed { color: #ffb4bf; }
+.footer-button { padding: .45rem .65rem; border: 1px solid #55707e; border-radius: .45rem; background: transparent; color: white; font-size: .72rem; cursor: pointer; }
+
+@media (max-width: 700px) {
+  .shell { width: min(100% - 1.25rem, 68rem); }
+  .section-heading { display: block; }
+  .section-heading p { margin-top: .45rem; }
+  .team-overview { grid-template-columns: 1fr; }
+  .record-block { min-height: auto; flex-direction: row; align-items: baseline; justify-content: flex-start; gap: .65rem; }
+  .record-block small { margin-left: auto; }
+}
+
+@media (max-width: 420px) {
+  .header-inner { min-height: 3.85rem; }
+  .brand-mark { width: 1.95rem; height: 1.95rem; }
+  .brand strong { font-size: .78rem; }
+  .brand small { font-size: .64rem; }
+  .update-meta strong { font-size: .75rem; }
+  .update-meta span { max-width: 8.4rem; font-size: .68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .quick-nav-inner { min-height: 2.8rem; }
+  .anchor-links a { padding-inline: .3rem; font-size: .72rem; }
+  .text-button { padding-inline: .42rem; font-size: .68rem; }
+  .section { padding-top: 1.65rem; }
+  .rate-card { padding: .78rem; }
+  .rate-card-header h3 { font-size: .8rem; white-space: nowrap; }
+  .rate-value { font-size: clamp(1.2rem, 5.4vw, 1.55rem); }
+  .rate-facts li { display: block; }
+  .rate-facts strong { display: block; margin-top: .12rem; text-align: left; }
+  .schedule-grid { grid-template-columns: 1fr; }
+  .game-card { padding: .75rem; }
+  .opponent-logo, .logo-fallback { width: 1.85rem; height: 1.85rem; }
+  .matchup h3 { font-size: .82rem; }
+  .news-card h3 { font-size: .94rem; }
+  .news-summary { font-size: .78rem; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-button { justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .skeleton::after { animation: none; }
+}
+
