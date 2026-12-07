@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:31:46Z",
-  "checked_at": "2026-12-07T07:31:46Z",
-  "version_id": "20261207T073146Z",
+  "generated_at": "2026-12-07T07:33:35Z",
+  "checked_at": "2026-12-07T07:33:35Z",
+  "version_id": "20261207T073335Z",
   "timezone": "Asia/Seoul",
   "economy": {
     "bok": {
@@ -292,21 +292,6 @@
             "older": false
           },
           {
-            "title": "김진일 금통위원 “소수의견 두명, 전망 리스크·취약계층 우려”…최종금리엔 말 아껴",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZEtZVk5xRFE5SG9oUWFVeUNYQ1U5aXh6NjdOUjk4UXFsVXJuMmlBRW5YNm16ODZ1RVZGOEFqSzA1ZVFSbnBVTjc5a0pUNEZGWVhZTmZ3?oc=5",
-            "source": "헤럴드경제",
-            "published_at": "2026-12-07T06:10:59Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "05ebe6748f5148886e17",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-07",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
             "title": "김진일 금통위원 \"점도표, 약속 아닌 조건부…불확실성 클수록 소통 강화해야\"",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1NBbk1nZ1lPX2VMcnFaelFSY2RSNFRYd1hSMGNZYk5DY21Lb3cxNFpuQy0ybEpQTm0yOVFSclpOYjFaX2plbjZLQlpxYmNlZzRyNXpYZ1QwU09iZnJJRHBPUXQycFVSdXFMaVRGNHFvcTBGbGlfN1I1amlUMWNfSg?oc=5",
             "source": "이데일리",
@@ -322,12 +307,27 @@
             "older": false
           },
           {
+            "title": "김진일 금통위원 \"점도표 긍정적…과도한 정보 제공은 부작용\"",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LYzFTWDJRX0JLM0U1S3JTQnhPUjJiNWdaTVdQeGJUcUotcDV3MDdEWktMNnlOc0l2Uk1MMV9oQzJrTFRfdjFSM0tCYmJwQ0wtdUVpb1M1bmxoRHFLV3ljeGtzU0ZGanBpNXZN0gFwQVVfeXFMTmM3Y1lkempKUjNWb0NMV0RWbDdyYVFfQjZoVkZSX1pxNlRjeGNNWnppZE9jOUVTUFdnNXV5RFZNRFh6YmtQeUNzTnQ0VGNfM0VFMy1pdmJoNFN4T1NvVGVEUGZvdTd2dWY5QTlYQXQ0Vg?oc=5",
+            "source": "머니투데이",
+            "published_at": "2026-12-07T06:00:00Z",
+            "source_id": "forecast-kr-polls",
+            "id": "c5ffa3d7d48172456744",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
             "title": "김진일 금통위원 \"K-점도표, 높은 불확실성 속 양날의 검\"",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4X9IBeEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4Xw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNTVORUd5MHNRb01NaW5WUHQ2Q2x4Mlp5YWs0MlJKTXR0QkQtNTJDSUdHZzc1dnYwdF9oTDhxQm5vd2c4Q3lmRklSeXZ5d2M5a1FaZHAwcGpGZnlBUGplbdIBeEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4Xw?oc=5",
             "source": "뉴시스",
             "published_at": "2026-12-07T06:00:00Z",
             "source_id": "forecast-kr-polls",
-            "id": "dad5ef7e516ec1345c41",
+            "id": "208578f67e9145940ea0",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-07",
@@ -786,7 +786,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.77
+        "rank": 58.76
       },
       {
         "id": "2bf246c1e3848d8da0d8",
@@ -866,7 +866,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.46
+        "rank": 58.45
       },
       {
         "id": "548c33aa12724972abb0",
@@ -882,7 +882,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.44
+        "rank": 58.43
       },
       {
         "id": "95aa0d5bae61eb6ca182",
@@ -930,7 +930,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.38
+        "rank": 58.37
       },
       {
         "id": "e5bae31b228ef9113f3d",
@@ -1060,7 +1060,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 47.13
+        "rank": 47.12
       },
       {
         "id": "c45397e4f95527909d2b",
@@ -1140,7 +1140,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.86
+        "rank": 41.85
       },
       {
         "id": "50c31888c72dbfe546c3",
@@ -1188,7 +1188,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 41.4
+        "rank": 41.39
       },
       {
         "id": "a1847e889e0558939de6",
@@ -1220,7 +1220,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.81
+        "rank": 40.8
       },
       {
         "id": "e070a5c368510a8090a0",
@@ -1252,7 +1252,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 39.11
+        "rank": 39.1
       },
       {
         "id": "c307d06ba1f51fe75715",
@@ -1268,7 +1268,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 38.67
+        "rank": 38.66
       },
       {
         "id": "654488ea76b8b73039e4",
@@ -1284,7 +1284,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.93
+        "rank": 37.92
       },
       {
         "id": "1e2b4084bfce778b5002",
@@ -1332,7 +1332,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.9
+        "rank": 37.89
       },
       {
         "id": "80514f756fae96dbdb44",
@@ -1365,6 +1365,22 @@
         "score": 20,
         "via_google_news": true,
         "rank": 37.85
+      },
+      {
+        "id": "64479a1cea753ff4e758",
+        "title": "Steelers beat Texans, 13-10",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiU1NKUFgxSWM3T0ZtaDhKRGZkdkRpSWpVWm9qTE1ZaVVWamJZaWFPNTB1eno4RnV1MXZYYlZaeE5hMVd5a0stQklDVmpyLW1QaElob09vTFQ3cjFreHc3TW1aS0sxcnc?oc=5",
+        "source": "Steelers.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-07T05:40:36Z",
+        "summary": "Steelers beat Texans, 13-10 Steelers.com",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "via_google_news": true,
+        "rank": 37.84
       },
       {
         "id": "658f61da7af9f76f09de",
@@ -1460,7 +1476,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.8
+        "rank": 37.79
       },
       {
         "id": "37c16e7ae387048dd641",
@@ -1476,7 +1492,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.8
+        "rank": 37.79
       },
       {
         "id": "d0728feee551c8db404c",
@@ -1524,23 +1540,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.76
-      },
-      {
-        "id": "f246e9c9d017d2e33ddd",
-        "title": "Where Texans stand in AFC playoff picture after big loss to Steelers",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUltbjdfTHRablVVRVk1d3JmS3MzQlI1SXRXc1dLZXNyUGFDdmVpVy1lVEloanBrUTQzY1NFSXEtWmlJcnpoeHo1M3ZQTDFEZWF0QkcxbHE4SmhiOTQtYVlOY1FVRXh1ak0xcW84MGkwbFZIcHp5WGN5cWduYko5S3EySUdCQkc2TUZiZDJNc1Q2bUw1ek50anR3NmNrTWVkaGs4WVR3?oc=5",
-        "source": "Houston Chronicle",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-07T04:36:34Z",
-        "summary": "Where Texans stand in AFC playoff picture after big loss to Steelers Houston Chronicle",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "via_google_news": true,
-        "rank": 37.76
+        "rank": 37.75
       }
     ]
   },
@@ -1548,119 +1548,119 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
-      "duration_ms": 2823,
+      "checked_at": "2026-12-07T07:33:35Z",
+      "duration_ms": 2644,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
-      "duration_ms": 2962,
+      "checked_at": "2026-12-07T07:33:35Z",
+      "duration_ms": 861,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
-      "duration_ms": 1693,
+      "checked_at": "2026-12-07T07:33:35Z",
+      "duration_ms": 485,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 96,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
-      "item_count": 24,
+      "checked_at": "2026-12-07T07:33:35Z",
+      "item_count": 23,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
-      "item_count": 25,
+      "checked_at": "2026-12-07T07:33:35Z",
+      "item_count": 24,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-07T07:31:46Z",
+      "checked_at": "2026-12-07T07:33:35Z",
       "item_count": 53,
       "message": null
     }
