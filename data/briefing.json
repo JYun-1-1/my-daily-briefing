@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:33:35Z",
-  "checked_at": "2026-12-07T07:33:35Z",
-  "version_id": "20261207T073335Z",
+  "generated_at": "2026-12-07T07:34:56Z",
+  "checked_at": "2026-12-07T07:34:56Z",
+  "version_id": "20261207T073456Z",
   "timezone": "Asia/Seoul",
   "economy": {
     "bok": {
@@ -292,6 +292,21 @@
             "older": false
           },
           {
+            "title": "김진일 금통위원 “소수의견 두명, 전망 리스크·취약계층 우려”…최종금리엔 말 아껴",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZEtZVk5xRFE5SG9oUWFVeUNYQ1U5aXh6NjdOUjk4UXFsVXJuMmlBRW5YNm16ODZ1RVZGOEFqSzA1ZVFSbnBVTjc5a0pUNEZGWVhZTmZ3?oc=5",
+            "source": "헤럴드경제",
+            "published_at": "2026-12-07T06:10:59Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "05ebe6748f5148886e17",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-07",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
             "title": "김진일 금통위원 \"점도표, 약속 아닌 조건부…불확실성 클수록 소통 강화해야\"",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1NBbk1nZ1lPX2VMcnFaelFSY2RSNFRYd1hSMGNZYk5DY21Lb3cxNFpuQy0ybEpQTm0yOVFSclpOYjFaX2plbjZLQlpxYmNlZzRyNXpYZ1QwU09iZnJJRHBPUXQycFVSdXFMaVRGNHFvcTBGbGlfN1I1amlUMWNfSg?oc=5",
             "source": "이데일리",
@@ -307,27 +322,12 @@
             "older": false
           },
           {
-            "title": "김진일 금통위원 \"점도표 긍정적…과도한 정보 제공은 부작용\"",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LYzFTWDJRX0JLM0U1S3JTQnhPUjJiNWdaTVdQeGJUcUotcDV3MDdEWktMNnlOc0l2Uk1MMV9oQzJrTFRfdjFSM0tCYmJwQ0wtdUVpb1M1bmxoRHFLV3ljeGtzU0ZGanBpNXZN0gFwQVVfeXFMTmM3Y1lkempKUjNWb0NMV0RWbDdyYVFfQjZoVkZSX1pxNlRjeGNNWnppZE9jOUVTUFdnNXV5RFZNRFh6YmtQeUNzTnQ0VGNfM0VFMy1pdmJoNFN4T1NvVGVEUGZvdTd2dWY5QTlYQXQ0Vg?oc=5",
-            "source": "머니투데이",
-            "published_at": "2026-12-07T06:00:00Z",
-            "source_id": "forecast-kr-polls",
-            "id": "c5ffa3d7d48172456744",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-07",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
             "title": "김진일 금통위원 \"K-점도표, 높은 불확실성 속 양날의 검\"",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNTVORUd5MHNRb01NaW5WUHQ2Q2x4Mlp5YWs0MlJKTXR0QkQtNTJDSUdHZzc1dnYwdF9oTDhxQm5vd2c4Q3lmRklSeXZ5d2M5a1FaZHAwcGpGZnlBUGplbdIBeEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4Xw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4X9IBeEFVX3lxTE1GRkJXS1o5dHNSME0zLXZWLU5ZLXBsNGtENFRJUVFoMWlTTEs0cU96SmhucTJQbWRVWFc3b2xEUFNKY3BjQ1FjSFFZaWZCSkpieEJ3VUtVcmdqNU53MjY5R1hIVFpfU0FSRlNGdTdfdTFFNGppUHF4Xw?oc=5",
             "source": "뉴시스",
             "published_at": "2026-12-07T06:00:00Z",
             "source_id": "forecast-kr-polls",
-            "id": "208578f67e9145940ea0",
+            "id": "dad5ef7e516ec1345c41",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-07",
@@ -342,16 +342,16 @@
         "initial_count": 2,
         "items": [
           {
-            "title": "Fed to raise interest rates this month and again early next year",
-            "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281",
-            "source": "Reuters · Investing.com",
-            "published_at": "2026-12-02T07:22:00-05:00",
+            "title": "A Fed Rate Hike Is Widely Expected Next Week, Another One In Early 2027 is Also Likely Now, Poll Shows.",
+            "url": "https://www.ibtimes.com/economists-expect-fed-december-rate-hike-3810442",
+            "source": "IBTimes · Reuters 설문",
+            "published_at": "2026-12-03T06:28:00-05:00",
             "source_id": "forecast-us-verified-link",
             "verified_meeting_date": "2026-12-09",
-            "id": "88697df89bf7ff2639e0",
+            "id": "2da90e86b889e60276b1",
             "kind": "survey",
             "scope": "next",
-            "publication_date": "2026-12-02",
+            "publication_date": "2026-12-03",
             "meeting_date": "2026-12-09",
             "via_google_news": false,
             "stale": false,
@@ -374,16 +374,16 @@
             "older": false
           },
           {
-            "title": "FOMC Preview - December's hike should be the last",
-            "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last",
-            "source": "ABN AMRO",
-            "published_at": "2026-12-02T13:30:00+01:00",
+            "title": "Weekly Economic Outlook",
+            "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6",
+            "source": "U.S. Bank Economics",
+            "published_at": "2026-12-04T12:00:00-05:00",
             "source_id": "forecast-us-verified-link",
             "verified_meeting_date": "2026-12-09",
-            "id": "e792c79815eedc5b4415",
+            "id": "8a1be359a28022fc6439",
             "kind": "institution",
             "scope": "next",
-            "publication_date": "2026-12-02",
+            "publication_date": "2026-12-04",
             "meeting_date": "2026-12-09",
             "via_google_news": false,
             "stale": false,
@@ -546,7 +546,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.49
+        "rank": 59.48
       },
       {
         "id": "0a59875a32bbce877e23",
@@ -594,7 +594,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 59.15
+        "rank": 59.14
       },
       {
         "id": "e87bb119772873816960",
@@ -770,7 +770,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.79
+        "rank": 58.78
       },
       {
         "id": "7d59b91ed4b5d30d6586",
@@ -802,7 +802,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.72
+        "rank": 58.71
       },
       {
         "id": "5c01aec19d5228fdeccd",
@@ -962,7 +962,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.37
+        "rank": 58.36
       },
       {
         "id": "48386b6f941e701edc6c",
@@ -994,7 +994,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.35
+        "rank": 58.34
       },
       {
         "id": "e16d60360c262c1fc185",
@@ -1044,7 +1044,7 @@
         "official": true,
         "score": 30,
         "via_google_news": true,
-        "rank": 47.85
+        "rank": 47.84
       },
       {
         "id": "f1c756c6b2c3dd9822fb",
@@ -1444,7 +1444,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.81
+        "rank": 37.8
       },
       {
         "id": "a5b07edd163566014e9e",
@@ -1508,7 +1508,7 @@
         "official": false,
         "score": 20,
         "via_google_news": true,
-        "rank": 37.79
+        "rank": 37.78
       },
       {
         "id": "2a986bb70657c40de98c",
@@ -1548,119 +1548,119 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
-      "duration_ms": 2644,
+      "checked_at": "2026-12-07T07:34:56Z",
+      "duration_ms": 2783,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
-      "duration_ms": 861,
+      "checked_at": "2026-12-07T07:34:56Z",
+      "duration_ms": 1186,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
-      "duration_ms": 485,
+      "checked_at": "2026-12-07T07:34:56Z",
+      "duration_ms": 452,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 96,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
-      "item_count": 23,
+      "checked_at": "2026-12-07T07:34:56Z",
+      "item_count": 24,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 24,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-07T07:33:35Z",
+      "checked_at": "2026-12-07T07:34:56Z",
       "item_count": 53,
       "message": null
     }
