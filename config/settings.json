@@ -36,8 +36,8 @@
         {"id": "forecast-us-analysis", "name": "Google News", "type": "google_news", "locale": "en", "country": "US", "query": "(Fed OR FOMC OR \"Federal Reserve\") (\"rate forecast\" OR \"rate outlook\" OR \"dot plot\" OR \"rate expectations\" OR \"rate cut forecast\" OR \"rate hike\" OR \"hold rates\" OR FedWatch) when:30d"}
       ],
       "references": [
-        {"title": "Fed to raise interest rates this month and again early next year", "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281", "source": "Reuters · Investing.com", "published_at": "2026-12-02T07:22:00-05:00", "kind": "survey", "meeting_date": "2026-12-09"},
-        {"title": "FOMC Preview - December's hike should be the last", "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last", "source": "ABN AMRO", "published_at": "2026-12-02T13:30:00+01:00", "kind": "institution", "meeting_date": "2026-12-09"}
+        {"title": "A Fed Rate Hike Is Widely Expected Next Week, Another One In Early 2027 is Also Likely Now, Poll Shows.", "url": "https://www.ibtimes.com/economists-expect-fed-december-rate-hike-3810442", "source": "IBTimes · Reuters 설문", "published_at": "2026-12-03T06:28:00-05:00", "kind": "survey", "meeting_date": "2026-12-09"},
+        {"title": "Weekly Economic Outlook", "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6", "source": "U.S. Bank Economics", "published_at": "2026-12-04T12:00:00-05:00", "kind": "institution", "meeting_date": "2026-12-09"}
       ]
     }
   },
