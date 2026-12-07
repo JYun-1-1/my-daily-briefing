@@ -225,8 +225,11 @@ try {
       }))()`,
       returnByValue: true,
     });
+    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout)});
+    await cdp.send("Emulation.setScrollbarsHidden", {hidden: true});
     const {cssContentSize} = await cdp.send("Page.getLayoutMetrics");
-    await capture(cdp.send, `briefing-${width}.png`, {...cssContentSize, scale: 1});
+    await capture(cdp.send, `briefing-${width}.png`, {x: 0, y: 0, width, height: cssContentSize.height, scale: 1});
+    await cdp.send("Emulation.setScrollbarsHidden", {hidden: false});
     if (width === 390) {
       for (const [selector, label] of [["#rate-cards", "economy"], [".team-overview", "texans"]]) {
         const clip = await evaluate(cdp.send, `(() => {
@@ -236,7 +239,6 @@ try {
         await capture(cdp.send, `briefing-${label}-390.png`, clip);
       }
     }
-    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout)});
     if (qaServer) {
       await cdp.send("Network.setBypassServiceWorker", {bypass: true});
       for (const scenario of ["long", "offseason", "live"]) {
