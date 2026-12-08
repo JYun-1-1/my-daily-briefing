@@ -7,6 +7,7 @@ from datetime import UTC, datetime
 from unittest.mock import patch
 
 from collector.economy import _parse_fed_range
+from collector.article_links import prefer_publisher_links
 from collector.forecasts import collect_forecasts, same_article, select_forecasts
 from collector.main import ROOT, collect, load_json
 from collector.news import deduplicate_and_rank
@@ -44,6 +45,28 @@ class EconomyTest(unittest.TestCase):
 
 
 class NewsTest(unittest.TestCase):
+    def test_resolves_only_one_exact_recent_publisher_match_without_fetching(self):
+        relay = "https://news.google.com/rss/articles/item?oc=5"
+        title = "Central bank holds rates steady after vote"
+        published = "2026-12-07T01:00:00Z"
+        item = {"title": title, "url": relay, "publisher_url": "https://www.publisher.example/",
+                "published_at": published}
+        primary = {"title": title, "url": "https://publisher.example/story/?k=1&b=2#section",
+                   "published_at": published}
+        resolved = prefer_publisher_links([item, primary])[0]
+        self.assertEqual(resolved["url"], primary["url"])
+        self.assertEqual(resolved["original_url"], primary["url"])
+        self.assertEqual(resolved["relay_url"], relay)
+        self.assertFalse(resolved["via_google_news"])
+        for others in ([{**primary, "url": "https://other.example/story"}],
+                       [{**primary, "title": title + " today"}],
+                       [{**primary, "published_at": "2026-12-05T01:00:00Z"}],
+                       [primary, {**primary, "url": "https://publisher.example/other"}]):
+            result = prefer_publisher_links([item, *others])[0]
+            self.assertIsNone(result["original_url"])
+            self.assertEqual(result["url"], relay)
+            self.assertTrue(result["via_google_news"])
+
     def test_deduplicates_similar_titles(self):
         now = datetime(2026, 12, 7, tzinfo=UTC)
         base = {
@@ -68,16 +91,19 @@ class CollectionFallbackTest(unittest.TestCase):
             "version_id": "20261206T140000Z",
             "economy": {"bok": {"rate": "3.25%"}, "fed": {"rate": "3.75–4%"}},
             "texans": {"record": "5-7"},
-            "news": {"economy": [{"id": "e"}], "texans": [{"id": "t"}]},
+            "news": {"economy": [{"id": "e", "url": "https://example.org/e"}],
+                     "texans": [{"id": "t", "url": "https://news.google.com/rss/articles/t?oc=5"}]},
         }
         now = datetime(2026, 12, 7, tzinfo=UTC)
         with ExitStack() as stack:
-            for name in ("fetch_bok", "fetch_fed", "fetch_texans", "fetch_feed"):
+            for name in ("fetch_bok", "fetch_fed", "fetch_texans", "fetch_feed", "fetch_club_news"):
                 stack.enter_context(patch(f"collector.main.{name}", side_effect=RuntimeError("test failure")))
             stack.enter_context(self.assertLogs("my_daily_briefing", level="ERROR"))
             data, status = collect(config, previous, now)
-        for key in ("generated_at", "version_id", "economy", "texans", "news"):
+        for key in ("generated_at", "version_id", "economy", "texans"):
             self.assertEqual(data[key], previous[key])
+        for section in ("economy", "texans"):
+            self.assertEqual(data["news"][section][0]["url"], previous["news"][section][0]["url"])
         self.assertNotEqual(status["checked_at"], status["generated_at"])
         self.assertEqual(status["successful_sources"], 0)
         self.assertEqual(status["economy_new_count"] + status["texans_new_count"], 0)

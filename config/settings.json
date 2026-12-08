@@ -19,6 +19,7 @@
       "publishers": ["einfomax.co.kr", "yna.co.kr", "hankyung.com", "mk.co.kr", "sedaily.com", "asiae.co.kr", "chosun.com", "edaily.co.kr", "newsis.com", "ajunews.com", "ajupress.com", "joongang.co.kr", "hani.co.kr", "fnnews.com", "heraldcorp.com", "khan.co.kr", "donga.com", "mt.co.kr", "thebell.co.kr"],
       "feeds": [
         {"id": "forecast-kr-infomax", "name": "연합인포맥스", "type": "rss", "url": "https://news.einfomax.co.kr/rss/S1N16.xml", "timezone": "Asia/Seoul"},
+        {"id": "forecast-kr-yonhap", "name": "연합뉴스", "type": "rss", "url": "https://www.yna.co.kr/rss/economy.xml"},
         {"id": "forecast-kr-polls", "name": "Google News", "type": "google_news", "locale": "ko", "country": "KR", "query": "(금통위 OR 한국은행 OR 한은) (\"전문가 설문\" OR POLL OR 컨센서스 OR \"조건부 금리전망\") when:30d"},
         {"id": "forecast-kr-analysis", "name": "Google News", "type": "google_news", "locale": "ko", "country": "KR", "query": "(한국은행 OR 한은 OR 금통위 OR 기준금리) (\"금리 전망\" OR \"인하 전망\" OR \"인상 전망\" OR \"동결 전망\" OR \"최종금리\" OR \"내년 기준금리\") when:30d"}
       ],
@@ -76,6 +77,14 @@
         "enabled": true
       },
       {
+        "id": "yonhap-economy",
+        "name": "연합뉴스",
+        "type": "rss",
+        "url": "https://www.yna.co.kr/rss/economy.xml",
+        "category": "경제",
+        "topic_only": true
+      },
+      {
         "id": "google-economy-ko",
         "name": "Google News · 한국 경제",
         "type": "google_news",
@@ -99,6 +108,14 @@
       }
     ],
     "texans_news": [
+      {
+        "id": "houston-texans-news",
+        "name": "Houston Texans",
+        "type": "club_index",
+        "url": "https://www.houstontexans.com/news/",
+        "category": "구단 공식",
+        "official": true
+      },
       {
         "id": "google-texans-official",
         "name": "Google News · Houston Texans Official",

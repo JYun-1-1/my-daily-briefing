@@ -10,11 +10,13 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from .economy import fetch_bok, fetch_fed
+from .article_links import link_fields
+from .club_news import fetch_club_news
 from .forecasts import collect_forecasts, same_article
 from .http import HttpClient, HttpConfig
 from .news import deduplicate_and_rank, fetch_feed
 from .texans import fetch_texans
-from .utils import iso_utc
+from .utils import iso_utc, normalize_url
 
 
 LOGGER = logging.getLogger("my_daily_briefing")
@@ -88,7 +90,8 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
             if not source.get("enabled", True):
                 continue
             try:
-                items = fetch_feed(client, source, section)
+                items = (fetch_club_news(client, source, previous.get("news", {}).get(section, []))
+                         if source["type"] == "club_index" else fetch_feed(client, source, section))
                 gathered.extend(items)
                 successful += 1
                 statuses.append(
@@ -112,9 +115,12 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
                     }
                 )
         if successful:
-            news_result[section] = deduplicate_and_rank(gathered, config["news"], now)
+            news_result[section] = deduplicate_and_rank(gathered, config["news"], now, economy=section == "economy")
         else:
-            news_result[section] = previous.get("news", {}).get(section, [])
+            news_result[section] = [
+                normalized for item in previous.get("news", {}).get(section, [])
+                if (normalized := link_fields(item))["url"]
+            ]
 
     economy = {"bok": bok, "fed": fed}
     if settings := config.get("forecasts"):
@@ -145,10 +151,17 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
         "source_status": statuses,
     }
 
-    old_economy_ids = {item.get("id") for item in previous.get("news", {}).get("economy", [])}
-    old_texans_ids = {item.get("id") for item in previous.get("news", {}).get("texans", [])}
-    economy_new = sum(1 for item in news_result["economy"] if item.get("id") not in old_economy_ids)
-    texans_new = sum(1 for item in news_result["texans"] if item.get("id") not in old_texans_ids)
+    def count_new(section: str) -> int:
+        def urls(item):
+            normalized = link_fields(item)
+            return {normalize_url(url) for url in (normalized["original_url"], normalized["relay_url"]) if url}
+
+        old_items = previous.get("news", {}).get(section, [])
+        old_ids = {item.get("id") for item in old_items}
+        old_urls = set().union(*(urls(item) for item in old_items))
+        return sum(item.get("id") not in old_ids and not (urls(item) & old_urls) for item in news_result[section])
+
+    economy_new, texans_new = count_new("economy"), count_new("texans")
     old_texans = previous.get("texans") or {}
     old_last = (old_texans.get("last_game") or {}).get("game_id")
     new_last = ((texans or {}).get("last_game") or {}).get("game_id")

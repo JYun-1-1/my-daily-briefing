@@ -21,6 +21,17 @@ def assert_url(value: str | None, label: str) -> None:
     assert parts.scheme in {"http", "https"} and parts.netloc, f"invalid URL in {label}: {value}"
 
 
+def assert_article_links(item: dict, label: str) -> None:
+    original, relay = item["original_url"], item["relay_url"]
+    for value in (item["url"], original, relay):
+        assert_url(value, label)
+    assert original or relay, f"article URL missing in {label}"
+    assert item["url"] == (original or relay), f"wrong effective URL in {label}"
+    assert not original or urlsplit(original).hostname != "news.google.com", label
+    assert not relay or urlsplit(relay).hostname == "news.google.com", label
+    assert item["via_google_news"] == (original is None), label
+
+
 def validate() -> None:
     data = read(ROOT / "data" / "briefing.json")
     status = read(ROOT / "data" / "status.json")
@@ -56,7 +67,7 @@ def validate() -> None:
             assert len({article["id"] for article in group["items"]}) == len(group["items"])
             for article in group["items"]:
                 assert article["title"] and article["source"] and article["url"]
-                assert_url(article["url"], f"{region} forecast")
+                assert_article_links(article, f"{region} forecast")
                 date.fromisoformat(article["publication_date"])
                 assert article["scope"] in {"general", "next", "official"}
                 if article["scope"] == "next":
@@ -74,7 +85,7 @@ def validate() -> None:
             assert item["id"] not in ids, f"duplicate article id in {section}: {item['id']}"
             ids.add(item["id"])
             assert item.get("title"), f"missing title in {section}"
-            assert_url(item.get("url"), f"{section} article")
+            assert_article_links(item, f"{section} article")
             for field in ("title", "summary"):
                 value = item.get(field) or ""
                 assert "<script" not in value.casefold(), f"unsafe markup in {section} {field}"

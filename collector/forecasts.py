@@ -9,6 +9,7 @@ from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
+from .article_links import prefer_publisher_links
 from .news import fetch_feed
 from .utils import iso_utc, normalize_url, parse_datetime, stable_id
 
@@ -164,7 +165,7 @@ def same_article(left: dict, right: dict) -> bool:
 
 
 def _primary_publisher(item: dict, allowed: list[str]) -> bool:
-    if not item.get("via_google_news"):
+    if not item.get("publisher_url") and not item.get("via_google_news"):
         return True
     host = urlsplit(item.get("publisher_url") or "").hostname or ""
     if re.search(r"\breuters poll\b", item["title"], re.I) and not host.endswith(".reuters.com") and host != "reuters.com":
@@ -186,7 +187,9 @@ def select_forecasts(items: list[dict], policy: dict, region: str, settings: dic
         meetings.add(completed)
 
     ranked = []
-    for raw in items:
+    for raw in prefer_publisher_links(items):
+        if not raw["url"]:
+            continue
         published = parse_datetime(raw.get("published_at"))
         if not published or published > now:
             continue
@@ -204,13 +207,14 @@ def select_forecasts(items: list[dict], policy: dict, region: str, settings: dic
             continue
         scope = "official" if kind == "official" else "next" if meeting and meeting == next_meeting else "general"
         item = {
-            key: raw[key] for key in ("title", "url", "source", "published_at", "source_id", "verified_meeting_date", "target_label")
+            key: raw[key] for key in ("title", "url", "original_url", "relay_url", "publisher_url",
+                                      "source", "published_at", "source_id", "verified_meeting_date", "target_label")
             if key in raw
         }
         item.update(
-            id=stable_id(raw["url"], raw["title"]), kind=kind, scope=scope,
+            id=raw.get("id") or stable_id(raw["url"], raw["title"]), kind=kind, scope=scope,
             publication_date=day.isoformat(), meeting_date=meeting.isoformat() if meeting else None,
-            via_google_news=urlsplit(raw["url"]).hostname == "news.google.com",
+            via_google_news=raw["via_google_news"],
             stale=bool(raw.get("stale")), older=kind != "official" and age > settings["recent_days"],
         )
         # Keep the official series available even outside the news retention window.
@@ -223,8 +227,11 @@ def select_forecasts(items: list[dict], policy: dict, region: str, settings: dic
     selected = []
     # Prefer publisher permalinks when multiple feeds carry the same story.
     for rank, item in sorted(ranked, key=lambda pair: (pair[1]["stale"], pair[1]["via_google_news"], pair[0])):
-        if not any(same_article(item, existing) for _, existing in selected):
+        duplicate = next((existing for _, existing in selected if same_article(item, existing)), None)
+        if duplicate is None:
             selected.append((rank, item))
+        elif item["relay_url"] and not duplicate["relay_url"] and normalize_url(item["url"]) == normalize_url(duplicate["url"]):
+            duplicate["relay_url"] = item["relay_url"]
     selected.sort(key=lambda pair: pair[0])
     limit = settings[region]["max_count"]
     return [item for _, item in selected[:limit]]
@@ -269,7 +276,7 @@ def collect_forecasts(client, settings: dict, sources: dict, policies: dict, pre
                 continue
             if item.get("source_id") == f"forecast-{region}-verified-link" and item["url"] not in current_references:
                 continue
-            if item.get("via_google_news") and item.get("source_id") not in failures:
+            if (item.get("relay_url") or item.get("via_google_news")) and item.get("source_id") not in failures:
                 # Current feeds already apply the publisher and topic rules.
                 continue
             items.append({**item, "stale": item.get("source_id") in failures})

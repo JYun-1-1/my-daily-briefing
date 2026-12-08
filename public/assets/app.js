@@ -161,13 +161,14 @@
     const list = el("ul", "forecast-list");
     for (const item of items) {
       const article = el("li");
-      const link = externalLink(item.url, item.title);
+      const url = articleUrl(item);
+      const link = externalLink(url, item.title);
       if (!link) continue;
       const publication = el("time", "", item.publication_date.replaceAll("-", "."));
       publication.dateTime = item.publication_date;
       const meta = el("p", "forecast-meta");
       meta.append(el("span", "", item.source), publication);
-      if (item.via_google_news) meta.append(el("span", "", "Google News 경유"));
+      if (isGoogleNewsUrl(url)) meta.append(el("span", "", "Google News 경유"));
       const meeting = item.meeting_date?.replaceAll("-", ".");
       const timing = item.scope === "next"
         ? `다음 회의 · ${meeting}`
@@ -326,7 +327,8 @@
     meta.append(el("span", "", item.source || "출처 미확인"));
     if (item.published_at) meta.append(el("time", "", relativeTime(item.published_at)));
     const title = el("h3");
-    const link = externalLink(item.url, item.title || "제목 없음");
+    const url = articleUrl(item);
+    const link = externalLink(url, item.title || "제목 없음");
     if (link) {
       link.addEventListener("click", () => {
         markRead(item.id);
@@ -339,7 +341,7 @@
     }
     body.append(meta, title);
     if (item.summary) body.append(el("p", "news-summary", item.summary));
-    const byline = [item.author ? `작성 ${item.author}` : null, item.via_google_news ? "Google News 경유" : null].filter(Boolean).join(" · ");
+    const byline = [item.author ? `작성 ${item.author}` : null, isGoogleNewsUrl(url) ? "Google News 경유" : null].filter(Boolean).join(" · ");
     if (byline) body.append(el("p", "news-byline", byline));
     const bookmark = el("button", "bookmark-button", bookmarked ? "★" : "☆");
     bookmark.type = "button";
@@ -415,6 +417,15 @@
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     return link;
+  }
+
+  function articleUrl(item) {
+    const original = safeWebUrl(item.original_url) && !isGoogleNewsUrl(item.original_url) ? item.original_url : null;
+    return [original, item.url, item.relay_url].find(safeWebUrl);
+  }
+
+  function isGoogleNewsUrl(value) {
+    return safeWebUrl(value) && new URL(value).hostname === "news.google.com";
   }
 
   function safeWebUrl(value) {

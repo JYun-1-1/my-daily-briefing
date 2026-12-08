@@ -1,11 +1,11 @@
 const CACHE_PREFIX = `mdb:${new URL(self.registration.scope).pathname}:`;
-const SHELL_CACHE = `${CACHE_PREFIX}shell-v4`;
+const SHELL_CACHE = `${CACHE_PREFIX}shell-v5`;
 const DATA_CACHE = `${CACHE_PREFIX}data-v2`;
 const SHELL = [
   "./",
   "./index.html",
   "./assets/styles.css?v=4",
-  "./assets/app.js?v=4",
+  "./assets/app.js?v=5",
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-192.png",
