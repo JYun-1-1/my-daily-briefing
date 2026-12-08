@@ -45,6 +45,22 @@ class EconomyTest(unittest.TestCase):
 
 
 class NewsTest(unittest.TestCase):
+    def test_initial_economy_direct_link_is_macro_relevant(self):
+        now = datetime(2026, 12, 8, tzinfo=UTC)
+        base = {"published_at": "2026-12-07T22:00:00Z"}
+        items = [
+            {**base, "title": "기준금리 전망과 연준 위원 발언", "score": 40,
+             "url": "https://news.google.com/rss/articles/example"},
+            {**base, "title": "부천시립 요양원 고용승계 공모", "score": 21,
+             "url": "https://publisher.example/local"},
+            {**base, "title": "한국 OECD 가입 30년 1인당 GDP 증가", "score": 20,
+             "url": "https://publisher.example/gdp"},
+        ]
+        settings = {"initial_count": 1, "retention_days": 30, "max_count": 3, "title_similarity_threshold": 0.91}
+        ranked = deduplicate_and_rank(items, settings, now, economy=True)
+        self.assertEqual(ranked[0]["url"], "https://publisher.example/gdp")
+        self.assertEqual(len(ranked), len(items))
+
     def test_resolves_only_one_exact_recent_publisher_match_without_fetching(self):
         relay = "https://news.google.com/rss/articles/item?oc=5"
         title = "Central bank holds rates steady after vote"

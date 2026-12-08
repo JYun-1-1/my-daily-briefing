@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from datetime import UTC, datetime, timedelta
 from urllib.parse import quote_plus, urlsplit
 
@@ -26,6 +27,12 @@ ECONOMY_KEYWORDS = {
     "금융시장": (10, ("환율", "원달러", "국채", "채권", "treasury", "yield", "금융시장", "dollar")),
     "경제정책": (10, ("재정정책", "정부 정책", "예산", "fiscal", "treasury department")),
 }
+
+PRIMARY_MACRO_HEADLINE = re.compile(
+    r"기준금리|금통위|금융통화위원회|소비자물가|경제성장률|국내총생산|실업률|고용지표|"
+    r"\b(FOMC|GDP|CPI|PCE|fed funds rate|interest rates?|payrolls?)\b",
+    re.IGNORECASE,
+)
 
 
 def google_news_url(query: str, locale: str, country: str) -> str:
@@ -168,8 +175,7 @@ def deduplicate_and_rank(items: list[dict], settings: dict, now: datetime, *, ec
             if not item["original_url"]:
                 continue
             published = parse_datetime(item.get("published_at"))
-            category, _ = classify_economy(item["title"], "")
-            if published and now - timedelta(days=2) <= published <= now and category in {"통화정책", "경제지표"}:
+            if published and now - timedelta(days=2) <= published <= now and PRIMARY_MACRO_HEADLINE.search(item["title"]):
                 kept.insert(initial - 1, kept.pop(index))
                 break
     return kept[: settings["max_count"]]
