@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T03:34:27Z",
-  "checked_at": "2026-12-08T03:34:27Z",
-  "version_id": "20261208T033427Z",
+  "generated_at": "2026-12-08T03:37:13Z",
+  "checked_at": "2026-12-08T03:37:13Z",
+  "version_id": "20261208T033713Z",
   "timezone": "Asia/Seoul",
   "economy": {
     "bok": {
@@ -592,7 +592,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SDUwRkJid3FsWGI4VFI3ZWRRRVpZdTBtQWJoalB6dVRMTzZXX3ZCc1ZCSVd1NWlRWFZWTHVnNzJjODMtb2NISlRJREx4SHV0LTcyazRiNkx5QmRPcFhsQm92cmdadw?oc=5",
         "via_google_news": true,
-        "rank": 60.69
+        "rank": 60.68
       },
       {
         "id": "1bcd64929288eb9958d5",
@@ -611,7 +611,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95T3I2c2JCV19zejJTYmNnVy1UM0tjQXdjUTNDTzk1SjVCdHdueHJZRVZJUzJTendlY05sRUZLNV9OVDg3b2wxZmNLT0duSjE4RTVRMXJpZWFKOXRwNzYtSzdZd0J0Mk1KSFpUYWtR?oc=5",
         "via_google_news": true,
-        "rank": 59.76
+        "rank": 59.75
       },
       {
         "id": "e004759a00981d7f383e",
@@ -630,7 +630,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUUZnOWR5U0FRNm0xUnpQLW93Wlh6NF9oNHpyX3BPWDl5WFVOWGwxY0V2M2l4Q1RCZnNlVE16OXpPWjNyWFNNWG5hWXhVaGtjWEkzRmdhNmJubVFNNW4yR2x5Zzl3MDZHd1kwaEE3Ty0?oc=5",
         "via_google_news": true,
-        "rank": 58.98
+        "rank": 58.97
       },
       {
         "id": "34e6f97cfb47efeaf3f9",
@@ -687,25 +687,25 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Mc0kxX3U0VUttREgwZUZIR25jLXk4NGY5MWJwbURWYm1QUlBvdzhZc2t3UGJjTTZfVWlaa01VVlN2Zm00Z1djTl96d1N6RkNmZWNVSlhpam43bnhi?oc=5",
         "via_google_news": true,
-        "rank": 58.79
+        "rank": 58.78
       },
       {
-        "id": "a7debada08ca62539c3f",
-        "title": "\"부천시립 노인병원·요양원 수탁기관 공모시 고용승계 명시를\"",
-        "url": "https://www.yna.co.kr/view/AKR20261208082000065",
+        "id": "9314785954e62beb99ae",
+        "title": "한국, OECD 가입 30년 1인당 GDP 2.6배로…출산율은 절반으로 뚝",
+        "url": "https://www.yna.co.kr/view/AKR20261207134600003",
         "source": "연합뉴스",
         "source_id": "yonhap-economy",
-        "author": "황정환",
-        "published_at": "2026-12-08T02:20:04Z",
-        "summary": "(부천=연합뉴스) 황정환 기자 = '부천시립 노인전문병원·요양원 운영 정상화를 위한 시민대책위원회'(이하 대책위)는 8일 3차 수탁기관 모집 공...",
-        "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208082000065_01_i_P2.jpg",
+        "author": "김민지",
+        "published_at": "2026-12-07T22:00:05Z",
+        "summary": "(서울=연합뉴스) 김민지 기자 = 한국이 OECD에 가입한지 30년이 지난 가운데 1인당 GDP 등 소득은 크게 증가한 반면 출산율과 노동생산성...",
+        "image_url": "https://img.yna.co.kr/photo/yna/YH/2021/10/13/PYH2021101313770001300_P2.jpg",
         "category": "경제지표",
         "official": false,
         "score": 21,
-        "original_url": "https://www.yna.co.kr/view/AKR20261208082000065",
+        "original_url": "https://www.yna.co.kr/view/AKR20261207134600003",
         "relay_url": null,
         "via_google_news": false,
-        "rank": 38.9
+        "rank": 38.53
       },
       {
         "id": "b0e11d52dbbe3f33756a",
@@ -762,7 +762,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVV9oc0tER0RtNDRSSl9yUjZqUXhhRU1QVEJNV2JrRUI5QW1VWVppaW5MbElCVmxfNDVQTTZhblI4UDZLRHc2X09fMWJBanlPdjRhR3ZMenRFMVZibFd2TldldkNQUXUwdi1EMDBwMGxJUllfOUxoeHhtTFpRd0MzWA?oc=5",
         "via_google_news": true,
-        "rank": 58.7
+        "rank": 58.69
       },
       {
         "id": "efe16fbd7a65b3606dc1",
@@ -875,7 +875,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkozaFE4YkdrNWxIcFZrb2FCeW5RSDZuUzM3dTVQNHNRQUNqOFdJZnlpdk5RN0NYZl9kNVh3RDJIVXNJakVXekc1dFVqQmVCNjd4QmQ4b3BINTZsU0otRVBsSEhWOGxZcy16eV93Um41bHVuajZOam5VVjFqM1k3aQ?oc=5",
         "via_google_news": true,
-        "rank": 58.57
+        "rank": 58.56
       },
       {
         "id": "24328350d6bde2e838c3",
@@ -891,9 +891,28 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.54,
+        "rank": 58.53,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5"
+      },
+      {
+        "id": "a370a4e00553885f63b1",
+        "title": "[뉴욕 금·채권·달러] 미 국채금리·달러 하락…연준 금리 결정 앞두고 관망세",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EdUVzdm9tLW5lQ194QXhpLUNyVWtlTUtKRmhMT21seV9lUkFuNWdWTFJiU2c3OE9nY0l0ajhuRmlRaFp6SHlnQTZkWnVHYi1hQTY1MDN0bUU?oc=5",
+        "source": "블록미디어",
+        "publisher_url": "https://www.blockmedia.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-07T21:55:01Z",
+        "summary": "[뉴욕 금·채권·달러] 미 국채금리·달러 하락…연준 금리 결정 앞두고 관망세 블록미디어",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EdUVzdm9tLW5lQ194QXhpLUNyVWtlTUtKRmhMT21seV9lUkFuNWdWTFJiU2c3OE9nY0l0ajhuRmlRaFp6SHlnQTZkWnVHYi1hQTY1MDN0bUU?oc=5",
+        "via_google_news": true,
+        "rank": 58.52
       },
       {
         "id": "617e30a02b678b8f4a35",
@@ -981,7 +1000,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.07,
+        "rank": 58.06,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZW9aazM5Mmc2ZjIzd1p5eHc4N0w3ZGNKd3R2LU5VLTczTmJ6bmpvSlJBRTdIRUgwOUEwNFA2M1hvcmNlTDdwWEU1X3ZCaTFzdGRSZXRPbERjVm1kc012V1RkZ0RkMnIxM21PM3dQUXVicFdNWDE2VlB5bWFrYXhkaHJOQTfSAYoBQVVfeXFMUFdkMkJya3h6X3hNYkJjdmtuSmJDd29IQzh3SF9JN0pnVXZGXzdhOWlWS0NOcUxJQ2V4U2xUNk93d0xMdUx6dDdCZmxNT0szQWZ6SkdNQUtBTUl4emg1anljd0lXNXZBSEduYm5WVmhRbzI2dVd1ZTJJZ1lJS1ZnVWp6Q09EQzZpcktn?oc=5"
       },
@@ -999,7 +1018,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 58.02,
+        "rank": 58.01,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUGd0YjhoQlFyS293RTZwWUNDMDNBTzFNanJhVFBRUGRxTUdkMVZpVVZfdU1vNExvRUlPM1lTbFcwTlVZTm1DUW5hSHRaaFR1T3Y4dDdqcWR1SUZ6ZVNtV0JKUHFJalNsVmUydGRubmg?oc=5"
       },
@@ -1090,7 +1109,7 @@
         "official": false,
         "score": 41,
         "via_google_news": true,
-        "rank": 57.83,
+        "rank": 57.82,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZFZYYV9aYkc3OGVYT21KV1V4WE5VR1VLZkR6T3ZPczRncWg1TWJnbkU4by1aWDJ0dHpBbnhsQU14Ny0xMkZwcWdWcUJoeFBCOVFDbEdNNThmWWJYQlRLSzU2UzU4V1JSMkVfTGlSeTRORHRtVVdVTnF1QTIwZGhuSDFHejhHTk1vRnRlSGNrT2hzNkVROThWejlwSXJhRmpBWThoUUY3SlUzZE1PSEU0?oc=5"
       },
@@ -1108,7 +1127,7 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 57.82,
+        "rank": 57.81,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SMlRDbGt0NWdTQ1pmb05fcklzWWhKVXpOVG1iUFRVM1dhR2NGOWdDcGw5N0lPRUE2NHJEbnZJY09TWkp4SEhjSzdndHpTTzlNSnpYOHFzQzh4RVpPZzlwb2NnR2NxT0tsMWZ4TkI0OU95TlU?oc=5"
       },
@@ -1126,27 +1145,9 @@
         "official": false,
         "score": 42,
         "via_google_news": true,
-        "rank": 57.81,
+        "rank": 57.8,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5"
-      },
-      {
-        "id": "0a59875a32bbce877e23",
-        "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
-        "source": "뉴시스",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-07T00:55:34Z",
-        "summary": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "via_google_news": true,
-        "rank": 57.78,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5"
       }
     ],
     "texans": [
@@ -1167,7 +1168,7 @@
         "original_url": "https://www.houstontexans.com/news/in-search-of-momentum-vanderblog",
         "relay_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UaXctLUJQYlI3ZXdmUFJoMnlVejlWZWVTYjJLY09uVXBnVE9BVnhGNkdxbzF2OTZDYTNTYllpX1lHTC1iVnJ6aGhiS05WUVBWd3I3ZU9aU1ZteTF5bHFxdUR5dVVScGNzRkxVN1R2N0xjN2NyeHc?oc=5",
         "via_google_news": false,
-        "rank": 46.18
+        "rank": 46.17
       },
       {
         "id": "a5b07edd163566014e9e",
@@ -1220,7 +1221,7 @@
         "original_url": "https://www.houstontexans.com/news/texans-vs-steelers-by-the-numbers-week-13-2026",
         "relay_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnBRTEhVOEpfUUNrV2JPT1N3SHpBNmkwRFo5Q09tbDhpcnlVT01KYWoxbnlPbmVBRk45RVVodk5abXpmUzFib2NsSi1tWDFmWkpQcDl4Zjd6aW9UQzRtTWZIbHpWSDlVZWIxWTJIdmN1T3dPdXpvTnQ2SjJqWWV5Y3I2MWZCWDFZ?oc=5",
         "via_google_news": false,
-        "rank": 45.46
+        "rank": 45.45
       },
       {
         "id": "c45397e4f95527909d2b",
@@ -1275,7 +1276,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbDM5cVhzeDBDdUdBNTViWHNLMjZDNk9DXzZHSEFRbGdUZ3RGdEVIc0hYU0QyMnRRc0pZRVVscVpGUlNDMk1DM05nUnpfT3FSaXNQaGtYcWhkaVN4Z1VYeWtvOGpPNXlyd2NTRmE2RlVuakdkaWlfNHJJREhGRWpLM1dDR19ubnktcEZtUDlsS2xwcC1mVV9vV1o1bS02RUhkaUYtM3ZPZHJISjVFaGQwQlljTQ?oc=5",
         "via_google_news": true,
-        "rank": 41.89
+        "rank": 41.88
       },
       {
         "id": "eca2306eea70f5807764",
@@ -1312,7 +1313,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjQ0U2RjWVIyV2NkdGNwOVhIMThOczRpamdhX18yNU5oNXlKSk5hdGd0a3hqeFZDX01mSGsxQkRya1RXUkx2RlkyR3FOMjlaM3M2blB5MGlyZFRESjR3SFMzRHhMYnd0Qk85c01hR0hCdll6WWhKNXpnd3BEbzlMM2xfLTBFaXMzdUcwQ2NUVjhyMkVfR090UFdmY2VpUzVtTmoxWklhYzFaLXhLeVA4bG9LLUNvOG8ydFlnZUJfSmY?oc=5",
         "via_google_news": true,
-        "rank": 41.58
+        "rank": 41.57
       },
       {
         "id": "4840ad4a38161e917f04",
@@ -1418,7 +1419,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.82,
+        "rank": 40.81,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXNfdE1vTEFaU3VOM0d0WmNnemxVeWVnb1hhSGhrblRodHEzVlZ6TmxRalVoZXYxUFFrM2U0MEktR2F3UVlEX201Q28tQVlXcmhMZ3E5YkRGRXpnN0ZWMDlFYWtsd2o1c05rVnQ1QmFyenRVVDJ6TEpMQ2piUVZ5cGlfTTg1N1p5LXlLeU5sTQ?oc=5"
       },
@@ -1490,7 +1491,7 @@
         "official": false,
         "score": 24,
         "via_google_news": true,
-        "rank": 40.19,
+        "rank": 40.18,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdldNbXd6a3M0akQ0WXBkYVBCa3pEbHE5NGxla1ZnUHVSOUE5dmpoWlRVLVdUYWc5WnNjamY5elFvamlyYnpuMkctVC1xVEVvRVlRbkFremxBTWJ6ckpUYk0yZ1Y2cm12WmhKUGtvSFdIRUhJSElMc0ZIeUYxNlB1WVBNVXlCMEI3TGQ1ZGFLN191QQ?oc=5"
       },
@@ -1676,7 +1677,7 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPanFPeGE0SGlZdjdpb19XXzBHVHZaRnI4ekcxLUdIbVppU3VUSlZBR3FGYXdudWdSTENkRmxOc3dyUWtVbkxvdlIzaVBSYXRnVEthcnkwNUZPOHZFQjZOcHAyb0NEaWZQak10MGdYZndvU0JEenJjWExBODBMdlVpc0lRY2pJZW9lWkJFYXo2UjRQRFFjSlRwVFNiUXk4Wk43Y01mcV9ROW1ueXo3S3k0TTFpVkkyYzNnNllBRk95WVkzTlpUaGFSS1FBc2FTU1RZblJON195bGVNS21HbmtwVDBMcWdnUDNhN2pF?oc=5",
         "via_google_news": true,
-        "rank": 37.6
+        "rank": 37.59
       },
       {
         "id": "dc67dd259b99f374137a",
@@ -1738,141 +1739,141 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
-      "duration_ms": 2581,
+      "checked_at": "2026-12-08T03:37:13Z",
+      "duration_ms": 3669,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
-      "duration_ms": 1095,
+      "checked_at": "2026-12-08T03:37:13Z",
+      "duration_ms": 562,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
-      "duration_ms": 493,
+      "checked_at": "2026-12-08T03:37:13Z",
+      "duration_ms": 349,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 11,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 91,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 24,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 27,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
+      "checked_at": "2026-12-08T03:37:13Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
-      "item_count": 26,
+      "checked_at": "2026-12-08T03:37:13Z",
+      "item_count": 25,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-08T03:34:27Z",
-      "item_count": 50,
+      "checked_at": "2026-12-08T03:37:13Z",
+      "item_count": 53,
       "message": null
     }
   ]
