@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:33:57Z",
-  "checked_at": "2026-12-10T02:33:57Z",
-  "version_id": "20261210T023357Z",
+  "generated_at": "2026-12-10T02:39:07Z",
+  "checked_at": "2026-12-10T02:39:07Z",
+  "version_id": "20261210T023907Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -185,24 +185,33 @@
       "schedule": [
         {
           "date": "2026-01-28",
-          "status": "결과 확인 중",
-          "result": null,
-          "rate": null,
-          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm"
+          "status": "완료",
+          "result": "동결",
+          "rate": "3.50–3.75%",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+          "decision_verified": true,
+          "released_at": "2026-01-28T19:00:00Z",
+          "change_pp": 0.0
         },
         {
           "date": "2026-03-18",
-          "status": "결과 확인 중",
-          "result": null,
-          "rate": null,
-          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm"
+          "status": "완료",
+          "result": "동결",
+          "rate": "3.50–3.75%",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+          "decision_verified": true,
+          "released_at": "2026-03-18T18:00:00Z",
+          "change_pp": 0.0
         },
         {
           "date": "2026-04-29",
-          "status": "결과 확인 중",
-          "result": null,
-          "rate": null,
-          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm"
+          "status": "완료",
+          "result": "동결",
+          "rate": "3.50–3.75%",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+          "decision_verified": true,
+          "released_at": "2026-04-29T18:00:00Z",
+          "change_pp": 0.0
         },
         {
           "date": "2026-06-17",
@@ -809,6 +818,33 @@
         "top_eligible": false
       },
       {
+        "id": "04ec8205547b1500304a",
+        "title": "[그래픽] 미 FOMC 위원 기준금리 전망",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
+        "source": "연합뉴스",
+        "publisher_url": "https://www.yna.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T23:54:02Z",
+        "summary": "[그래픽] 미 FOMC 위원 기준금리 전망 연합뉴스",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
+        "via_google_news": true,
+        "rank": 91,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
         "id": "cd59daef84e83d3ea96c",
         "title": "US stocks and yields fall; Fed hikes, signals more rate increases",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
@@ -1040,33 +1076,6 @@
         "score": 42,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Vc0xXVlhjOGxfNlFsYW5FN2dleWpTT2w2eWxYNXUwMlVnbGE3OWhoU0ktRUFvU1pRdzFiNHlWMEhkSFd2cEV2cm5xSUxaY1g0QWluX1NyWHR1aVlJaEVLdTFRd1ZBTi1MandMQThxQQ?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "eb82b8389b3538bd4e0f",
-        "title": "[그래픽] 미 FOMC 위원 기준금리 전망",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ya3k4eEZ0cWVIOWhvNXRNYlZ3ZlVsOXpNT3Z0aDVtSk5xVWJjcG1qZXdwOWxzX2RaSWFfb1EtZzZFei1VYnNsRUNrUU5wVnVfaUtUZkkwVkJLbnNrU254NzdtbHVXeXpIcXRVRFFpYVQwcUdV?oc=5",
-        "source": "연합뉴스 한민족센터",
-        "publisher_url": "https://www.koreancenter.or.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T23:54:02Z",
-        "summary": "[그래픽] 미 FOMC 위원 기준금리 전망 연합뉴스 한민족센터",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ya3k4eEZ0cWVIOWhvNXRNYlZ3ZlVsOXpNT3Z0aDVtSk5xVWJjcG1qZXdwOWxzX2RaSWFfb1EtZzZFei1VYnNsRUNrUU5wVnVfaUtUZkkwVkJLbnNrU254NzdtbHVXeXpIcXRVRFFpYVQwcUdV?oc=5",
         "via_google_news": true,
         "rank": 86,
         "rank_breakdown": {
@@ -2372,140 +2381,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
-      "duration_ms": 8335,
+      "checked_at": "2026-12-10T02:39:07Z",
+      "duration_ms": 7436,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
-      "duration_ms": 399,
+      "checked_at": "2026-12-10T02:39:07Z",
+      "duration_ms": 530,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
-      "duration_ms": 312,
+      "checked_at": "2026-12-10T02:39:07Z",
+      "duration_ms": 342,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 19,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
-      "item_count": 32,
+      "checked_at": "2026-12-10T02:39:07Z",
+      "item_count": 31,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
-      "item_count": 25,
+      "checked_at": "2026-12-10T02:39:07Z",
+      "item_count": 27,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 47,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 17,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:33:57Z",
+      "checked_at": "2026-12-10T02:39:07Z",
       "item_count": 94,
       "message": null
     }
