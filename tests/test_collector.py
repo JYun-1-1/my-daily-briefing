@@ -44,6 +44,7 @@ class EconomyTest(unittest.TestCase):
             _parse_fed_range("target range for the federal funds rate at 5-1/4 to 5-1/2 percent"),
             (5.25, 5.5),
         )
+        self.assertEqual((3.5, 3.75), _parse_fed_range("target range for the federal funds rate at 3‑1/2 to 3‑3/4 percent"))
 
     def test_fed_hike_cut_hold_and_compact_fractions(self):
         for verb, value, bounds, result in (

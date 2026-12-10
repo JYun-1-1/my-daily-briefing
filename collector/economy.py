@@ -229,10 +229,11 @@ def fetch_bok(client: HttpClient, sources: dict, now: datetime, previous_policy:
 
 
 FED_NUMBER = r"(?:\d+(?:\.\d+)?(?:[- ]\d+/\d+|[¼½¾])?|\d+/\d+|[¼½¾])"
+FED_FRACTION_PUNCTUATION = str.maketrans({"‑": "-", "‐": "-", "−": "-", "⁄": "/"})
 
 
 def _parse_fed_range(text: str) -> tuple[float, float] | None:
-    compact = re.sub(r"\s+", " ", text)
+    compact = re.sub(r"\s+", " ", text.translate(FED_FRACTION_PUNCTUATION))
     match = re.search(
         rf"target range.{{0,180}}?\b(?:at|to|of)\s+({FED_NUMBER})\s*(?:to|[–—-])\s*({FED_NUMBER})\s*(?:percent|%)",
         compact, re.I,
@@ -271,7 +272,7 @@ def _fed_change(text: str, action: str) -> float | None:
     match = re.search(
         rf"\b(?:Committee|FOMC)\s+(?:decided|agreed|voted)\s+to\s+(?:raise|increase|lower|reduce|cut)\b"
         rf".{{0,120}}?\bby\s+({FED_NUMBER})\s*(percentage points?|basis points?)",
-        text, re.I,
+        text.translate(FED_FRACTION_PUNCTUATION), re.I,
     )
     if not match:
         return None
