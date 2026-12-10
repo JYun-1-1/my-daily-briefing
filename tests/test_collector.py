@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from collector.economy import _fed_statement, _parse_bok_statement, _parse_fed_range, fetch_fed
+from collector.economy import _bok_change, _fed_change, _fed_statement, _parse_bok_statement, _parse_fed_range, fetch_fed
 from collector.article_links import prefer_publisher_links
 from collector.forecasts import collect_forecasts, same_article, select_forecasts
 from collector.main import ROOT, collect, load_json
@@ -70,8 +70,8 @@ class EconomyTest(unittest.TestCase):
                     return SimpleNamespace(text=calendar)
                 if not published:
                     raise HTTPError("404")
-                return SimpleNamespace(text='<p class="article__time">December 09, 2026</p>'
-                                       'The Committee decided to maintain the target range for the federal funds rate at 4 to 4¼ percent.')
+                return SimpleNamespace(content=('<p class="article__time">December 09, 2026</p>'
+                                       'The Committee decided to maintain the target range for the federal funds rate at 4 to 4¼ percent.').encode())
             return fetch_fed(SimpleNamespace(get=get), cfg, now, old)
         before = collect_at(datetime(2026, 12, 9, 18, 59, tzinfo=UTC))
         pending = collect_at(datetime(2026, 12, 9, 19, 5, tzinfo=UTC))
@@ -81,6 +81,13 @@ class EconomyTest(unittest.TestCase):
                          (pending["schedule"][0]["status"], pending["decision_date"], pending["rate"]))
         self.assertEqual(("완료", "2026-12-09", "동결", "2027-01-27"),
                          (after["schedule"][0]["status"], after["decision_date"], after["decision"], after["next_decision_date"]))
+        self.assertEqual(0, after["change_pp"])
+
+    def test_official_change_amounts_are_signed(self):
+        self.assertEqual(.25, _fed_change("The Committee decided to raise the target range for the federal funds rate by 1/4\u202fpercentage point", "인상"))
+        self.assertEqual(-.5, _fed_change("The Committee decided to lower the target range for the federal funds rate by 50 basis points", "인하"))
+        self.assertIsNone(_fed_change("The Committee decided to raise the target range for the federal funds rate to 4 to 4.25 percent", "인상"))
+        self.assertEqual(.25, _bok_change("기준금리를 3.00%에서 3.25%로 0.25%p 상향 조정", 3.25, "인상", None))
 
     def test_supplemental_collection_uses_eastern_dst(self):
         for month, utc_hour in ((7, 18), (12, 19)):

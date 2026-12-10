@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:27:17Z",
-  "checked_at": "2026-12-10T00:27:17Z",
-  "version_id": "20261210T002717Z",
+  "generated_at": "2026-12-10T02:22:40Z",
+  "checked_at": "2026-12-10T02:22:40Z",
+  "version_id": "20261210T022240Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -11,6 +11,7 @@
       "rate": "3.25%",
       "decision_date": "2026-11-26",
       "decision": "인상",
+      "change_pp": 0.25,
       "outlook": {
         "label": "확인 가능한 정형 전망 데이터 없음",
         "type": "unavailable",
@@ -34,7 +35,8 @@
           "result": "동결",
           "rate": "2.50%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=10095711&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.0
         },
         {
           "date": "2026-02-26",
@@ -42,7 +44,8 @@
           "result": "동결",
           "rate": "2.50%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=10096670&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.0
         },
         {
           "date": "2026-04-10",
@@ -50,7 +53,8 @@
           "result": "동결",
           "rate": "2.50%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=10097452&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.0
         },
         {
           "date": "2026-05-28",
@@ -58,7 +62,8 @@
           "result": "동결",
           "rate": "2.50%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=10098188&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.0
         },
         {
           "date": "2026-07-16",
@@ -66,7 +71,8 @@
           "result": "인상",
           "rate": "2.75%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11062942&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.25
         },
         {
           "date": "2026-08-27",
@@ -74,7 +80,8 @@
           "result": "인상",
           "rate": "3.00%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11064191&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.25
         },
         {
           "date": "2026-10-22",
@@ -82,7 +89,8 @@
           "result": "동결",
           "rate": "3.00%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11065823&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.0
         },
         {
           "date": "2026-11-26",
@@ -90,7 +98,8 @@
           "result": "인상",
           "rate": "3.25%",
           "source_url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067084&menuNo=200690",
-          "decision_verified": true
+          "decision_verified": true,
+          "change_pp": 0.25
         },
         {
           "date": "2027-01-14",
@@ -155,6 +164,7 @@
       "rate": "4.00–4.25%",
       "decision_date": "2026-12-09",
       "decision": "인상",
+      "change_pp": 0.25,
       "released_at": "2026-12-09T19:00:00Z",
       "rate_verification": {
         "status": "matched",
@@ -237,7 +247,8 @@
           "rate": "4.00–4.25%",
           "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
           "decision_verified": true,
-          "released_at": "2026-12-09T19:00:00Z"
+          "released_at": "2026-12-09T19:00:00Z",
+          "change_pp": 0.25
         },
         {
           "date": "2027-01-27",
@@ -402,14 +413,14 @@
           },
           {
             "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
             "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-            "publisher_url": "https://www.newsis.com",
-            "source": "뉴시스",
-            "published_at": "2026-12-09T02:58:34Z",
+            "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
+            "publisher_url": "https://busan.fnnews.com",
+            "source": "부산파이낸셜뉴스",
+            "published_at": "2026-12-09T02:59:00Z",
             "source_id": "forecast-kr-analysis",
-            "id": "8dcbc5dacc423f8c5dee",
+            "id": "3c25959487e05cf68bf9",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -478,12 +489,30 @@
             "older": false
           },
           {
+            "title": "Fed's Warsh signals dot plot's days are numbered",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+            "publisher_url": "https://www.reuters.com",
+            "source": "Reuters",
+            "published_at": "2026-12-09T23:15:23Z",
+            "source_id": "forecast-us-analysis",
+            "id": "806fa27e6346f1a9a03c",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-09",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
             "title": "How the Fed’s Dot Plot Predicts Interest Rates",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
             "original_url": null,
             "relay_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
             "publisher_url": "https://www.bloomberg.com",
-            "source": "Bloomberg",
+            "source": "Bloomberg.com",
             "published_at": "2026-12-09T22:03:27Z",
             "source_id": "forecast-us-analysis",
             "id": "78290d58ad9de423d7ab",
@@ -502,7 +531,7 @@
             "relay_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVlocllEMWZrMUNEb0JxbG0yMTZqZmpqQks2eDF5a3ByZ1Y1VHkzTUpPMlRtSnBNSnlJRE5JejFlV2lJNHV1emNGUVk4ZEE4dVhxLTMtdXhPTl9weU1qb0Jnak5QNXRZY3JCWEJtd2RhSE01dTkwNUdyb09kWFVNYW9GMlYxeWtyMHhaUTJva1BtWC1nOVBMZ3MxV19CZmlCRGxjMXVSWGpGOC12NTRqNW9DdnQ3X0U0RGNYelVxRUpGVGk1UElOYkRrRWdVWngtMWVxSzBGWjNwWTdJeEg4?oc=5",
             "publisher_url": "https://www.cnbc.com",
             "source": "CNBC",
-            "published_at": "2026-12-09T20:12:12Z",
+            "published_at": "2026-12-09T19:49:00Z",
             "source_id": "forecast-us-analysis",
             "id": "7f62cff792c255eb42c1",
             "kind": "analysis",
@@ -519,28 +548,10 @@
             "original_url": null,
             "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5",
             "publisher_url": "https://www.bloomberg.com",
-            "source": "Bloomberg",
+            "source": "Bloomberg.com",
             "published_at": "2026-12-09T19:40:21Z",
             "source_id": "forecast-us-analysis",
             "id": "fe6da2e014eba4183d3a",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-09",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "Return of the 'black box'? Fed's next dot plot could be its last",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
-            "publisher_url": "https://www.reuters.com",
-            "source": "Reuters",
-            "published_at": "2026-12-09T19:08:11Z",
-            "source_id": "forecast-us-analysis",
-            "id": "3536f01c65ea375b5239",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -555,7 +566,7 @@
             "original_url": null,
             "relay_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHdmbnkyUDRRVjRSdnNZY1BXendBSFZKbC1RQ19XdndBQ0NiaE1EVkZoYk5hUmpiSTFHV3NyRC1rSTFvQi1fdWNGSmlwdjdKTEpyZ0xVYVpFeEVHLWNfZ0wxOFRYd0xnSGk5ZFhRZFRrb0xuNVJDbXczSlJzMThiY2J2ek1jTm4wRFNkU1h5dDlFemNEbVlNb21zTGdTRmdlTExLeVFxUXBoZw?oc=5",
             "publisher_url": "https://www.bloomberg.com",
-            "source": "Bloomberg",
+            "source": "Bloomberg.com",
             "published_at": "2026-12-09T19:01:02Z",
             "source_id": "forecast-us-analysis",
             "id": "12dd987ab01dbfb4002e",
@@ -636,32 +647,6 @@
   "news": {
     "economy": [
       {
-        "id": "4c87573192927e4705e2",
-        "title": "Federal Reserve issues FOMC statement",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "source": "Federal Reserve Monetary Policy",
-        "source_id": "fed-monetary",
-        "author": null,
-        "published_at": "2026-12-09T19:00:00Z",
-        "summary": "Federal Reserve issues FOMC statement",
-        "image_url": null,
-        "category": "통화정책",
-        "official": true,
-        "score": 42,
-        "original_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "relay_url": null,
-        "via_google_news": false,
-        "rank": 100,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 10
-        },
-        "rank_reason": "decision",
-        "top_eligible": true
-      },
-      {
         "id": "b8586894393386ff8573",
         "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
@@ -677,6 +662,60 @@
         "score": 21,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "via_google_news": true,
+        "rank": 98,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "decision",
+        "top_eligible": true
+      },
+      {
+        "id": "6013e61298e03fdf02ef",
+        "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
+        "source": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T00:44:30Z",
+        "summary": "Fed Raises Rates as Officials Signal More Increases Ahead The New York Times",
+        "image_url": null,
+        "category": "경제",
+        "official": false,
+        "score": 0,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
+        "via_google_news": true,
+        "rank": 98,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "decision",
+        "top_eligible": true
+      },
+      {
+        "id": "1270d65353dd39e93fe4",
+        "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+        "source": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-09T22:21:45Z",
+        "summary": "VIEW Fed unanimously raises rates; Treasury yields pull back Reuters",
+        "image_url": null,
+        "category": "금융시장",
+        "official": false,
+        "score": 12,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
         "via_google_news": true,
         "rank": 98,
         "rank_breakdown": {
@@ -743,6 +782,33 @@
         "top_eligible": true
       },
       {
+        "id": "06ecf31b79e4806b4547",
+        "title": "Why US Fed Hiked Interest Rates And What It Means For India, World Economy",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pMHU1X3BKVDE5ZEZIWlJOb2tzclh0X2JtRWJZQ3NfY0g3UTAydndCR2t1YWJFd1F1Z29PNURRamxGX0RGS0ttaXZUYzVnTmdjeXlJ?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "publisher_url": "https://twaslnews1.twaslnews.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T01:57:55Z",
+        "summary": "Why US Fed Hiked Interest Rates And What It Means For India, World Economy شبكة تواصل الإخبارية",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pMHU1X3BKVDE5ZEZIWlJOb2tzclh0X2JtRWJZQ3NfY0g3UTAydndCR2t1YWJFd1F1Z29PNURRamxGX0RGS0ttaXZUYzVnTmdjeXlJ?oc=5",
+        "via_google_news": true,
+        "rank": 93,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "decision",
+        "top_eligible": false
+      },
+      {
         "id": "cd59daef84e83d3ea96c",
         "title": "US stocks and yields fall; Fed hikes, signals more rate increases",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
@@ -767,60 +833,6 @@
           "source": 3
         },
         "rank_reason": "decision",
-        "top_eligible": true
-      },
-      {
-        "id": "512a8bcb8fdc949829d5",
-        "title": "Fed unanimously raises rates; Treasury yields pull back",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
-        "source": "Yahoo Finance",
-        "publisher_url": "https://finance.yahoo.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T21:07:41Z",
-        "summary": "Fed unanimously raises rates; Treasury yields pull back Yahoo Finance",
-        "image_url": null,
-        "category": "금융시장",
-        "official": false,
-        "score": 12,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "decision",
-        "top_eligible": false
-      },
-      {
-        "id": "38a18b8a2f454460020e",
-        "title": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치]",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OG5tazNpVzdrUFF5YS15ZFZSY0RIc05jWW54QTN4Q1FRVnFQdktqcXVWdkxqYzJPMDJFT1pnX1ZFVmQtTTFIN0d5aDVYZlNTLXhwalBaLWoyZw?oc=5",
-        "source": "한국경제",
-        "publisher_url": "https://www.hankyung.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T19:02:26Z",
-        "summary": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치] 한국경제",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OG5tazNpVzdrUFF5YS15ZFZSY0RIc05jWW54QTN4Q1FRVnFQdktqcXVWdkxqYzJPMDJFT1pnX1ZFVmQtTTFIN0d5aDVYZlNTLXhwalBaLWoyZw?oc=5",
-        "via_google_news": true,
-        "rank": 89,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "outlook",
         "top_eligible": false
       },
       {
@@ -848,87 +860,6 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": false
-      },
-      {
-        "id": "5f11cabeaef7cc32d53a",
-        "title": "Federal Reserve raises rates again, with another hike expected in January",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
-        "source": "ABC7 Los Angeles",
-        "publisher_url": "https://abc7.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T19:18:45Z",
-        "summary": "Federal Reserve raises rates again, with another hike expected in January ABC7 Los Angeles",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "7e63af14b090b5dd09f5",
-        "title": "What the Fed's rate hike — and more likely hikes next year — mean for you",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
-        "source": "Business Insider",
-        "publisher_url": "https://www.businessinsider.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T19:00:00Z",
-        "summary": "What the Fed's rate hike — and more likely hikes next year — mean for you Business Insider",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "33c6fe06956a975e4ef2",
-        "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
-        "source": "Investopedia",
-        "publisher_url": "https://www.investopedia.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T19:04:47Z",
-        "summary": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 Investopedia",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
         "top_eligible": false
       },
       {
@@ -986,6 +917,60 @@
         "top_eligible": false
       },
       {
+        "id": "3778978b6af385c09bd8",
+        "title": "美 연준, 기준금리 0.25%p 인상…내년에도 두 차례 추가 인상 전망",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcHdKYl9laVlYQ3ZrUWkzalprNWhDUWw2VnJDSDJqZ1N2TC1SdERfRWZONmtzWUF5bzN1c19DQ3k1WHFFOXVwOWs0UE4xaTB1YUdUazFn?oc=5",
+        "source": "뉴스21 통신",
+        "publisher_url": "https://www.news21tongsin.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-10T02:01:13Z",
+        "summary": "美 연준, 기준금리 0.25%p 인상…내년에도 두 차례 추가 인상 전망 뉴스21 통신",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcHdKYl9laVlYQ3ZrUWkzalprNWhDUWw2VnJDSDJqZ1N2TC1SdERfRWZONmtzWUF5bzN1c19DQ3k1WHFFOXVwOWs0UE4xaTB1YUdUazFn?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "b796a3136537cd4d8f15",
+        "title": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\"",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
+        "source": "YTN",
+        "publisher_url": "https://www.ytn.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-10T00:31:00Z",
+        "summary": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\" YTN",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
         "id": "74322c9d113ec71cbf60",
         "title": "美 연준 의장 \"금리인하, 물가 상승률 2% 복귀에 도움될 것\"",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SQnpMMHkzaXpQZmQxUGxkT2tkaEJFNmNLYzdQdzZ1clpjWFNtWmNLLThHSDhJYnhWVTJTTmlBdWxyTUo0TDVuNHJDWQ?oc=5",
@@ -1001,60 +986,6 @@
         "score": 41,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SQnpMMHkzaXpQZmQxUGxkT2tkaEJFNmNLYzdQdzZ1clpjWFNtWmNLLThHSDhJYnhWVTJTTmlBdWxyTUo0TDVuNHJDWQ?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "7d2cbac42df55f84fc38",
-        "title": "[속보]美연준의장 \"인플레 여전히 높아…금리인상, 물가안정 도움\"",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BWkdtMS1LaDhpVmNwRVdHWkZjb2U1dDJXZ2cxemwxalVaUk93TUNnZl9KNllPanRKNU1WcFJ6S1htdkJSM2F0OTNZM2twWVhkQWxwMk9YRGY1dWxmaFRwRmg3LUN6M3lF0gFuQVVfeXFMTTJ4clY4VU5YZjJLR3g3dGtuMW1BeHFfYVFWQmhfd2NVRGd4b1NLTnV4ZWdZenhiNGNKTXltNm5pQUZPc2daOTNZVjYySmc5bFZ5eG1Jd3RNR0Vpa3B5Vi12d01OcDNka18tX0ZWRHc?oc=5",
-        "source": "머니투데이",
-        "publisher_url": "https://www.mt.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T19:50:03Z",
-        "summary": "[속보]美연준의장 \"인플레 여전히 높아…금리인상, 물가안정 도움\" 머니투데이",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BWkdtMS1LaDhpVmNwRVdHWkZjb2U1dDJXZ2cxemwxalVaUk93TUNnZl9KNllPanRKNU1WcFJ6S1htdkJSM2F0OTNZM2twWVhkQWxwMk9YRGY1dWxmaFRwRmg3LUN6M3lF0gFuQVVfeXFMTTJ4clY4VU5YZjJLR3g3dGtuMW1BeHFfYVFWQmhfd2NVRGd4b1NLTnV4ZWdZenhiNGNKTXltNm5pQUZPc2daOTNZVjYySmc5bFZ5eG1Jd3RNR0Vpa3B5Vi12d01OcDNka18tX0ZWRHc?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "7e862173d16c2ed30b1f",
-        "title": "미 연준, 기준금리 0.25%P 인상…내년 두차례 추가 인상 전망",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qTk9RODFwNHZuMVFmSW42ay1CdjRzSDBjelFXOGp5R1ZRVXVhVG9DMXl2R2dPaWJUcFNDWjlkM25oYXlnaEpkU0Z5d2lKYzF1MmFuX2YxcmFVV3h3ZHJVeDE1enNHX2dsNEhWZm14V3J1NG1abzdqRmp4dw?oc=5",
-        "source": "부산일보",
-        "publisher_url": "https://mobile.busan.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T21:49:43Z",
-        "summary": "미 연준, 기준금리 0.25%P 인상…내년 두차례 추가 인상 전망 부산일보",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qTk9RODFwNHZuMVFmSW42ay1CdjRzSDBjelFXOGp5R1ZRVXVhVG9DMXl2R2dPaWJUcFNDWjlkM25oYXlnaEpkU0Z5d2lKYzF1MmFuX2YxcmFVV3h3ZHJVeDE1enNHX2dsNEhWZm14V3J1NG1abzdqRmp4dw?oc=5",
         "via_google_news": true,
         "rank": 86,
         "rank_breakdown": {
@@ -1094,33 +1025,6 @@
         "top_eligible": false
       },
       {
-        "id": "17c1c266232a6df50006",
-        "title": "미 연준, 기준금리 0.25%p 인상…“내년 2회 인상 전망”",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQTlMWG53NHlkcVhfendnZDhhY1pNMFQtS1JrQ2xzYXhCWE9qRVpOODRHbGZrQXFKdEd0Z2R5QTdwSm9qMno4ODF4Z05iU0xnMEhQVW9WTHdVY0k?oc=5",
-        "source": "KBS 뉴스",
-        "publisher_url": "https://news.kbs.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T19:09:00Z",
-        "summary": "미 연준, 기준금리 0.25%p 인상…“내년 2회 인상 전망” KBS 뉴스",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQTlMWG53NHlkcVhfendnZDhhY1pNMFQtS1JrQ2xzYXhCWE9qRVpOODRHbGZrQXFKdEd0Z2R5QTdwSm9qMno4ODF4Z05iU0xnMEhQVW9WTHdVY0k?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
         "id": "7beafd7cc9980f88a993",
         "title": "미국 연방준비제도, 기준금리 인상 단행...내년 2차례 인상 전망",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Vc0xXVlhjOGxfNlFsYW5FN2dleWpTT2w2eWxYNXUwMlVnbGE3OWhoU0ktRUFvU1pRdzFiNHlWMEhkSFd2cEV2cm5xSUxaY1g0QWluX1NyWHR1aVlJaEVLdTFRd1ZBTi1MandMQThxQQ?oc=5",
@@ -1136,33 +1040,6 @@
         "score": 42,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Vc0xXVlhjOGxfNlFsYW5FN2dleWpTT2w2eWxYNXUwMlVnbGE3OWhoU0ktRUFvU1pRdzFiNHlWMEhkSFd2cEV2cm5xSUxaY1g0QWluX1NyWHR1aVlJaEVLdTFRd1ZBTi1MandMQThxQQ?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "b4e51f030e37ce9dd221",
-        "title": "美, 12월 기준금리 25bp 인상…시장 전망치 부합",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WcDVaWTlBUXZPajBsRXVXbkxBeWdneWZSazFJX2RTdTBYeldvWGRiVTA1Q0pBY2xQTWhFSHlKdXlsRUJIRVlXYUFvczJVSTEx?oc=5",
-        "source": "블루밍비트",
-        "publisher_url": "https://bloomingbit.io",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T19:01:10Z",
-        "summary": "美, 12월 기준금리 25bp 인상…시장 전망치 부합 블루밍비트",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WcDVaWTlBUXZPajBsRXVXbkxBeWdneWZSazFJX2RTdTBYeldvWGRiVTA1Q0pBY2xQTWhFSHlKdXlsRUJIRVlXYUFvczJVSTEx?oc=5",
         "via_google_news": true,
         "rank": 86,
         "rank_breakdown": {
@@ -1202,6 +1079,60 @@
         "top_eligible": false
       },
       {
+        "id": "40b2ac72f72568a0b09f",
+        "title": "기준금리 올린 美 연준, 내년 물가·성장 전망도 상향",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00YV95RG5yOU9oRUlZMlhUbjlMeGgxdlNXQWY0MHBvLThtT0o1Z2Nib3N1UzdzVTFiZzdDdEl2blktYjF4TzN3WEFENy1GczNCR1N0ckFJM2NZTFJKcmZBSWhoQQ?oc=5",
+        "source": "더구루",
+        "publisher_url": "https://www.theguru.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-10T01:33:49Z",
+        "summary": "기준금리 올린 美 연준, 내년 물가·성장 전망도 상향 더구루",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00YV95RG5yOU9oRUlZMlhUbjlMeGgxdlNXQWY0MHBvLThtT0o1Z2Nib3N1UzdzVTFiZzdDdEl2blktYjF4TzN3WEFENy1GczNCR1N0ckFJM2NZTFJKcmZBSWhoQQ?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "38a18b8a2f454460020e",
+        "title": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치]",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OG5tazNpVzdrUFF5YS15ZFZSY0RIc05jWW54QTN4Q1FRVnFQdktqcXVWdkxqYzJPMDJFT1pnX1ZFVmQtTTFIN0d5aDVYZlNTLXhwalBaLWoyZw?oc=5",
+        "source": "한국경제",
+        "publisher_url": "https://www.hankyung.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T19:02:26Z",
+        "summary": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치] 한국경제",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OG5tazNpVzdrUFF5YS15ZFZSY0RIc05jWW54QTN4Q1FRVnFQdktqcXVWdkxqYzJPMDJFT1pnX1ZFVmQtTTFIN0d5aDVYZlNTLXhwalBaLWoyZw?oc=5",
+        "via_google_news": true,
+        "rank": 84,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
         "id": "fa7e13b383112e13dd06",
         "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lY1M4OEtHMW1QNVhFbzdubnRWb1FHTzhiSlZ0aGNzVnJSOEJKOEZlTlRHUmt3ckJVNHlob3RWWDhJSTNNMzlOZVFPMlZtOFR5UjN2OER5aDFSQQ?oc=5",
@@ -1226,32 +1157,6 @@
           "source": 6
         },
         "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "f9f9078249277d08a8d8",
-        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-        "source": "Federal Reserve Monetary Policy",
-        "source_id": "fed-monetary",
-        "author": null,
-        "published_at": "2026-12-09T19:00:00Z",
-        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "image_url": null,
-        "category": "통화정책",
-        "official": true,
-        "score": 42,
-        "original_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-        "relay_url": null,
-        "via_google_news": false,
-        "rank": 82,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 10
-        },
-        "rank_reason": "general",
         "top_eligible": false
       },
       {
@@ -1282,21 +1187,21 @@
         "top_eligible": false
       },
       {
-        "id": "5d0be3adf03e8a5e46cd",
-        "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVGxlZFB3eWZZNmRhUG55eFp2MFdMcHhoMDBXaUhfUGJLZ1BMTk41dFRLMTg3XzloQzNNTHlEM3BnSWVjbDVMUTJzamxqUmY4UVFIS3hSYVpidWRiSlk0a1hwb09yT3JWYzNkanNVYUtCdw?oc=5",
-        "source": "한양경제",
-        "publisher_url": "https://www.hanyangeconomy.com",
-        "source_id": "google-economy-ko",
+        "id": "5f11cabeaef7cc32d53a",
+        "title": "Federal Reserve raises rates again, with another hike expected in January",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
+        "source": "ABC7 Los Angeles",
+        "publisher_url": "https://abc7.com",
+        "source_id": "google-economy-us",
         "author": null,
-        "published_at": "2026-12-09T13:56:50Z",
-        "summary": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 한양경제",
+        "published_at": "2026-12-09T19:18:45Z",
+        "summary": "Federal Reserve raises rates again, with another hike expected in January ABC7 Los Angeles",
         "image_url": null,
         "category": "통화정책",
         "official": false,
-        "score": 43,
+        "score": 41,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVGxlZFB3eWZZNmRhUG55eFp2MFdMcHhoMDBXaUhfUGJLZ1BMTk41dFRLMTg3XzloQzNNTHlEM3BnSWVjbDVMUTJzamxqUmY4UVFIS3hSYVpidWRiSlk0a1hwb09yT3JWYzNkanNVYUtCdw?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
         "via_google_news": true,
         "rank": 81,
         "rank_breakdown": {
@@ -1306,6 +1211,193 @@
           "source": 3
         },
         "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "7e63af14b090b5dd09f5",
+        "title": "What the Fed's rate hike — and more likely hikes next year — mean for you",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
+        "source": "Business Insider",
+        "publisher_url": "https://www.businessinsider.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-09T19:00:00Z",
+        "summary": "What the Fed's rate hike — and more likely hikes next year — mean for you Business Insider",
+        "image_url": null,
+        "category": "경제",
+        "official": false,
+        "score": 0,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "33c6fe06956a975e4ef2",
+        "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
+        "source": "Investopedia",
+        "publisher_url": "https://www.investopedia.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-09T19:04:47Z",
+        "summary": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 Investopedia",
+        "image_url": null,
+        "category": "경제",
+        "official": false,
+        "score": 0,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "7d2cbac42df55f84fc38",
+        "title": "[속보]美연준의장 \"인플레 여전히 높아…금리인상, 물가안정 도움\"",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BWkdtMS1LaDhpVmNwRVdHWkZjb2U1dDJXZ2cxemwxalVaUk93TUNnZl9KNllPanRKNU1WcFJ6S1htdkJSM2F0OTNZM2twWVhkQWxwMk9YRGY1dWxmaFRwRmg3LUN6M3lF0gFuQVVfeXFMTTJ4clY4VU5YZjJLR3g3dGtuMW1BeHFfYVFWQmhfd2NVRGd4b1NLTnV4ZWdZenhiNGNKTXltNm5pQUZPc2daOTNZVjYySmc5bFZ5eG1Jd3RNR0Vpa3B5Vi12d01OcDNka18tX0ZWRHc?oc=5",
+        "source": "머니투데이",
+        "publisher_url": "https://www.mt.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T19:50:03Z",
+        "summary": "[속보]美연준의장 \"인플레 여전히 높아…금리인상, 물가안정 도움\" 머니투데이",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BWkdtMS1LaDhpVmNwRVdHWkZjb2U1dDJXZ2cxemwxalVaUk93TUNnZl9KNllPanRKNU1WcFJ6S1htdkJSM2F0OTNZM2twWVhkQWxwMk9YRGY1dWxmaFRwRmg3LUN6M3lF0gFuQVVfeXFMTTJ4clY4VU5YZjJLR3g3dGtuMW1BeHFfYVFWQmhfd2NVRGd4b1NLTnV4ZWdZenhiNGNKTXltNm5pQUZPc2daOTNZVjYySmc5bFZ5eG1Jd3RNR0Vpa3B5Vi12d01OcDNka18tX0ZWRHc?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "17c1c266232a6df50006",
+        "title": "미 연준, 기준금리 0.25%p 인상…“내년 2회 인상 전망”",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQTlMWG53NHlkcVhfendnZDhhY1pNMFQtS1JrQ2xzYXhCWE9qRVpOODRHbGZrQXFKdEd0Z2R5QTdwSm9qMno4ODF4Z05iU0xnMEhQVW9WTHdVY0k?oc=5",
+        "source": "KBS 뉴스",
+        "publisher_url": "https://news.kbs.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T19:09:00Z",
+        "summary": "미 연준, 기준금리 0.25%p 인상…“내년 2회 인상 전망” KBS 뉴스",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQTlMWG53NHlkcVhfendnZDhhY1pNMFQtS1JrQ2xzYXhCWE9qRVpOODRHbGZrQXFKdEd0Z2R5QTdwSm9qMno4ODF4Z05iU0xnMEhQVW9WTHdVY0k?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "b4e51f030e37ce9dd221",
+        "title": "美, 12월 기준금리 25bp 인상…시장 전망치 부합",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WcDVaWTlBUXZPajBsRXVXbkxBeWdneWZSazFJX2RTdTBYeldvWGRiVTA1Q0pBY2xQTWhFSHlKdXlsRUJIRVlXYUFvczJVSTEx?oc=5",
+        "source": "블루밍비트",
+        "publisher_url": "https://bloomingbit.io",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T19:01:10Z",
+        "summary": "美, 12월 기준금리 25bp 인상…시장 전망치 부합 블루밍비트",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WcDVaWTlBUXZPajBsRXVXbkxBeWdneWZSazFJX2RTdTBYeldvWGRiVTA1Q0pBY2xQTWhFSHlKdXlsRUJIRVlXYUFvczJVSTEx?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "96c8a405a66ea496d0e0",
+        "title": "매파 연준에도 엔/달러환율 소폭 하락…美장기금리 하락 영향",
+        "url": "https://www.yna.co.kr/view/AKR20261210086200073",
+        "source": "연합뉴스",
+        "source_id": "yonhap-economy",
+        "author": "조성미",
+        "published_at": "2026-12-10T01:53:47Z",
+        "summary": "(도쿄=연합뉴스) 조성미 특파원 = 미국 중앙은행 연방준비제도(Fed·연준)의 기준금리 인상에도 10일 도쿄 외환시장에서 엔/달러 환율은 미국 ...",
+        "image_url": "https://img.yna.co.kr/photo/cms/2023/01/19/83/PCM20230119000083990_P2.jpg",
+        "category": "통화정책",
+        "official": false,
+        "score": 43,
+        "original_url": "https://www.yna.co.kr/view/AKR20261210086200073",
+        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FcXRiVTIzdndWUlBraTNkNm9TU0VESzAxejgwTmhLLWpweG5OUC1KSm1BTVNwU2Ytbk1fUXNuZllxYWx5dTZOc1Q4Wmdhd2hZMmpmMjZvQXk0Q0nSAWBBVV95cUxPLUdUVDZ4M1MyUnNfaGhTaFhVcnRWNmU3SG1PUFdmOG9yUVQ2enVGNXZDR2FoUXY5YTd1R08waDNTZmJVWUpDRFEtNUJ3dUhCWHg1Vi1ncWdYekstalJzR1Q?oc=5",
+        "via_google_news": false,
+        "rank": 80,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 12,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "0cc39a988c64307a965a",
+        "title": "[특징주] 美연준 금리인상에 부동산·리츠 약세…SK리츠 장중 3%↓",
+        "url": "https://www.yna.co.kr/view/AKR20261210078700008",
+        "source": "연합뉴스",
+        "source_id": "yonhap-economy",
+        "author": "이지헌",
+        "published_at": "2026-12-10T01:33:09Z",
+        "summary": "(서울=연합뉴스) 이지헌 기자 = 미국 연방준비제도(Fed·연준)가 기준금리를 인상하면서 10일 국내 증시에서 금리 상승에 민감한 리츠(REIT...",
+        "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210078700008_01_i_P2.jpg",
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": "https://www.yna.co.kr/view/AKR20261210078700008",
+        "relay_url": null,
+        "via_google_news": false,
+        "rank": 80,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 12,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "general",
         "top_eligible": false
       },
       {
@@ -1411,87 +1503,6 @@
         },
         "rank_reason": "general",
         "top_eligible": false
-      },
-      {
-        "id": "f37b700c4bcd9beae8d9",
-        "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-        "source": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T21:29:47Z",
-        "summary": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields Reuters",
-        "image_url": null,
-        "category": "금융시장",
-        "official": false,
-        "score": 11,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "4a6fb80dc29a824ac506",
-        "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-        "source": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T23:05:36Z",
-        "summary": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap Bloomberg",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "3be3413e3336f5b7ef40",
-        "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
-        "source": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T00:00:00Z",
-        "summary": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes Bloomberg",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
       }
     ],
     "texans": [
@@ -1541,6 +1552,33 @@
           "importance": 30,
           "relevance": 20,
           "source": 8
+        },
+        "rank_reason": "injury",
+        "top_eligible": true
+      },
+      {
+        "id": "9813c19699b393f6e980",
+        "title": "Texans Week 14 Injury Report: Updates on Danielle Hunter, Tank Dell & More",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVdtWGlJNUk5UDNGcjJnOHBkVE0tMUNOOXVqbXdqZDJrMzFZYTRXa1dONDNsQi03YXRDeVhtQ1VreTV4RkJYR291QjN6SWJ6OFVrYUJZNGEtN1E2bE4xYjcxSTdMbkMtbGlHQXg2eVJQaDQ4SEphZkJQekctLTV3bEtzTHBDcGZoeS1Ebkp1cU1pcjA2MERjVlZINmZ6d3lsUXNXeHJ4UHQ?oc=5",
+        "source": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T22:50:23Z",
+        "summary": "Texans Week 14 Injury Report: Updates on Danielle Hunter, Tank Dell & More Sports Illustrated",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVdtWGlJNUk5UDNGcjJnOHBkVE0tMUNOOXVqbXdqZDJrMzFZYTRXa1dONDNsQi03YXRDeVhtQ1VreTV4RkJYR291QjN6SWJ6OFVrYUJZNGEtN1E2bE4xYjcxSTdMbkMtbGlHQXg2eVJQaDQ4SEphZkJQekctLTV3bEtzTHBDcGZoeS1Ebkp1cU1pcjA2MERjVlZINmZ6d3lsUXNXeHJ4UHQ?oc=5",
+        "via_google_news": true,
+        "rank": 96,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 6
         },
         "rank_reason": "injury",
         "top_eligible": true
@@ -1622,33 +1660,6 @@
           "importance": 30,
           "relevance": 20,
           "source": 3
-        },
-        "rank_reason": "injury",
-        "top_eligible": true
-      },
-      {
-        "id": "f1a7b35762faae937d27",
-        "title": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
-        "source": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T12:36:01Z",
-        "summary": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14 Sports Illustrated",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
-        "via_google_news": true,
-        "rank": 91,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 6
         },
         "rank_reason": "injury",
         "top_eligible": false
@@ -2005,6 +2016,60 @@
         "top_eligible": false
       },
       {
+        "id": "619716107a3e6abe28ea",
+        "title": "Texans’ David Montgomery’s season is over after injury move",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDNILTdkRkxsVHNPOWY3d2dhZTh5eDZWY0ZWSlBZbE5UVEdLcHV6dlZ5TThBQVhEZDJJd0F1eml3Z2pJZENUUHFBMjNoQmRIZm5pZFdfM3RURUFvSDNrNzgzNE90bDlkcXRuYlhQUC1oVE1fV1ZsMjdBQWdBMXhsM3ZLaHlXNTVwM0xnZS1qZExzQQ?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T17:57:15Z",
+        "summary": "Texans’ David Montgomery’s season is over after injury move Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDNILTdkRkxsVHNPOWY3d2dhZTh5eDZWY0ZWSlBZbE5UVEdLcHV6dlZ5TThBQVhEZDJJd0F1eml3Z2pJZENUUHFBMjNoQmRIZm5pZFdfM3RURUFvSDNrNzgzNE90bDlkcXRuYlhQUC1oVE1fV1ZsMjdBQWdBMXhsM3ZLaHlXNTVwM0xnZS1qZExzQQ?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
+        "id": "f1a7b35762faae937d27",
+        "title": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
+        "source": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T12:36:01Z",
+        "summary": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14 Sports Illustrated",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
         "id": "ec81109439d5cf3ec38f",
         "title": "Everything Texans HC DeMeco Ryans said ahead of Week 14 vs. Commanders",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREZmSVRNS2xSUlQ0dHJnZnl4eEFjQkdka2thWmJWa2RGNzdJNDhDalpydTlISm05QnVIX0VtV0J5VVNhNGhzRThOMFhBUF9RcEZBSGNfWW5xMW9uUU4wR1hoelV4SFlqeGl0bEc1VGtsS3I0VXJvWFFrLXRMZzBucUFreHhlTFhfdWlzSFc3SllRdUZXNG9zQTBKaWQ2eW5NY0xMcmRJOTBDTThxSC1hbnRhZHFEejFoTGRZT0phNU5FVlNtWFVRVkFfTlYteld0U0tQdlJrdEZJVVdrZkFNcDQwOU8?oc=5",
@@ -2020,33 +2085,6 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREZmSVRNS2xSUlQ0dHJnZnl4eEFjQkdka2thWmJWa2RGNzdJNDhDalpydTlISm05QnVIX0VtV0J5VVNhNGhzRThOMFhBUF9RcEZBSGNfWW5xMW9uUU4wR1hoelV4SFlqeGl0bEc1VGtsS3I0VXJvWFFrLXRMZzBucUFreHhlTFhfdWlzSFc3SllRdUZXNG9zQTBKaWQ2eW5NY0xMcmRJOTBDTThxSC1hbnRhZHFEejFoTGRZT0phNU5FVlNtWFVRVkFfTlYteld0U0tQdlJrdEZJVVdrZkFNcDQwOU8?oc=5",
-        "via_google_news": true,
-        "rank": 85,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "preview",
-        "top_eligible": false
-      },
-      {
-        "id": "82db1e674d840524eaf4",
-        "title": "Commanders face mirror image in Texans Week 14 matchup",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9aQnhkWnVOWjFxbXR6WFNsVzRKVHM3Zmcydm5mR0dOeG1HbkRTd0FBaVV4cWswMENhdHlNS0VNMzlGeDgxTWVmdUtlOEZ2bHJqMm1HRkR0M0ZlSmJ4UU04Tjd1U1lGWnc3LXFkVnVDUHBZaUczVmlNSkRObnB6MkgxWXdIMVhza3M5eGp2dVI4bHNENG0zeFg3NWtZNDdSVlV1RHhqeUk?oc=5",
-        "source": "Lyndy's Sports Annuals",
-        "publisher_url": "https://lindyssports.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T20:07:00Z",
-        "summary": "Commanders face mirror image in Texans Week 14 matchup Lyndy's Sports Annuals",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9aQnhkWnVOWjFxbXR6WFNsVzRKVHM3Zmcydm5mR0dOeG1HbkRTd0FBaVV4cWswMENhdHlNS0VNMzlGeDgxTWVmdUtlOEZ2bHJqMm1HRkR0M0ZlSmJ4UU04Tjd1U1lGWnc3LXFkVnVDUHBZaUczVmlNSkRObnB6MkgxWXdIMVhza3M5eGp2dVI4bHNENG0zeFg3NWtZNDdSVlV1RHhqeUk?oc=5",
         "via_google_news": true,
         "rank": 85,
         "rank_breakdown": {
@@ -2140,33 +2178,6 @@
         "top_eligible": false
       },
       {
-        "id": "4de43e9f50e7e7c25604",
-        "title": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense?",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T12:45:00Z",
-        "summary": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense? Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
-      },
-      {
         "id": "4a27bdf0727f314c1014",
         "title": "NFL Week 14 odds: Texans open as slight road favorites vs. Steelers",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbE1IeHk5c3BTN0lIRXBzSEYwdWc1SjIwZElwZGplcG5Ma1RkbDRPSGg2Qm9FMXlpMmVGemVCUzBfMkstS0drZ3o3N01WTjZsTjZ5TWo3Nk9pdlZVNnQwSXc1aU9CZXBralVTNWx0cUd5SzRuSjVTeFVoV29sWWJ0WTBaUl92Z0pmSHphQ2VNZnVMTjRZb1IwSHV4dXJOM09pLXJVd01wbENvZ01TelpaWFJzWklqZlJZWk5xcWVNbEJCTXJaSlROR3g5S0xjd2pkSFloMlczZ0lLOU5ncG5qT0VfNzY?oc=5",
@@ -2182,6 +2193,33 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbE1IeHk5c3BTN0lIRXBzSEYwdWc1SjIwZElwZGplcG5Ma1RkbDRPSGg2Qm9FMXlpMmVGemVCUzBfMkstS0drZ3o3N01WTjZsTjZ5TWo3Nk9pdlZVNnQwSXc1aU9CZXBralVTNWx0cUd5SzRuSjVTeFVoV29sWWJ0WTBaUl92Z0pmSHphQ2VNZnVMTjRZb1IwSHV4dXJOM09pLXJVd01wbENvZ01TelpaWFJzWklqZlJZWk5xcWVNbEJCTXJaSlROR3g5S0xjd2pkSFloMlczZ0lLOU5ncG5qT0VfNzY?oc=5",
+        "via_google_news": true,
+        "rank": 80,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 22,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "preview",
+        "top_eligible": false
+      },
+      {
+        "id": "82db1e674d840524eaf4",
+        "title": "Commanders face mirror image in Texans Week 14 matchup",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9aQnhkWnVOWjFxbXR6WFNsVzRKVHM3Zmcydm5mR0dOeG1HbkRTd0FBaVV4cWswMENhdHlNS0VNMzlGeDgxTWVmdUtlOEZ2bHJqMm1HRkR0M0ZlSmJ4UU04Tjd1U1lGWnc3LXFkVnVDUHBZaUczVmlNSkRObnB6MkgxWXdIMVhza3M5eGp2dVI4bHNENG0zeFg3NWtZNDdSVlV1RHhqeUk?oc=5",
+        "source": "Lyndy's Sports Annuals",
+        "publisher_url": "https://lindyssports.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T20:07:00Z",
+        "summary": "Commanders face mirror image in Texans Week 14 matchup Lyndy's Sports Annuals",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9aQnhkWnVOWjFxbXR6WFNsVzRKVHM3Zmcydm5mR0dOeG1HbkRTd0FBaVV4cWswMENhdHlNS0VNMzlGeDgxTWVmdUtlOEZ2bHJqMm1HRkR0M0ZlSmJ4UU04Tjd1U1lGWnc3LXFkVnVDUHBZaUczVmlNSkRObnB6MkgxWXdIMVhza3M5eGp2dVI4bHNENG0zeFg3NWtZNDdSVlV1RHhqeUk?oc=5",
         "via_google_news": true,
         "rank": 80,
         "rank_breakdown": {
@@ -2275,60 +2313,6 @@
         "top_eligible": false
       },
       {
-        "id": "d7458cd325e185ae442e",
-        "title": "Former Texans RB Joe Mixon passes his physical this time, signs with Seahawks",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGpmZUY4bmRTUjhwM1J1bWpKRERpY0EyN21tZ3k5Rlo0TXEtcmFORVgwbTdlTFlZM3JwTEgtTXB6RDFjV0NUNEl2ZlJER3NNM2wxcWM5RXlMdERVRG1PWUNaUTUzOXR5ZlZrMWQ5cHQtU19fUFRrUjB2YlJEaG1QOG9ucWh4U3JMbnhFdlEtNW1OQnpwSTRyS1d0eWNyQUhOSllNeTFRTGhraXVoNmRGWXc5UEpaOUE?oc=5",
-        "source": "Houston Chronicle",
-        "publisher_url": "https://www.houstonchronicle.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T01:37:59Z",
-        "summary": "Former Texans RB Joe Mixon passes his physical this time, signs with Seahawks Houston Chronicle",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGpmZUY4bmRTUjhwM1J1bWpKRERpY0EyN21tZ3k5Rlo0TXEtcmFORVgwbTdlTFlZM3JwTEgtTXB6RDFjV0NUNEl2ZlJER3NNM2wxcWM5RXlMdERVRG1PWUNaUTUzOXR5ZlZrMWQ5cHQtU19fUFRrUjB2YlJEaG1QOG9ucWh4U3JMbnhFdlEtNW1OQnpwSTRyS1d0eWNyQUhOSllNeTFRTGhraXVoNmRGWXc5UEpaOUE?oc=5",
-        "via_google_news": true,
-        "rank": 78,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 22,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
-      },
-      {
-        "id": "a7093abf76ccbb63059a",
-        "title": "Texans LT Aireontae Ersery to Miss Multiple Weeks: How Houston Can Pivot",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWF9acXc4TUcxX1d6X2tYdW5qQ0pzdDNSZTF2SnVfZk1NUHpUSU1vdFcySkNmMHJsT0FPX2hPcFNFbS1ZV3R3cFVxazdfaDlMdUhuOXFsdWRDWDY4Tl8wQWJ2V2VVeVlSWlYyTEpLRlFZdGNvZlpPR0lUVGhmZnoxUDJqTVVsZ01oOVNiM3JwbWlRSkcxYlJnVE5BeXhXV3RhVmNrNTZMMmV3UQ?oc=5",
-        "source": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T19:00:02Z",
-        "summary": "Texans LT Aireontae Ersery to Miss Multiple Weeks: How Houston Can Pivot Sports Illustrated",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWF9acXc4TUcxX1d6X2tYdW5qQ0pzdDNSZTF2SnVfZk1NUHpUSU1vdFcySkNmMHJsT0FPX2hPcFNFbS1ZV3R3cFVxazdfaDlMdUhuOXFsdWRDWDY4Tl8wQWJ2V2VVeVlSWlYyTEpLRlFZdGNvZlpPR0lUVGhmZnoxUDJqTVVsZ01oOVNiM3JwbWlRSkcxYlJnVE5BeXhXV3RhVmNrNTZMMmV3UQ?oc=5",
-        "via_google_news": true,
-        "rank": 77,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 11,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
         "id": "793b60d555a4cb5d1d55",
         "title": "Texans place RB David Montgomery on IR. Here's why and what it means.",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOV9LQWdnS1hCOWlOYkV0eS16WFVxTmwtUURSRkQwSXlrSzBhaWNJNFIxenVaOEYzalRRVXFfSFBHSzBnVk90TXJLNkFCYXozU1hSVDZJTENnR0UtRG12N3g5cTdleHRkUTZreE40T2VBYllKWW9OVlRhOXBNalJXY3JiZzZ1WGpiN0ROZG1SYTlraVd0TUROODJR?oc=5",
@@ -2354,6 +2338,33 @@
         },
         "rank_reason": "general",
         "top_eligible": false
+      },
+      {
+        "id": "4de43e9f50e7e7c25604",
+        "title": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense?",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T12:45:00Z",
+        "summary": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense? Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
+        "via_google_news": true,
+        "rank": 75,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 22,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "analysis",
+        "top_eligible": false
       }
     ]
   },
@@ -2361,141 +2372,141 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "duration_ms": 10351,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "duration_ms": 10923,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "duration_ms": 664,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "duration_ms": 2207,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "duration_ms": 311,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "duration_ms": 2881,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 22,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 31,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 32,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 25,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 26,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 48,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 46,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 16,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 18,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
+      "checked_at": "2026-12-10T02:22:40Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:27:17Z",
-      "item_count": 93,
+      "checked_at": "2026-12-10T02:22:40Z",
+      "item_count": 94,
       "message": null
     }
   ]

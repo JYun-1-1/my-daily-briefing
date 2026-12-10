@@ -81,6 +81,17 @@ def _parse_bok_statement(text: str) -> tuple[float, str] | None:
     return float(rates[-1]), result
 
 
+def _bok_change(text: str, rate: float, action: str, prior: float | None) -> float | None:
+    if action == "동결":
+        return 0.0
+    clause = re.search(r"기준금리를\s*(.{1,120}?)(?:상향\s*조정|하향\s*조정|인상|인하)", text)
+    if clause:
+        rates = re.findall(r"(\d+(?:\.\d+)?)\s*%(?!\s*[pP])", clause[1])
+        if len(rates) >= 2:
+            return round(rate - float(rates[0]), 4)
+    return round(rate - prior, 4) if prior is not None and _decision(rate, prior) == action else None
+
+
 def fetch_bok(client: HttpClient, sources: dict, now: datetime, previous_policy: dict | None = None) -> dict:
     rate_url = sources["bok_rate"]
     soup = BeautifulSoup(client.get(rate_url).text, "html.parser")
@@ -169,26 +180,31 @@ def fetch_bok(client: HttpClient, sources: dict, now: datetime, previous_policy:
         day = record["date"].isoformat()
         if day in by_day and record["date"] <= today and index:
             by_day[day].update(rate=f"{record['rate']:.2f}%", result=_decision(record["rate"], history[index - 1]["rate"]),
-                               source_url=rate_url, decision_verified=True)
+                               source_url=rate_url, decision_verified=True,
+                               change_pp=round(record["rate"] - history[index - 1]["rate"], 4))
     for day, meeting in sorted(by_day.items(), reverse=True):
         conference = meeting.pop("_conference", None)
         if day in cached:
-            meeting.update(cached[day])
+            meeting.update({**meeting, **cached[day], "change_pp": cached[day].get("change_pp", meeting.get("change_pp"))})
         if date.fromisoformat(day) > today or (day < latest["date"].isoformat() and day not in releases):
             continue
         for url in dict.fromkeys(filter(None, (releases.get(day), conference))):
             try:
-                parsed = _parse_bok_statement(BeautifulSoup(client.get(url).text, "html.parser").get_text(" ", strip=True))
+                statement = BeautifulSoup(client.get(url).text, "html.parser").get_text(" ", strip=True)
+                parsed = _parse_bok_statement(statement)
             except RequestException:
                 continue
             if parsed:
-                meeting.update(rate=f"{parsed[0]:.2f}%", result=parsed[1], source_url=url, decision_verified=True)
+                previous_rate = next((r["rate"] for r in reversed(history) if r["date"].isoformat() < day), None)
+                meeting.update(rate=f"{parsed[0]:.2f}%", result=parsed[1], source_url=url, decision_verified=True,
+                               change_pp=_bok_change(statement, *parsed, previous_rate))
                 break
     policy = {
         "institution": "한국은행",
         "rate": f"{latest['rate']:.2f}%",
         "decision_date": latest["date"].isoformat(),
         "decision": _decision(latest["rate"], previous["rate"] if previous else None),
+        "change_pp": round(latest["rate"] - previous["rate"], 4) if previous else None,
         "outlook": {
             "label": "확인 가능한 정형 전망 데이터 없음",
             "type": "unavailable",
@@ -201,9 +217,11 @@ def fetch_bok(client: HttpClient, sources: dict, now: datetime, previous_policy:
     confirmed = [row for row in by_day.values() if row.get("rate") and row.get("result") and row["date"] >= policy["decision_date"]]
     if confirmed:
         last = max(confirmed, key=lambda row: row["date"])
-        policy.update(rate=last["rate"], decision_date=last["date"], decision=last["result"], source_url=last["source_url"])
+        policy.update(rate=last["rate"], decision_date=last["date"], decision=last["result"], source_url=last["source_url"],
+                      change_pp=last.get("change_pp"))
     if (previous_policy or {}).get("decision_date", "") > policy["decision_date"]:
         policy.update({key: previous_policy[key] for key in ("rate", "decision_date", "decision", "source_url")})
+        policy["change_pp"] = previous_policy.get("change_pp")
     history_rate = f"{latest['rate']:.2f}%"
     policy["rate_verification"] = {"status": "matched" if history_rate == policy["rate"] else "different",
                                    "source_url": rate_url, "rate": history_rate}
@@ -245,6 +263,25 @@ def _fed_statement(text: str) -> tuple[tuple[float, float], str] | None:
             verb = action[1].casefold()
             return rates, "인상" if verb in {"raise", "increase"} else "인하" if verb in {"lower", "reduce", "cut"} else "동결"
     return None
+
+
+def _fed_change(text: str, action: str) -> float | None:
+    if action == "동결":
+        return 0.0
+    match = re.search(
+        rf"\b(?:Committee|FOMC)\s+(?:decided|agreed|voted)\s+to\s+(?:raise|increase|lower|reduce|cut)\b"
+        rf".{{0,120}}?\bby\s+({FED_NUMBER})\s*(percentage points?|basis points?)",
+        text, re.I,
+    )
+    if not match:
+        return None
+    try:
+        magnitude = _fraction_to_float(match[1])
+    except (ValueError, ZeroDivisionError):
+        return None
+    if match[2].lower().startswith("basis"):
+        magnitude /= 100
+    return round(magnitude if action == "인상" else -magnitude, 4)
 
 
 def _fed_reference(text: str, meeting: date) -> tuple[float, float] | None:
@@ -312,12 +349,15 @@ def fetch_fed(client: HttpClient, sources: dict, now: datetime, previous_policy:
     if not meetings:
         raise ValueError("FOMC meeting calendar empty")
     cached = {row["date"]: row for row in (previous_policy or {}).get("schedule", []) if row.get("decision_verified")}
+    newest_due = max((row["date"] for row in meetings if release_at(date.fromisoformat(row["date"]), ET) <= now), default=None)
     for meeting in sorted(meetings, key=lambda item: item["date"], reverse=True):
         meeting_date = date.fromisoformat(meeting["date"])
         url = meeting.pop("_statement_url")
         if meeting["date"] in cached:
             meeting.update(cached[meeting["date"]])
-            continue
+            if meeting.get("change_pp") is not None or meeting["date"] != newest_due:
+                continue
+            url = url or meeting.get("source_url")
         if release_at(meeting_date, ET) > now:
             continue
         # Calendar links can lag the release. Only try the standard URL for a recent scheduled meeting.
@@ -326,7 +366,7 @@ def fetch_fed(client: HttpClient, sources: dict, now: datetime, previous_policy:
         if not url or meeting_date.year < today.year and today.month > 2:
             continue
         try:
-            material = BeautifulSoup(client.get(url).text, "html.parser")
+            material = BeautifulSoup(client.get(url).content, "html.parser", from_encoding="utf-8")
         except RequestException:
             continue
         released = material.select_one(".article__time")
@@ -337,16 +377,19 @@ def fetch_fed(client: HttpClient, sources: dict, now: datetime, previous_policy:
                 continue
         except ValueError:
             continue
-        if parsed := _fed_statement(material.get_text(" ", strip=True)):
+        statement = material.get_text(" ", strip=True)
+        if parsed := _fed_statement(statement):
             (lower, upper), action = parsed
             meeting.update(rate=f"{lower:.2f}–{upper:.2f}%", result=action, source_url=url,
-                           decision_verified=True, released_at=iso_utc(release_at(meeting_date, ET)))
+                           decision_verified=True, released_at=iso_utc(release_at(meeting_date, ET)),
+                           change_pp=_fed_change(statement, action))
     completed = [item for item in meetings if item.get("decision_verified")]
     old = previous_policy or {}
     if old.get("decision_date") and old.get("rate") and old.get("decision"):
         if not any(row["date"] == old["decision_date"] for row in completed):
             completed.append({"date": old["decision_date"], "rate": old["rate"],
-                              "result": old["decision"], "source_url": old.get("source_url") or calendar_url})
+                              "result": old["decision"], "source_url": old.get("source_url") or calendar_url,
+                              "change_pp": old.get("change_pp")})
     if not completed:
         raise ValueError("Current federal funds target range not found")
     latest = max(completed, key=lambda item: item["date"])
@@ -365,6 +408,7 @@ def fetch_fed(client: HttpClient, sources: dict, now: datetime, previous_policy:
         "rate": latest["rate"],
         "decision_date": latest["date"],
         "decision": latest["result"],
+        "change_pp": latest.get("change_pp"),
         "released_at": latest.get("released_at"),
         "rate_verification": verification,
         "outlook": {

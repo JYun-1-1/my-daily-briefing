@@ -57,6 +57,10 @@ def validate() -> None:
     assert re.fullmatch(r"\d+(?:\.\d+)?–\d+(?:\.\d+)?%", data["economy"]["fed"]["rate"])
     for key in ("bok", "fed"):
         policy = data["economy"][key]
+        change = policy.get("change_pp")
+        if change is not None:
+            assert isinstance(change, (int, float)) and not isinstance(change, bool) and abs(change) <= 30
+            assert (policy["decision"] == ("인상" if change > 0 else "인하" if change < 0 else "동결")), key
         pending = policy.get("pending_decision_date")
         if pending:
             assert pending > policy["decision_date"]
