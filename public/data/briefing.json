@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:39:07Z",
-  "checked_at": "2026-12-10T02:39:07Z",
-  "version_id": "20261210T023907Z",
+  "generated_at": "2026-12-10T02:59:28Z",
+  "checked_at": "2026-12-10T02:59:28Z",
+  "version_id": "20261210T025928Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -422,14 +422,14 @@
           },
           {
             "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
             "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-            "publisher_url": "https://www.newsis.com",
-            "source": "뉴시스",
-            "published_at": "2026-12-09T02:58:34Z",
+            "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
+            "publisher_url": "https://busan.fnnews.com",
+            "source": "부산파이낸셜뉴스",
+            "published_at": "2026-12-09T02:59:00Z",
             "source_id": "forecast-kr-analysis",
-            "id": "8dcbc5dacc423f8c5dee",
+            "id": "3c25959487e05cf68bf9",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -710,6 +710,114 @@
         "top_eligible": true
       },
       {
+        "id": "04ec8205547b1500304a",
+        "title": "[그래픽] 미 FOMC 위원 기준금리 전망",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
+        "source": "연합뉴스",
+        "publisher_url": "https://www.yna.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T23:54:02Z",
+        "summary": "[그래픽] 미 FOMC 위원 기준금리 전망 연합뉴스",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
+        "via_google_news": true,
+        "rank": 91,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "outlook",
+        "top_eligible": true
+      },
+      {
+        "id": "ba7597c85da043daf4bc",
+        "title": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zOVVOMHkxSmlybEhYTTRxaklKVldmemhjMUYwTFFyNU15bTJfZTdZNTVjeWl5b0xxQjNDY2JIRnFLaUVYTkZJYTNPUTVLcHFoSGQ5dnBINnVfNnF3YTd2MlhYeHlRdXlOa283QVBTQS1tUQ?oc=5",
+        "source": "KB Think",
+        "publisher_url": "https://kbthink.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T22:13:02Z",
+        "summary": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락 KB Think",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zOVVOMHkxSmlybEhYTTRxaklKVldmemhjMUYwTFFyNU15bTJfZTdZNTVjeWl5b0xxQjNDY2JIRnFLaUVYTkZJYTNPUTVLcHFoSGQ5dnBINnVfNnF3YTd2MlhYeHlRdXlOa283QVBTQS1tUQ?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": true
+      },
+      {
+        "id": "b796a3136537cd4d8f15",
+        "title": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\"",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
+        "source": "YTN",
+        "publisher_url": "https://www.ytn.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-10T00:31:00Z",
+        "summary": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\" YTN",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": true
+      },
+      {
+        "id": "282da7fce323ebb147cd",
+        "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
+        "source": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T01:41:00Z",
+        "summary": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More Bloomberg.com",
+        "image_url": null,
+        "category": "경제",
+        "official": false,
+        "score": 0,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
+        "via_google_news": true,
+        "rank": 98,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "decision",
+        "top_eligible": false
+      },
+      {
         "id": "1270d65353dd39e93fe4",
         "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
@@ -734,34 +842,34 @@
           "source": 8
         },
         "rank_reason": "decision",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
-        "id": "282da7fce323ebb147cd",
-        "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
-        "source": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
+        "id": "ac0be5c204765c0448e0",
+        "title": "Trump Says Fed ‘Doing Everything Possible To Kill’ American Economy After Central Bank Hikes Rates — Morningstar Sees A Cut In 2027",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcEZyMnVYOE1CelZHNzZEVzI4MDc3a3BpV2F3WHg3eHFuSEFwcDFRY1hKbHdNLTNqOXJMb0JpMnB2SHZaeXBUcDRKbFltZ2pYajVZbjBMOXdPUWVwZlBoc3lrQzVUZWxlVHJocDJPc0h2d0xNdEtkekFpTjRWMWdiOWZJc3VtcXhYaVJ1d2VuR2hiVXltdHVpM1dkWXRPU1dFMGV0cDBSSk1NOUdoWTN0NXU2SmpWcnRGTkZNSXB2SFotejVTSEFfMkR0a2plRXROQnhjRnpHOXJKV3Q4Y01uU0hUYTVSbkd4clRoNm5iMC0zb2ZpNGpmUG5LMmJXakpDMzFTbkRIMmtaWlVodHI0OE9rRzdOVDg?oc=5",
+        "source": "TradingView",
+        "publisher_url": "https://www.tradingview.com",
         "source_id": "google-economy-us",
         "author": null,
-        "published_at": "2026-12-09T22:10:37Z",
-        "summary": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More Bloomberg",
+        "published_at": "2026-12-10T02:30:00Z",
+        "summary": "Trump Says Fed ‘Doing Everything Possible To Kill’ American Economy After Central Bank Hikes Rates — Morningstar Sees A Cut In 2027 TradingView",
         "image_url": null,
         "category": "경제",
         "official": false,
         "score": 0,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcEZyMnVYOE1CelZHNzZEVzI4MDc3a3BpV2F3WHg3eHFuSEFwcDFRY1hKbHdNLTNqOXJMb0JpMnB2SHZaeXBUcDRKbFltZ2pYajVZbjBMOXdPUWVwZlBoc3lrQzVUZWxlVHJocDJPc0h2d0xNdEtkekFpTjRWMWdiOWZJc3VtcXhYaVJ1d2VuR2hiVXltdHVpM1dkWXRPU1dFMGV0cDBSSk1NOUdoWTN0NXU2SmpWcnRGTkZNSXB2SFotejVTSEFfMkR0a2plRXROQnhjRnpHOXJKV3Q4Y01uU0hUYTVSbkd4clRoNm5iMC0zb2ZpNGpmUG5LMmJXakpDMzFTbkRIMmtaWlVodHI0OE9rRzdOVDg?oc=5",
         "via_google_news": true,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
           "freshness": 40,
           "importance": 30,
           "relevance": 20,
-          "source": 8
+          "source": 3
         },
         "rank_reason": "decision",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
         "id": "b4b613b569c3126d70dd",
@@ -788,7 +896,7 @@
           "source": 3
         },
         "rank_reason": "decision",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
         "id": "06ecf31b79e4806b4547",
@@ -815,33 +923,6 @@
           "source": 3
         },
         "rank_reason": "decision",
-        "top_eligible": false
-      },
-      {
-        "id": "04ec8205547b1500304a",
-        "title": "[그래픽] 미 FOMC 위원 기준금리 전망",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
-        "source": "연합뉴스",
-        "publisher_url": "https://www.yna.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T23:54:02Z",
-        "summary": "[그래픽] 미 FOMC 위원 기준금리 전망 연합뉴스",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvX9IBYEFVX3lxTE1KdlRHUUoxZmZjSDV0cEdsMTJ1VTdqNTJEa0dIcnZRWWdyMURYTmxGbTNVYlg0NUFZaURDb05YOTFYc1ZHdkNVTUpyWThOcUNhcXY1TjJZc3BoYzdzVDZvXw?oc=5",
-        "via_google_news": true,
-        "rank": 91,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "outlook",
         "top_eligible": false
       },
       {
@@ -872,87 +953,6 @@
         "top_eligible": false
       },
       {
-        "id": "96d7dfb123e8de945d0b",
-        "title": "금리 인상보다 물가가 더 무섭다…美 증시, CPI 발표일 1.2% 변동 예상｜Global Money Club",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueW1kclAwNS14S3J2dUdmbzROdFR4X3EyNUcwXzlvdGlNMWtORk1oY0RJVl9nY01ZX3JVUW1vcXhfamlJV3BRSFZSRmE2RXpiM21tUlFaOWRXbW8?oc=5",
-        "source": "중앙일보",
-        "publisher_url": "https://www.joongang.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T14:43:15Z",
-        "summary": "금리 인상보다 물가가 더 무섭다…美 증시, CPI 발표일 1.2% 변동 예상｜Global Money Club 중앙일보",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueW1kclAwNS14S3J2dUdmbzROdFR4X3EyNUcwXzlvdGlNMWtORk1oY0RJVl9nY01ZX3JVUW1vcXhfamlJV3BRSFZSRmE2RXpiM21tUlFaOWRXbW8?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "release",
-        "top_eligible": false
-      },
-      {
-        "id": "634de17fdcd23ec1e2ef",
-        "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdfNFplcUU3WmZCWDZRTGxUdkpsN0o0SWEwOHZvZ0RWQ0R2Z3d2LXQyUEtNcFJ5NmlnNmJfV1FtZTVGXzh3akFBZmpKQU5yeTV3N2NyMFctSWhabVZ3NGlaNVg3ek9lSWsxeDJETEdkb1dhYTRIRnNpS2EzalVaZnFyNnNiOXdpM2JiU2RNT3NOX0hSVVp2Ul93?oc=5",
-        "source": "WWAYTV3",
-        "publisher_url": "https://www.wwaytv3.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-09T20:44:43Z",
-        "summary": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 WWAYTV3",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdfNFplcUU3WmZCWDZRTGxUdkpsN0o0SWEwOHZvZ0RWQ0R2Z3d2LXQyUEtNcFJ5NmlnNmJfV1FtZTVGXzh3akFBZmpKQU5yeTV3N2NyMFctSWhabVZ3NGlaNVg3ek9lSWsxeDJETEdkb1dhYTRIRnNpS2EzalVaZnFyNnNiOXdpM2JiU2RNT3NOX0hSVVp2Ul93?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "ba7597c85da043daf4bc",
-        "title": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zOVVOMHkxSmlybEhYTTRxaklKVldmemhjMUYwTFFyNU15bTJfZTdZNTVjeWl5b0xxQjNDY2JIRnFLaUVYTkZJYTNPUTVLcHFoSGQ5dnBINnVfNnF3YTd2MlhYeHlRdXlOa283QVBTQS1tUQ?oc=5",
-        "source": "KB Think",
-        "publisher_url": "https://kbthink.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T22:13:02Z",
-        "summary": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락 KB Think",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zOVVOMHkxSmlybEhYTTRxaklKVldmemhjMUYwTFFyNU15bTJfZTdZNTVjeWl5b0xxQjNDY2JIRnFLaUVYTkZJYTNPUTVLcHFoSGQ5dnBINnVfNnF3YTd2MlhYeHlRdXlOa283QVBTQS1tUQ?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
         "id": "3778978b6af385c09bd8",
         "title": "美 연준, 기준금리 0.25%p 인상…내년에도 두 차례 추가 인상 전망",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcHdKYl9laVlYQ3ZrUWkzalprNWhDUWw2VnJDSDJqZ1N2TC1SdERfRWZONmtzWUF5bzN1c19DQ3k1WHFFOXVwOWs0UE4xaTB1YUdUazFn?oc=5",
@@ -968,33 +968,6 @@
         "score": 42,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcHdKYl9laVlYQ3ZrUWkzalprNWhDUWw2VnJDSDJqZ1N2TC1SdERfRWZONmtzWUF5bzN1c19DQ3k1WHFFOXVwOWs0UE4xaTB1YUdUazFn?oc=5",
-        "via_google_news": true,
-        "rank": 86,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "b796a3136537cd4d8f15",
-        "title": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\"",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
-        "source": "YTN",
-        "publisher_url": "https://www.ytn.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-10T00:31:00Z",
-        "summary": "케빈 워시 연준 의장 \"물가 여전히 높아...인플레이션 악화로 보진 않아\" YTN",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwRVBiRmxNN1RuRmJnb3ltbFZGMDg3ZE5RUWV1MzM0Qzl2bC1QY0hBRmpUTjZBTVFxa1dWR3Q3LVdlTWZ3cUdtSzRkT2lzZDd0THVjZVlzZkJldnVQcEE?oc=5",
         "via_google_news": true,
         "rank": 86,
         "rank_breakdown": {
@@ -1142,30 +1115,30 @@
         "top_eligible": false
       },
       {
-        "id": "bbbe8fe1955e6d03d578",
-        "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
-        "source": "CBS News",
-        "publisher_url": "https://www.cbsnews.com",
-        "source_id": "google-economy-us",
+        "id": "96d7dfb123e8de945d0b",
+        "title": "금리 인상보다 물가가 더 무섭다…美 증시, CPI 발표일 1.2% 변동 예상｜Global Money Club",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueW1kclAwNS14S3J2dUdmbzROdFR4X3EyNUcwXzlvdGlNMWtORk1oY0RJVl9nY01ZX3JVUW1vcXhfamlJV3BRSFZSRmE2RXpiM21tUlFaOWRXbW8?oc=5",
+        "source": "중앙일보",
+        "publisher_url": "https://www.joongang.co.kr",
+        "source_id": "google-economy-ko",
         "author": null,
-        "published_at": "2026-12-09T14:55:12Z",
-        "summary": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? CBS News",
+        "published_at": "2026-12-09T14:43:15Z",
+        "summary": "금리 인상보다 물가가 더 무섭다…美 증시, CPI 발표일 1.2% 변동 예상｜Global Money Club 중앙일보",
         "image_url": null,
         "category": "통화정책",
         "official": false,
         "score": 41,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueW1kclAwNS14S3J2dUdmbzROdFR4X3EyNUcwXzlvdGlNMWtORk1oY0RJVl9nY01ZX3JVUW1vcXhfamlJV3BRSFZSRmE2RXpiM21tUlFaOWRXbW8?oc=5",
         "via_google_news": true,
-        "rank": 81,
+        "rank": 83,
         "rank_breakdown": {
-          "freshness": 35,
-          "importance": 23,
+          "freshness": 30,
+          "importance": 30,
           "relevance": 20,
           "source": 3
         },
-        "rank_reason": "outlook",
+        "rank_reason": "release",
         "top_eligible": false
       },
       {
@@ -1238,6 +1211,33 @@
         "score": 0,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "634de17fdcd23ec1e2ef",
+        "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdfNFplcUU3WmZCWDZRTGxUdkpsN0o0SWEwOHZvZ0RWQ0R2Z3d2LXQyUEtNcFJ5NmlnNmJfV1FtZTVGXzh3akFBZmpKQU5yeTV3N2NyMFctSWhabVZ3NGlaNVg3ek9lSWsxeDJETEdkb1dhYTRIRnNpS2EzalVaZnFyNnNiOXdpM2JiU2RNT3NOX0hSVVp2Ul93?oc=5",
+        "source": "WWAYTV3",
+        "publisher_url": "https://www.wwaytv3.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-09T20:44:43Z",
+        "summary": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 WWAYTV3",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdfNFplcUU3WmZCWDZRTGxUdkpsN0o0SWEwOHZvZ0RWQ0R2Z3d2LXQyUEtNcFJ5NmlnNmJfV1FtZTVGXzh3akFBZmpKQU5yeTV3N2NyMFctSWhabVZ3NGlaNVg3ek9lSWsxeDJETEdkb1dhYTRIRnNpS2EzalVaZnFyNnNiOXdpM2JiU2RNT3NOX0hSVVp2Ul93?oc=5",
         "via_google_news": true,
         "rank": 81,
         "rank_breakdown": {
@@ -2381,140 +2381,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "duration_ms": 7436,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "duration_ms": 5872,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "duration_ms": 530,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "duration_ms": 332,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "duration_ms": 342,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "duration_ms": 770,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "item_count": 19,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "item_count": 31,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "item_count": 33,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
-      "item_count": 27,
+      "checked_at": "2026-12-10T02:59:28Z",
+      "item_count": 26,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 47,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 17,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:39:07Z",
+      "checked_at": "2026-12-10T02:59:28Z",
       "item_count": 94,
       "message": null
     }
