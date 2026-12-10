@@ -12,10 +12,12 @@ on:
       - "collector/**"
       - "config/**"
       - "scripts/policy_collection_window.py"
+      - "scripts/wait_for_pages_artifact.sh"
       - ".github/workflows/collect-and-deploy.yml"
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -28,6 +30,8 @@ jobs:
   collect-and-deploy:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
@@ -91,9 +95,16 @@ jobs:
 
       - name: Upload Pages artifact
         if: steps.window.outputs.collect == 'true'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: public
+          name: ${{ env.PAGES_ARTIFACT }}
+
+      - name: Wait for the uploaded artifact to become visible
+        if: steps.window.outputs.collect == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/wait_for_pages_artifact.sh
 
       - name: Deploy to GitHub Pages
         id: deployment
@@ -101,12 +112,18 @@ jobs:
         continue-on-error: true
         uses: actions/deploy-pages@v4
         with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
           timeout: 360000
+
+      - name: Allow deployment state to settle
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
 
       - name: Retry Pages deployment once
         id: retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
           timeout: 360000
 
