@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:25:07Z",
-  "checked_at": "2026-12-10T00:25:07Z",
-  "version_id": "20261210T002507Z",
+  "generated_at": "2026-12-10T00:27:17Z",
+  "checked_at": "2026-12-10T00:27:17Z",
+  "version_id": "20261210T002717Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -532,24 +532,6 @@
             "older": false
           },
           {
-            "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmN4b29mTDlnN3JGS3Jzc2YyT2ZJUFB4ZnhWLTNaekdJSDE1WllSbmZwb0tiWEpsZzhUOFJ2OUQ5UkpIaEpZM0lXYnhsYVljMjM3ZE1oaGZId2dPWTVTNWZ5UDFGcl9UTGRhZlQ3VjExN0FyTmNmLVlXTmN4RDRJOTB2VGxKclZweXJz0gGQAUFVX3lxTFBlNGVPdGxmNXVPZmc0bDRqTVJRa285VXBIT3VtbkdHbF94VUpnc095SGx5YnZKWnBva3h0ZmIxX3Y3bjFnZE1sbnVsUkVtMGptOWcydjYxOTE5UUcyb0FKZTdMa216a3VRRndXVlM2bFRvY2pkWFZXNGtjelJEMC1WbWg3Tm0zMmVfUzBjbTdIVw?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmN4b29mTDlnN3JGS3Jzc2YyT2ZJUFB4ZnhWLTNaekdJSDE1WllSbmZwb0tiWEpsZzhUOFJ2OUQ5UkpIaEpZM0lXYnhsYVljMjM3ZE1oaGZId2dPWTVTNWZ5UDFGcl9UTGRhZlQ3VjExN0FyTmNmLVlXTmN4RDRJOTB2VGxKclZweXJz0gGQAUFVX3lxTFBlNGVPdGxmNXVPZmc0bDRqTVJRa285VXBIT3VtbkdHbF94VUpnc095SGx5YnZKWnBva3h0ZmIxX3Y3bjFnZE1sbnVsUkVtMGptOWcydjYxOTE5UUcyb0FKZTdMa216a3VRRndXVlM2bFRvY2pkWFZXNGtjelJEMC1WbWg3Tm0zMmVfUzBjbTdIVw?oc=5",
-            "publisher_url": "https://www.cnbc.com",
-            "source": "CNBC",
-            "published_at": "2026-12-09T19:19:05Z",
-            "source_id": "forecast-us-analysis",
-            "id": "3f55a5db13374e449504",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-09",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
             "title": "Return of the 'black box'? Fed's next dot plot could be its last",
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
             "original_url": null,
@@ -577,6 +559,24 @@
             "published_at": "2026-12-09T19:01:02Z",
             "source_id": "forecast-us-analysis",
             "id": "12dd987ab01dbfb4002e",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-09",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "FOMC Dot Plot May Tip Balance for US Stocks",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVNGFKMk5kQU1KX3k2SzR5V2dzZUI5RmZzaTVwRGc1MjBQdjlOXzVRRG1LbXA5UmJPVENKTDJBSUpaQjdJWGxuU0JiWER4V1JGVG1mczFZSE1BazBCbC04eUVMNE5RT0xvX2xxTzZDdFY0Mi1WSHQ0?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVNGFKMk5kQU1KX3k2SzR5V2dzZUI5RmZzaTVwRGc1MjBQdjlOXzVRRG1LbXA5UmJPVENKTDJBSUpaQjdJWGxuU0JiWER4V1JGVG1mczFZSE1BazBCbC04eUVMNE5RT0xvX2xxTzZDdFY0Mi1WSHQ0?oc=5",
+            "publisher_url": "https://finance.yahoo.com",
+            "source": "Yahoo Finance",
+            "published_at": "2026-12-09T16:52:13Z",
+            "source_id": "forecast-us-analysis",
+            "id": "72aa34f99a4efa29610a",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -851,33 +851,6 @@
         "top_eligible": false
       },
       {
-        "id": "341cdea46dbea33a33ce",
-        "title": "뉴욕증시, ‘연준 기준금리 결정’ 앞두고 하락 출발… 나스닥 0.06%↓",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUdSM3FQdkY0YTJoSUxGUm0yODhIT3hmN0x6Wkk5bWlUYlRMcWhoTTNOUVQ2VmxOSUNsSzBXSF82alc0Q3U4bFhLZHdmb1JGaGFUYzZDWnVWY3VxOE9xRG9Ba2h5bm5IOXVJZzd2OC1ZQXl0OFNPQlBTRzR1UG4ydEp3Ym1DdlVKc01wcHhvMS1CWm5vMXpKNVFqYnNtZw?oc=5",
-        "source": "Chosunbiz",
-        "publisher_url": "https://biz.chosun.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T15:08:00Z",
-        "summary": "뉴욕증시, ‘연준 기준금리 결정’ 앞두고 하락 출발… 나스닥 0.06%↓ Chosunbiz",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUdSM3FQdkY0YTJoSUxGUm0yODhIT3hmN0x6Wkk5bWlUYlRMcWhoTTNOUVQ2VmxOSUNsSzBXSF82alc0Q3U4bFhLZHdmb1JGaGFUYzZDWnVWY3VxOE9xRG9Ba2h5bm5IOXVJZzd2OC1ZQXl0OFNPQlBTRzR1UG4ydEp3Ym1DdlVKc01wcHhvMS1CWm5vMXpKNVFqYnNtZw?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "decision",
-        "top_eligible": false
-      },
-      {
         "id": "5f11cabeaef7cc32d53a",
         "title": "Federal Reserve raises rates again, with another hike expected in January",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
@@ -1001,6 +974,33 @@
         "score": 41,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zOVVOMHkxSmlybEhYTTRxaklKVldmemhjMUYwTFFyNU15bTJfZTdZNTVjeWl5b0xxQjNDY2JIRnFLaUVYTkZJYTNPUTVLcHFoSGQ5dnBINnVfNnF3YTd2MlhYeHlRdXlOa283QVBTQS1tUQ?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
+        "id": "74322c9d113ec71cbf60",
+        "title": "美 연준 의장 \"금리인하, 물가 상승률 2% 복귀에 도움될 것\"",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SQnpMMHkzaXpQZmQxUGxkT2tkaEJFNmNLYzdQdzZ1clpjWFNtWmNLLThHSDhJYnhWVTJTTmlBdWxyTUo0TDVuNHJDWQ?oc=5",
+        "source": "아이뉴스24",
+        "publisher_url": "http://www.inews24.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-09T23:06:05Z",
+        "summary": "美 연준 의장 \"금리인하, 물가 상승률 2% 복귀에 도움될 것\" 아이뉴스24",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SQnpMMHkzaXpQZmQxUGxkT2tkaEJFNmNLYzdQdzZ1clpjWFNtWmNLLThHSDhJYnhWVTJTTmlBdWxyTUo0TDVuNHJDWQ?oc=5",
         "via_google_news": true,
         "rank": 86,
         "rank_breakdown": {
@@ -1627,60 +1627,6 @@
         "top_eligible": true
       },
       {
-        "id": "4e102ca253e8a4c59b30",
-        "title": "How the Texans Are Shuffling Their Roster Following David Montgomery's Injury",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU5adzZTVkVEM1J1c2I3MGM5VVpoOHBlamQ0aExHaHdZZ0ktcGRNRmhuaTBkRzJqTVRxOU53MUxkMjVTeElUNXhiY2NLRlB0Tk9fQTVRLU8za1VFZmxnZy1YaXZ1amR3NVMwb05wVjZtbF91S2xDRWRCSXVDLVVmLWVrcGNYM0hkX01lYTMwWlJTMDd5dThF?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T18:27:07Z",
-        "summary": "How the Texans Are Shuffling Their Roster Following David Montgomery's Injury Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU5adzZTVkVEM1J1c2I3MGM5VVpoOHBlamQ0aExHaHdZZ0ktcGRNRmhuaTBkRzJqTVRxOU53MUxkMjVTeElUNXhiY2NLRlB0Tk9fQTVRLU8za1VFZmxnZy1YaXZ1amR3NVMwb05wVjZtbF91S2xDRWRCSXVDLVVmLWVrcGNYM0hkX01lYTMwWlJTMDd5dThF?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "injury",
-        "top_eligible": false
-      },
-      {
-        "id": "679ff24b34e8510554e5",
-        "title": "David Montgomery Injury Update: Struggling Texans' RB Placed on IR",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm5zam9rb1EzWHFWS1dmdHZsZ0pFSnM5U25wU1pHZ1VJWUZZWUhlbVpoRlFuSk50MHZyQjZDdzRKdDRydEEwblhDZUJBaE9WeFdkeDRqVFBSaEZqNll2RnpkdEpnZnQ3Z0RYNkxPSWlLSzRSRE1uWDVITXRmZ0s3RDJKMy11MjFTN3RlZldtVnpyN2xLRlY5WHpR?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T19:16:44Z",
-        "summary": "David Montgomery Injury Update: Struggling Texans' RB Placed on IR Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm5zam9rb1EzWHFWS1dmdHZsZ0pFSnM5U25wU1pHZ1VJWUZZWUhlbVpoRlFuSk50MHZyQjZDdzRKdDRydEEwblhDZUJBaE9WeFdkeDRqVFBSaEZqNll2RnpkdEpnZnQ3Z0RYNkxPSWlLSzRSRE1uWDVITXRmZ0s3RDJKMy11MjFTN3RlZldtVnpyN2xLRlY5WHpR?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "injury",
-        "top_eligible": false
-      },
-      {
         "id": "f1a7b35762faae937d27",
         "title": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
@@ -1831,6 +1777,33 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjhTWUxTV3ZJYWszX3ppMDBEUFNjc215TTlWV1FaVGxfS0s3YzRpeXdjUlhNNWRNUE55S2ZCSVVxdWFQSDFHQU5WZXIwWVJFam9zci05Tkg5eG9OekNpcm82dlpUdGg2ZlBPWnU3cFVUS05DSU5DM3M1bDRSRkItQ0hXMmpqaTJnRmx3RG1aNmdiTmg3emRzTmUwdW9kZmZfc0RNQUR3?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
+        "id": "4e102ca253e8a4c59b30",
+        "title": "How the Texans Are Shuffling Their Roster Following David Montgomery's Injury",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU5adzZTVkVEM1J1c2I3MGM5VVpoOHBlamQ0aExHaHdZZ0ktcGRNRmhuaTBkRzJqTVRxOU53MUxkMjVTeElUNXhiY2NLRlB0Tk9fQTVRLU8za1VFZmxnZy1YaXZ1amR3NVMwb05wVjZtbF91S2xDRWRCSXVDLVVmLWVrcGNYM0hkX01lYTMwWlJTMDd5dThF?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T18:27:07Z",
+        "summary": "How the Texans Are Shuffling Their Roster Following David Montgomery's Injury Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU5adzZTVkVEM1J1c2I3MGM5VVpoOHBlamQ0aExHaHdZZ0ktcGRNRmhuaTBkRzJqTVRxOU53MUxkMjVTeElUNXhiY2NLRlB0Tk9fQTVRLU8za1VFZmxnZy1YaXZ1amR3NVMwb05wVjZtbF91S2xDRWRCSXVDLVVmLWVrcGNYM0hkX01lYTMwWlJTMDd5dThF?oc=5",
         "via_google_news": true,
         "rank": 88,
         "rank_breakdown": {
@@ -2354,6 +2327,33 @@
         },
         "rank_reason": "general",
         "top_eligible": false
+      },
+      {
+        "id": "793b60d555a4cb5d1d55",
+        "title": "Texans place RB David Montgomery on IR. Here's why and what it means.",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOV9LQWdnS1hCOWlOYkV0eS16WFVxTmwtUURSRkQwSXlrSzBhaWNJNFIxenVaOEYzalRRVXFfSFBHSzBnVk90TXJLNkFCYXozU1hSVDZJTENnR0UtRG12N3g5cTdleHRkUTZreE40T2VBYllKWW9OVlRhOXBNalJXY3JiZzZ1WGpiN0ROZG1SYTlraVd0TUROODJR?oc=5",
+        "source": "Houston Chronicle",
+        "publisher_url": "https://www.houstonchronicle.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T22:14:28Z",
+        "summary": "Texans place RB David Montgomery on IR. Here's why and what it means. Houston Chronicle",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOV9LQWdnS1hCOWlOYkV0eS16WFVxTmwtUURSRkQwSXlrSzBhaWNJNFIxenVaOEYzalRRVXFfSFBHSzBnVk90TXJLNkFCYXozU1hSVDZJTENnR0UtRG12N3g5cTdleHRkUTZreE40T2VBYllKWW9OVlRhOXBNalJXY3JiZzZ1WGpiN0ROZG1SYTlraVd0TUROODJR?oc=5",
+        "via_google_news": true,
+        "rank": 77,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 11,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "general",
+        "top_eligible": false
       }
     ]
   },
@@ -2361,140 +2361,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
-      "duration_ms": 7097,
+      "checked_at": "2026-12-10T00:27:17Z",
+      "duration_ms": 10351,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
-      "duration_ms": 537,
+      "checked_at": "2026-12-10T00:27:17Z",
+      "duration_ms": 664,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
-      "duration_ms": 415,
+      "checked_at": "2026-12-10T00:27:17Z",
+      "duration_ms": 311,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
-      "item_count": 30,
+      "checked_at": "2026-12-10T00:27:17Z",
+      "item_count": 31,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 25,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
-      "item_count": 49,
+      "checked_at": "2026-12-10T00:27:17Z",
+      "item_count": 48,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 16,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:25:07Z",
+      "checked_at": "2026-12-10T00:27:17Z",
       "item_count": 93,
       "message": null
     }
