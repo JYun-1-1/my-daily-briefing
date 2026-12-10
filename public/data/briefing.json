@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:22:40Z",
-  "checked_at": "2026-12-10T02:22:40Z",
-  "version_id": "20261210T022240Z",
+  "generated_at": "2026-12-10T02:33:57Z",
+  "checked_at": "2026-12-10T02:33:57Z",
+  "version_id": "20261210T023357Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -413,14 +413,14 @@
           },
           {
             "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
             "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
-            "publisher_url": "https://busan.fnnews.com",
-            "source": "부산파이낸셜뉴스",
-            "published_at": "2026-12-09T02:59:00Z",
+            "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+            "publisher_url": "https://www.newsis.com",
+            "source": "뉴시스",
+            "published_at": "2026-12-09T02:58:34Z",
             "source_id": "forecast-kr-analysis",
-            "id": "3c25959487e05cf68bf9",
+            "id": "8dcbc5dacc423f8c5dee",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -825,9 +825,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1121,33 +1121,6 @@
         "score": 41,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OG5tazNpVzdrUFF5YS15ZFZSY0RIc05jWW54QTN4Q1FRVnFQdktqcXVWdkxqYzJPMDJFT1pnX1ZFVmQtTTFIN0d5aDVYZlNTLXhwalBaLWoyZw?oc=5",
-        "via_google_news": true,
-        "rank": 84,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 23,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "fa7e13b383112e13dd06",
-        "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lY1M4OEtHMW1QNVhFbzdubnRWb1FHTzhiSlZ0aGNzVnJSOEJKOEZlTlRHUmt3ckJVNHlob3RWWDhJSTNNMzlOZVFPMlZtOFR5UjN2OER5aDFSQQ?oc=5",
-        "source": "한국경제",
-        "publisher_url": "https://www.hankyung.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-09T14:31:29Z",
-        "summary": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산 한국경제",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 42,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lY1M4OEtHMW1QNVhFbzdubnRWb1FHTzhiSlZ0aGNzVnJSOEJKOEZlTlRHUmt3ckJVNHlob3RWWDhJSTNNMzlOZVFPMlZtOFR5UjN2OER5aDFSQQ?oc=5",
         "via_google_news": true,
         "rank": 84,
         "rank_breakdown": {
@@ -1503,6 +1476,33 @@
         },
         "rank_reason": "general",
         "top_eligible": false
+      },
+      {
+        "id": "f37b700c4bcd9beae8d9",
+        "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+        "source": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-09T21:29:47Z",
+        "summary": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields Reuters",
+        "image_url": null,
+        "category": "금융시장",
+        "official": false,
+        "score": 11,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+        "via_google_news": true,
+        "rank": 80,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 12,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "general",
+        "top_eligible": false
       }
     ],
     "texans": [
@@ -1657,6 +1657,33 @@
         "rank": 93,
         "rank_breakdown": {
           "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
+        "id": "e757aa0eba2737fe54d0",
+        "title": "Dan Quinn delivers encouraging Jayden Daniels injury update as Commanders prepare for crucial showdown against Texans",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWVsclRybGJwY0d6d3pnNWp0ejBVZDBVZXVHNXNWbEo2RWR3YWFJcFFFUzBiOFJMcWlmMy1nX0FENzRxX0NZV3F5VkVud1BqWmZicF9wOHZPajZIRm05Y21zN0EzWl9xME0yd3YxSG9tQTQ2bVFKbExfcjYxUGtUUU5CcnJOS0ZPTkxJLTVCQVAzVGRk?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T19:45:18Z",
+        "summary": "Dan Quinn delivers encouraging Jayden Daniels injury update as Commanders prepare for crucial showdown against Texans Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWVsclRybGJwY0d6d3pnNWp0ejBVZDBVZXVHNXNWbEo2RWR3YWFJcFFFUzBiOFJMcWlmMy1nX0FENzRxX0NZV3F5VkVud1BqWmZicF9wOHZPajZIRm05Y21zN0EzWl9xME0yd3YxSG9tQTQ2bVFKbExfcjYxUGtUUU5CcnJOS0ZPTkxJLTVCQVAzVGRk?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -2338,33 +2365,6 @@
         },
         "rank_reason": "general",
         "top_eligible": false
-      },
-      {
-        "id": "4de43e9f50e7e7c25604",
-        "title": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense?",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T12:45:00Z",
-        "summary": "Houston Texans mailbag: Potential changes coming, offseason needs and what happened to the defense? Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN291ZHZpQktRMGRfV0JiOUttWS0yNDBZRmlZRlpOOEZJVDlLNU15TVY1bjBEQWpSeXVfeVN6Ri04MjNMbVMwYjFaakEzRXpubkVrZ2t4OGFDVHRKUE5xZ1pmOUdDdHlxZDhYRnFfQ01tRmdqYXBDQU5DU3M0eTJPMmI2dDJsNXZmU25ZWjdNWVVuVnZYbmlsNg?oc=5",
-        "via_google_news": true,
-        "rank": 75,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
       }
     ]
   },
@@ -2372,140 +2372,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "duration_ms": 10923,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "duration_ms": 8335,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "duration_ms": 2207,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "duration_ms": 399,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "duration_ms": 2881,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "duration_ms": 312,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "item_count": 20,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "item_count": 19,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 32,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "item_count": 26,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "item_count": 25,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "item_count": 46,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "item_count": 47,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
-      "item_count": 18,
+      "checked_at": "2026-12-10T02:33:57Z",
+      "item_count": 17,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T02:22:40Z",
+      "checked_at": "2026-12-10T02:33:57Z",
       "item_count": 94,
       "message": null
     }
