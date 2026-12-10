@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" id="top">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,118 +7,108 @@
     <meta name="description" content="경제와 Houston Texans 소식을 한 화면에서 확인하는 개인용 데일리 브리핑">
     <title>My Daily Briefing</title>
     <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./assets/styles.css?v=4">
-    <script src="./assets/app.js?v=6" defer></script>
+    <link rel="icon" href="./icons/icon.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png?v=2">
+    <link rel="stylesheet" href="./assets/magazine.css">
+    <script src="./assets/magazine.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">본문으로 이동</a>
-    <header class="site-header">
-      <div class="shell header-inner">
-        <a class="brand" href="#top" aria-label="My Daily Briefing 처음으로">
-          <span class="brand-mark" aria-hidden="true">M</span>
-          <span><strong>MY DAILY</strong><small>BRIEFING</small></span>
-        </a>
-        <div class="update-meta" aria-live="polite">
-          <strong id="current-date">—</strong>
-          <span id="updated-at">데이터 확인 중</span>
+    <div class="edition">
+      <header class="masthead">
+        <div class="masthead-top">
+          <h1><a href="#top">MY DAILY BRIEFING</a></h1>
+          <button type="button" id="refresh" class="refresh-button" aria-label="브리핑 새로고침" title="브리핑 새로고침">
+            <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4v6h-6M19.2 10a8 8 0 1 0 .1 4"/></svg>
+          </button>
         </div>
-      </div>
-    </header>
+        <div class="edition-line">
+          <p>DAILY ECONOMY &amp; TEXANS DIGEST</p>
+          <time id="current-date"></time>
+        </div>
+      </header>
 
-    <nav class="quick-nav" id="top" aria-label="빠른 이동과 보기 설정">
-      <div class="shell quick-nav-inner">
+      <nav class="quick-nav" aria-label="빠른 이동과 기사 보기">
         <div class="anchor-links">
-          <a href="#economy">ECONOMY</a>
-          <a href="#texans">TEXANS</a>
+          <a href="#economy">경제</a>
+          <a href="#texans">Texans</a>
         </div>
         <div class="view-actions">
-          <button type="button" id="bookmark-filter" class="text-button" aria-pressed="false">북마크</button>
-          <button type="button" id="hide-read" class="text-button" aria-pressed="false">읽은 기사 숨김</button>
+          <button type="button" id="bookmark-filter" aria-pressed="false">북마크</button>
+          <button type="button" id="hide-read" aria-pressed="false">읽은 기사 숨김</button>
+          <a id="install-guide-link" href="#install-guide">PC 앱 설치</a>
         </div>
-      </div>
-    </nav>
+      </nav>
 
-    <div id="network-banner" class="network-banner" role="status" hidden>오프라인입니다. 마지막 정상 데이터를 표시합니다.</div>
-    <div id="data-alert" class="data-alert shell" role="alert" hidden></div>
+      <p id="network-banner" class="notice" role="status" hidden>오프라인입니다. 저장된 브리핑이 있으면 마지막 정상 데이터를 표시합니다.</p>
+      <p id="data-alert" class="notice" role="status" hidden></p>
 
-    <main id="main-content">
-      <section id="economy" class="section economy-section" aria-labelledby="economy-title">
-        <div class="shell">
-          <div class="section-heading">
-            <div>
-              <span class="eyebrow">ECONOMY</span>
-              <h1 id="economy-title">오늘의 통화정책 브리핑</h1>
-            </div>
-            <p>한국과 미국의 금리 결정, 일정, 주요 경제 뉴스를 원문 그대로 확인합니다.</p>
+      <main id="main-content" class="briefing-grid">
+        <section id="economy" class="briefing-section" aria-labelledby="economy-title">
+          <header class="section-heading">
+            <h2 id="economy-title">ECONOMY</h2>
+            <p>정책금리 · 전망 · 주요 뉴스</p>
+          </header>
+          <div id="rate-cards" class="rate-grid" aria-label="한미 기준금리">
+            <div class="card-placeholder"></div>
+            <div class="card-placeholder"></div>
           </div>
-
-          <div id="rate-cards" class="rate-grid" aria-live="polite">
-            <div class="skeleton card-placeholder"></div>
-            <div class="skeleton card-placeholder"></div>
-          </div>
-
-          <div id="policy-schedules" class="schedule-grid"></div>
-
+          <div id="policy-schedules"></div>
+          <div id="rate-outlooks" class="outlook-grid"></div>
           <div class="news-heading">
-            <div>
-              <span class="eyebrow">LATEST</span>
-              <h2>주요 경제 뉴스</h2>
-            </div>
+            <h3>주요 경제 뉴스</h3>
             <span id="economy-count" class="count-label"></span>
           </div>
           <div id="economy-news" class="news-list" aria-live="polite"></div>
-          <button type="button" id="economy-more" class="more-button" hidden>경제 뉴스 더 보기</button>
-        </div>
-      </section>
+          <button type="button" id="economy-more" class="more-button" aria-controls="economy-news" aria-expanded="false" hidden>경제 뉴스 더 보기</button>
+        </section>
 
-      <section id="texans" class="section texans-section" aria-labelledby="texans-title">
-        <div class="texans-accent" aria-hidden="true"></div>
-        <div class="shell">
-          <div class="section-heading texans-heading">
-            <div>
-              <span class="eyebrow">HOUSTON TEXANS</span>
-              <h2 id="texans-title">Team Briefing</h2>
-            </div>
-            <p>경기 정보는 한국시간 기준이며, 스코어는 Texans를 먼저 표시합니다.</p>
-          </div>
-
+        <section id="texans" class="briefing-section team-section" aria-labelledby="texans-title">
+          <header class="section-heading">
+            <h2 id="texans-title">TEAM BRIEFING</h2>
+            <p>경기 · 일정 · 팀 소식</p>
+          </header>
           <div class="team-overview">
-            <div class="record-block">
-              <span id="season-label">시즌</span>
-              <strong id="season-record">—</strong>
-              <small>REGULAR SEASON</small>
+            <div class="team-masthead">
+              <div class="team-name"><span>HOUSTON</span> TEXANS</div>
+              <div class="record-block">
+                <span id="season-label">시즌</span>
+                <strong id="season-record">—</strong>
+              </div>
             </div>
             <div id="game-cards" class="game-grid"></div>
           </div>
-
-          <div class="news-heading texans-news-heading">
-            <div>
-              <span class="eyebrow">TEAM NEWS</span>
-              <h2>주요 Texans 뉴스</h2>
-            </div>
+          <div class="news-heading">
+            <h3>Texans 주요 뉴스</h3>
             <span id="texans-count" class="count-label"></span>
           </div>
           <div id="texans-news" class="news-list" aria-live="polite"></div>
-          <button type="button" id="texans-more" class="more-button texans-more" hidden>Texans 뉴스 더 보기</button>
-        </div>
-      </section>
-    </main>
+          <button type="button" id="texans-more" class="more-button" aria-controls="texans-news" aria-expanded="false" hidden>Texans 뉴스 더 보기</button>
+        </section>
+      </main>
 
-    <footer class="site-footer">
-      <div class="shell footer-inner">
-        <div>
-          <strong>MY DAILY BRIEFING</strong>
-          <p>비공식 개인용 뉴스 포털입니다. Houston Texans, NFL, 한국은행 또는 Federal Reserve의 공식 서비스가 아닙니다.</p>
+      <footer class="site-footer">
+        <p class="update-meta" aria-live="polite">
+          <strong id="lookup-status" data-state="checking">데이터 확인 중</strong>
+          <span id="updated-at"></span>
+          <span id="checked-at"></span>
+        </p>
+        <div class="footer-actions">
+          <details id="source-status">
+            <summary>데이터 출처 상태</summary>
+            <div id="source-status-list"></div>
+          </details>
+          <button type="button" id="reset-read">읽음 기록 초기화</button>
+          <details id="install-guide">
+            <summary>PC 앱 설치 안내</summary>
+            <p>Chrome에서는 주소창의 설치 아이콘이나 메뉴의 ‘전송, 저장, 공유’에서 ‘페이지를 앱으로 설치’를 선택합니다.</p>
+            <p>Edge에서는 주소창의 앱 아이콘이나 메뉴의 ‘추가 도구’ → ‘앱’에서 ‘이 사이트를 앱으로 설치’를 선택합니다.</p>
+            <button type="button" id="install-app" hidden>My Daily Briefing 설치</button>
+          </details>
         </div>
-        <details id="source-status">
-          <summary>데이터 출처 상태</summary>
-          <div id="source-status-list"></div>
-        </details>
-        <button type="button" id="reset-read" class="footer-button">읽음 기록 초기화</button>
-      </div>
-    </footer>
-    <noscript>이 페이지의 뉴스와 경기 정보를 표시하려면 JavaScript를 활성화해야 합니다.</noscript>
+        <p class="disclaimer">비공식 개인용 뉴스 포털입니다. Houston Texans, NFL, 한국은행 또는 Federal Reserve의 공식 서비스가 아닙니다.</p>
+      </footer>
+    </div>
+    <noscript>뉴스와 경기 정보를 표시하려면 JavaScript를 활성화해 주세요.</noscript>
   </body>
 </html>
-

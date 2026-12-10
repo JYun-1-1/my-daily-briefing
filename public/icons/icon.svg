@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">My Daily Briefing</title>
-  <rect width="512" height="512" rx="104" fill="#fff"/>
-  <path d="M72 128h368" stroke="#8bc9ee" stroke-width="24"/>
-  <path d="M72 384h368" stroke="#c8102e" stroke-width="24"/>
-  <path d="M126 332V188h48l82 88 82-88h48v144h-48v-78l-82 84-82-84v78z" fill="#03202f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#102d50"/>
+  <rect x="138" y="128" width="236" height="256" fill="#fff"/>
+  <path d="M171 165h170v9H171z" fill="#a18760"/>
+  <path d="M180 196h34l42 64 42-64h34v92h8v8h-43v-8h11v-68l-42 55h-20l-42-55v68h11v8h-43v-8h8zM171 322h170v9H171zM264 344h77v9h-77z" fill="#102d50"/>
+  <path d="M171 344h77v9h-77z" fill="#c8102e"/>
 </svg>
-

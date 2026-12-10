@@ -1,28 +1,41 @@
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
-import { extname, join, resolve } from "node:path";
+import { extname, join, resolve, sep } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
-const publicDir = join(root, "public");
-const outputDir = join(root, "work", "responsive");
+const baseline = process.env.BRIEFING_QA_BASELINE;
+const appWindow = process.env.BRIEFING_QA_APP_WINDOW === "1";
+const publicDir = baseline || join(root, "public");
+const outputDir = process.env.BRIEFING_QA_OUTPUT || join(root, "work", "responsive");
 const browserCandidates = [
   process.env.CHROME_PATH,
-  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
 ].filter(Boolean);
 const chrome = browserCandidates.find(existsSync);
-const port = 9227;
-const qaPort = 8765;
-const targetUrl = process.argv[2] || `http://127.0.0.1:${qaPort}/`;
-const viewports = [360, 390, 412, 768, 1280];
+const port = Number(process.env.BRIEFING_QA_CDP_PORT || 9227);
+const qaPort = Number(process.env.BRIEFING_QA_HTTP_PORT || 8765);
+const subpath = "/my-daily-briefing/";
+const targetUrl = process.argv[2] || `http://127.0.0.1:${qaPort}${subpath}`;
+const viewports = [360, 390, 600, 768, 1024, 1280, 1920];
 
 if (!chrome) throw new Error("Chrome 또는 Edge 실행 파일을 찾지 못했습니다.");
 
 mkdirSync(outputDir, { recursive: true });
+mkdirSync(join(root, "work"), { recursive: true });
 const profileDir = process.env.BRIEFING_QA_PROFILE || mkdtempSync(join(root, "work", "browser-qa-"));
 
 function fixture(payload, scenario) {
+  if (scenario === "stale") {
+    payload.generated_at = new Date(Date.now() - 10 * 3600000).toISOString();
+    return payload;
+  }
+  if (scenario === "new") {
+    payload.generated_at = new Date(Date.now() + 60000).toISOString();
+    payload.version_id = "qa-new-version";
+    return payload;
+  }
   const last = payload.texans.last_game || {};
   const next = payload.texans.next_game || {};
   payload.economy.fed.rate = "10.25–10.50%";
@@ -56,20 +69,28 @@ const contentTypes = {
 };
 
 let qaServer;
+let feedMode;
+let fetches = 0;
 if (!process.argv[2]) {
   qaServer = createServer((request, response) => {
     const pathname = decodeURIComponent(new URL(request.url, targetUrl).pathname);
-    let filePath = resolve(publicDir, `.${pathname}`);
-    if (filePath !== publicDir && !filePath.startsWith(join(publicDir, "x").slice(0, -1))) {
+    if (!pathname.startsWith(subpath)) return void response.writeHead(404).end("Not found");
+    const path = pathname.slice(subpath.length);
+    let filePath = resolve(publicDir, path);
+    if (filePath !== publicDir && !filePath.startsWith(`${publicDir}${sep}`)) {
       response.writeHead(403).end("Forbidden");
       return;
     }
     try {
       if (statSync(filePath).isDirectory()) filePath = join(filePath, "index.html");
+      const isFeed = path === "data/briefing.json";
+      const scenario = request.headers["x-briefing-qa"] || feedMode;
+      if (isFeed) fetches++;
+      if (isFeed && scenario === "failed") return void response.writeHead(503).end("Unavailable");
       response.writeHead(200, { "Content-Type": contentTypes[extname(filePath)] || "application/octet-stream" });
-      const scenario = request.headers["x-briefing-qa"];
+      if (isFeed && scenario === "malformed") return void response.end(JSON.stringify({ schema_version: 0 }));
       const body = readFileSync(filePath);
-      response.end(scenario && pathname === "/data/briefing.json" ? JSON.stringify(fixture(JSON.parse(body), scenario)) : body);
+      response.end(scenario && isFeed ? JSON.stringify(fixture(JSON.parse(body), scenario)) : body);
     } catch {
       response.writeHead(404).end("Not found");
     }
@@ -83,13 +104,16 @@ if (!process.argv[2]) {
 const browser = spawn(chrome, [
   "--headless=new",
   "--disable-gpu",
+  "--disable-crashpad-for-testing",
   "--no-first-run",
   "--no-default-browser-check",
   `--remote-debugging-port=${port}`,
   `--user-data-dir=${profileDir}`,
   "--remote-allow-origins=*",
-  "about:blank",
-], { stdio: "ignore" });
+  appWindow ? `--app=${targetUrl}` : "about:blank",
+], { stdio: ["ignore", "ignore", "pipe"] });
+let browserError = "";
+browser.stderr.on("data", (chunk) => { browserError = (browserError + chunk).slice(-2500); });
 
 const sleep = (ms) => new Promise((resolvePromise) => setTimeout(resolvePromise, ms));
 
@@ -156,7 +180,7 @@ async function waitForApp(send, query, requireForecasts = true) {
 const inspectLayout = `(() => {
   const cards = [...document.querySelectorAll('.rate-card,.game-card')];
   const lines = '.rate-value,.rate-card-header h3,.game-card-header > *,'
-    + '.matchup h3,.game-score,.game-date,.game-time,.game-status';
+    + '.matchup h3,.game-score,.game-date,.game-time,.game-status,.rate-change';
   const problems = [];
   for (const card of cards) {
     const bounds = card.getBoundingClientRect();
@@ -169,11 +193,20 @@ const inspectLayout = `(() => {
       }
     }
     const heading = card.querySelector('.game-card-header');
-    if (heading?.children.length === 2 && heading.firstChild.getBoundingClientRect().right > heading.lastChild.getBoundingClientRect().left) {
+    if (heading?.children.length === 2 && heading.firstChild.getBoundingClientRect().top === heading.lastChild.getBoundingClientRect().top && heading.firstChild.getBoundingClientRect().right > heading.lastChild.getBoundingClientRect().left) {
       problems.push(heading.textContent);
     }
   }
   if (cards[0].offsetHeight !== cards[1].offsetHeight || cards[2].offsetHeight !== cards[3].offsetHeight) problems.push('unequal cards');
+  for (const section of ['.rate-card-header', '.rate-amount', '.rate-facts']) {
+    const left = cards[0].querySelector(section).getBoundingClientRect();
+    const right = cards[1].querySelector(section).getBoundingClientRect();
+    if (Math.abs(left.top - right.top) > 1 || Math.abs(left.width - right.width) > 1) problems.push('misaligned ' + section);
+  }
+  for (const card of cards.slice(0, 2)) {
+    const [last, next] = card.querySelectorAll('.rate-facts > div');
+    if (last.offsetTop !== next.offsetTop || last.offsetLeft >= next.offsetLeft) problems.push('policy dates do not sit side by side');
+  }
   if (document.querySelector('#season-record').scrollWidth > document.querySelector('#season-record').clientWidth) problems.push('record overflow');
   if (document.documentElement.scrollWidth > document.documentElement.clientWidth) problems.push('page overflow');
   return problems;
@@ -183,6 +216,14 @@ async function evaluate(send, expression) {
   const result = await send("Runtime.evaluate", {expression, returnByValue: true, awaitPromise: true});
   if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
   return result.result.value;
+}
+
+async function waitFor(send, expression) {
+  for (let attempt = 0; attempt < 110; attempt++) {
+    if (await evaluate(send, expression)) return;
+    await sleep(100);
+  }
+  throw new Error(`Timed out waiting for ${expression}`);
 }
 
 async function capture(send, filename, clip) {
@@ -200,6 +241,31 @@ try {
   await cdp.send("Page.enable");
   await cdp.send("Runtime.enable");
   await cdp.send("Network.enable");
+  if (baseline || appWindow) {
+    const widths = baseline ? [390, 1280] : [760];
+    for (const width of widths) {
+      const height = appWindow ? 1050 : 1000;
+      await cdp.send("Emulation.setDeviceMetricsOverride", {width, height, deviceScaleFactor: 1, mobile: width <= 412});
+      await cdp.send("Page.navigate", {url: `${targetUrl}?qa=${width}`});
+      await waitForApp(cdp.send, width, !baseline);
+      if (baseline) await waitFor(cdp.send, "Boolean(navigator.serviceWorker.controller)");
+      await cdp.send("Emulation.setScrollbarsHidden", {hidden: true});
+      await capture(cdp.send, `${baseline ? "baseline" : "app-window"}-${width}.png`, {x: 0, y: 0, width, height, scale: 1});
+      if (appWindow) {
+        const info = await evaluate(cdp.send, `({width: innerWidth, mode: ['standalone', 'minimal-ui', 'browser'].find(mode => matchMedia('(display-mode:' + mode + ')').matches), columns: getComputedStyle(document.querySelector('main')).gridTemplateColumns})`);
+        writeFileSync(join(outputDir, "app-window.json"), JSON.stringify(info, null, 2));
+        console.log(info);
+      }
+    }
+    cdp.close();
+  } else {
+  await cdp.send("Page.addScriptToEvaluateOnNewDocument", {source: `{
+    const original = window.setInterval;
+    window.setInterval = (callback, milliseconds, ...args) => {
+      if (milliseconds === 1800000) window.runBriefingInterval = callback;
+      return original(callback, milliseconds, ...args);
+    };
+  }`});
   let previousShell = [];
   if (process.env.BRIEFING_QA_PROFILE) {
     await cdp.send("Page.navigate", {url: `${targetUrl}?qa=upgrade`});
@@ -211,7 +277,7 @@ try {
       await registration.update();
       for (let attempt = 0; attempt < 50; attempt++) {
         const keys = await caches.keys();
-        if (keys.some(key => key.endsWith('shell-v4')) && !keys.some(key => /shell-v[23]$/.test(key))) return;
+        if (keys.some(key => key.endsWith('shell-v7')) && !keys.some(key => /shell-v[2-6]$/.test(key))) return;
         await new Promise(resolve => setTimeout(resolve, 150));
       }
       throw new Error('Updated service worker did not activate');
@@ -241,13 +307,14 @@ try {
         texansVisible: document.querySelectorAll('#texans-news .news-card').length,
         gameCards: document.querySelectorAll('.game-card').length,
         alert: document.querySelector('#data-alert')?.hidden === false ? document.querySelector('#data-alert').textContent : '',
+        columns: document.querySelector('#economy').getBoundingClientRect().top === document.querySelector('#texans').getBoundingClientRect().top ? 2 : 1,
         horizontalOverflow: document.documentElement.scrollWidth > document.documentElement.clientWidth
       }))()`,
       returnByValue: true,
     });
     const forecasts = await evaluate(cdp.send, `(async () => {
       const {economy} = await (await fetch('./data/briefing.json')).json();
-      return [...document.querySelectorAll('.rate-card')].map((card, index) => {
+      return [...document.querySelectorAll('.rate-forecast')].map((card, index) => {
         const group = economy.forecasts[index ? 'us' : 'kr'];
         const list = card.querySelector('.rate-forecast > .forecast-list');
         const anchors = [...list.querySelectorAll('a')];
@@ -264,11 +331,32 @@ try {
         return {visible: anchors.length, visibleMatches, expandedMatches, inside};
       });
     })()`);
+    const news = await evaluate(cdp.send, `(async () => {
+      const data = await (await fetch('./data/briefing.json')).json();
+      return ['economy','texans'].map(section => {
+        const rows = [...document.querySelectorAll('#' + section + '-news .news-card')];
+        return rows.length === Math.min(10, data.news[section].length) && rows.every((row, index) => {
+          const item = data.news[section][index];
+          const link = row.querySelector('h4 a');
+          const rawUrl = item.original_url || item.url || item.relay_url;
+          const time = row.querySelector('time');
+          const articleDate = item.published_at ? new Date(item.published_at).toISOString() : null;
+          const relay = new URL(rawUrl).hostname === 'news.google.com';
+          return row.dataset.articleId === item.id && link.textContent === item.title && link.href === new URL(rawUrl).href
+            && link.target === '_blank' && (time?.dateTime || null) === articleDate
+            && (!time || Boolean(time.textContent)) && row.textContent.includes('Google News 경유') === relay
+            && row.classList.contains('is-featured') === (index < (data.news_initial_count || 5) && item.top_eligible !== false);
+        });
+      });
+    })()`);
     const texansTitle = await evaluate(cdp.send, "document.querySelector('#texans-title').textContent");
-    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout), forecasts, texansTitle});
+    results.push({...evaluated.result.value, problems: await evaluate(cdp.send, inspectLayout), forecasts, texansTitle, news});
     await cdp.send("Emulation.setScrollbarsHidden", {hidden: true});
     const {cssContentSize} = await cdp.send("Page.getLayoutMetrics");
     await capture(cdp.send, `briefing-${width}.png`, {x: 0, y: 0, width, height: cssContentSize.height, scale: 1});
+    if (width === 390 || width === 1280) {
+      await capture(cdp.send, `viewport-${width}.png`, {x: 0, y: 0, width, height: 1000, scale: 1});
+    }
     await cdp.send("Emulation.setScrollbarsHidden", {hidden: false});
     if (width === 390) {
       for (const [selector, label] of [["#rate-cards", "economy"], [".team-overview", "texans"]]) {
@@ -294,7 +382,7 @@ try {
         };
         for (const value of expected[scenario]) if (!text.includes(value)) problems.push(`missing ${value}`);
         const rate = await evaluate(cdp.send, "document.querySelector('.rate-card.fed').textContent");
-        if (!rate.includes("10.25–10.50%") || !rate.includes("공식 일정 미발표")) problems.push("Fed fixture");
+        if (!rate.includes("10.25–10.50%") || !rate.includes("일정 미발표")) problems.push("Fed fixture");
         fixtures.push({width, scenario, problems});
       }
       await cdp.send("Network.setExtraHTTPHeaders", {headers: {}});
@@ -310,8 +398,7 @@ try {
   });
   await cdp.send("Page.navigate", { url: `${targetUrl}?qa=interactions` });
   await waitForApp(cdp.send, "interactions");
-  const interactions = await cdp.send("Runtime.evaluate", {
-    expression: `(() => {
+  const interactions = await evaluate(cdp.send, `(() => {
       document.querySelector('#economy-more').click();
       const expandedEconomyCount = document.querySelectorAll('#economy-news .news-card').length;
       document.querySelector('#economy-news .bookmark-button').click();
@@ -325,7 +412,12 @@ try {
         bookmarkStorageCount: JSON.parse(localStorage.getItem('mdb:v1:bookmarks') || '[]').length,
         scheduleOpen: document.querySelector('#policy-schedules details').open
       };
-      const article = document.querySelector('#economy-news .news-card h3 a');
+      const firstRow = document.querySelector('#economy-news .news-card');
+      const article = firstRow.querySelector('h4 a');
+      const rect = firstRow.getBoundingClientRect();
+      firstRow.scrollIntoView({block:'center', behavior:'instant'});
+      const at = firstRow.getBoundingClientRect();
+      result.fullRowLink = document.elementFromPoint(at.left + 12, at.top + Math.min(18, rect.height / 2)) === article;
       article.addEventListener('click', event => event.preventDefault(), {once: true});
       article.click();
       result.markedRead = Boolean(document.querySelector('#economy-news .is-read'));
@@ -333,10 +425,13 @@ try {
       result.hiddenRead = !document.querySelector('#economy-news .news-card');
       document.querySelector('#reset-read').click();
       result.resetRead = Boolean(document.querySelector('#economy-news .news-card'));
+      result.officialScheduleLinks = [...document.querySelectorAll('#policy-schedules .official-links a')].filter(link => link.textContent === '공식 일정' && link.protocol === 'https:').length;
+      result.nextMeetingRows = document.querySelectorAll('#policy-schedules li.next').length;
+      result.lastMeetingRows = document.querySelectorAll('#policy-schedules li.previous').length;
+      document.querySelector('#install-guide-link').click();
+      result.installGuide = document.querySelector('#install-guide').open;
       return result;
-    })()`,
-    returnByValue: true,
-  });
+    })()`);
   const pwa = await evaluate(cdp.send, `Promise.race([
     navigator.serviceWorker.ready.then(async registration => {
       if (!navigator.serviceWorker.controller) {
@@ -349,36 +444,87 @@ try {
     }),
     new Promise((_, reject) => setTimeout(() => reject(new Error("Service worker not ready")), 15000))
   ])`);
+  const manifest = await evaluate(cdp.send, `(async () => {
+    const url = document.querySelector('link[rel=manifest]').href;
+    const manifest = await (await fetch(url)).json();
+    return { name: manifest.name, mode: manifest.display, start: new URL(manifest.start_url, url).href,
+      scope: new URL(manifest.scope, url).href, images: manifest.icons.map(icon => icon.sizes)};
+  })()`);
+  Object.assign(pwa, { manifest, installabilityErrors: (await cdp.send("Page.getInstallabilityErrors")).installabilityErrors });
+  const refresh = {};
+  const currentLookup = (label) => `!document.querySelector('#refresh').disabled && document.querySelector('#lookup-status').textContent.includes(${JSON.stringify(label)})`;
+  const tapRefresh = () => evaluate(cdp.send, "document.querySelector('#refresh').click()");
+  await tapRefresh();
+  await waitFor(cdp.send, currentLookup("동일 버전"));
+  refresh.same = true;
+  if (qaServer) {
+    const beforeAuto = fetches;
+    feedMode = "new";
+    const ownsTimer = await evaluate(cdp.send, `(() => { if (!window.runBriefingInterval) return false; window.runBriefingInterval(); return true; })()`);
+    await waitFor(cdp.send, currentLookup("새 데이터"));
+    refresh.timer30m = ownsTimer && fetches > beforeAuto;
+    const successful = await evaluate(cdp.send, "localStorage.getItem('mdb:v1:last-successful-lookup')");
+    for (const failure of ["failed", "malformed", undefined]) {
+      feedMode = failure;
+      await tapRefresh();
+      await waitFor(cdp.send, currentLookup("조회 실패"));
+      const cached = await evaluate(cdp.send, `Promise.all([fetch('./data/briefing.json'), caches.match('./data/briefing.json')]).then(async ([response, cache]) => ({
+        header: response.headers.get('X-Briefing-Cache'), cached: (await cache.json()).version_id,
+        checked: localStorage.getItem('mdb:v1:last-successful-lookup'), notice: document.querySelector('#data-alert').textContent,
+      }))`);
+      refresh[failure ?? "rollback"] = cached.header === "fallback" && cached.cached === "qa-new-version" && cached.checked === successful && cached.notice.includes("마지막 정상");
+    }
+    feedMode = "stale";
+    await cdp.send("Network.setBypassServiceWorker", {bypass: true});
+    await cdp.send("Page.navigate", {url: `${targetUrl}?qa=stale`});
+    await waitForApp(cdp.send, "stale");
+    await waitFor(cdp.send, currentLookup("오래된 자료"));
+    refresh.stale = await evaluate(cdp.send, "document.querySelector('#lookup-status').dataset.state === 'warn'");
+    feedMode = undefined;
+    await cdp.send("Network.setBypassServiceWorker", {bypass: false});
+  }
   await cdp.send("Network.emulateNetworkConditions", {offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0});
   await cdp.send("Page.navigate", {url: `${targetUrl}?qa=offline`});
   await waitForApp(cdp.send, "offline");
-  pwa.offline = await evaluate(cdp.send, "navigator.onLine === false && !document.querySelector('#network-banner').hidden");
+  pwa.offline = await evaluate(cdp.send, "navigator.onLine === false && !document.querySelector('#network-banner').hidden && document.querySelector('#lookup-status').textContent.includes('조회 실패')");
   pwa.offlineForecasts = await evaluate(cdp.send, "document.querySelectorAll('.rate-forecast > .forecast-list a').length");
   pwa.previousShell = previousShell;
 
   cdp.close();
-  const report = { viewports: results, fixtures, interactions: interactions.result.value, pwa };
+  const report = { viewports: results, fixtures, interactions, pwa, refresh };
   writeFileSync(join(outputDir, "results.json"), `${JSON.stringify(report, null, 2)}\n`, "utf8");
   console.log(JSON.stringify(report, null, 2));
-  const interactionResult = interactions.result.value;
+  const interactionResult = interactions;
   if (
-    results.some((item) => item.problems.length || item.rates !== 2 || item.gameCards !== 2 || !item.economyVisible || !item.texansVisible)
-    || results.some(item => item.texansTitle !== "Team Briefing" || item.forecasts.some(group => !group.visible || !group.visibleMatches || !group.expandedMatches || !group.inside))
+    results.some((item) => item.problems.length || item.rates !== 2 || item.gameCards !== 2 || !item.economyVisible || !item.texansVisible
+      || item.columns !== (item.width >= 1024 ? 2 : 1) || item.news.some(result => !result))
+    || results.some(item => item.texansTitle !== "TEAM BRIEFING" || item.forecasts.some(group => !group.visible || !group.visibleMatches || !group.expandedMatches || !group.inside))
     || fixtures.some(item => item.problems.length)
-    || interactionResult.expandedEconomyCount <= 8
+    || interactionResult.expandedEconomyCount <= 10
     || interactionResult.bookmarkFilterPressed !== "true"
     || interactionResult.bookmarkedEconomyCount !== 1
     || interactionResult.bookmarkedTexansCount !== 0
     || interactionResult.bookmarkStorageCount !== 1
     || !interactionResult.scheduleOpen
     || !interactionResult.markedRead || !interactionResult.hiddenRead || !interactionResult.resetRead
+    || !interactionResult.fullRowLink || !interactionResult.installGuide || interactionResult.officialScheduleLinks !== 2
+    || interactionResult.nextMeetingRows !== 2 || interactionResult.lastMeetingRows !== 2
     || !pwa.cacheMatches || !pwa.offline || !pwa.offlineForecasts
-    || !pwa.caches.some(key => key.endsWith("shell-v4")) || pwa.caches.some(key => /shell-v[23]$/.test(key))
+    || !pwa.caches.some(key => key.endsWith("shell-v7")) || pwa.caches.some(key => /shell-v[2-6]$/.test(key))
+    || pwa.manifest.start !== targetUrl || pwa.manifest.scope !== targetUrl || pwa.manifest.mode !== "standalone"
+    || pwa.installabilityErrors.length || Object.values(refresh).some(result => !result)
   ) {
     process.exitCode = 1;
   }
+  }
+} catch (error) {
+  if (browserError) console.error(browserError);
+  throw error;
 } finally {
   browser.kill();
-  if (qaServer) await new Promise((resolvePromise) => qaServer.close(resolvePromise));
+  if (qaServer) {
+    qaServer.closeAllConnections();
+    await new Promise((resolvePromise) => qaServer.close(resolvePromise));
+  }
 }
 

@@ -16,7 +16,13 @@ node scripts\check_responsive.mjs
 python -m http.server 8000 --directory public
 ```
 
-반응형 검증 스크립트는 자체 임시 서버에서 360·390·412·768·1280px 레이아웃과 뉴스 확장, 북마크 필터, 일정 펼치기를 자동 검사한다. 수동 검수는 브라우저에서 `http://localhost:8000`을 연다. `file://`로 `index.html`을 직접 열면 JSON fetch와 서비스 워커가 동작하지 않는다.
+반응형 검증 스크립트는 GitHub Pages와 같은 하위 경로에 임시 서버를 띄우고 360·390·600·768·1024·1280·1920px 화면, 북마크, 일정, 기사 연결, 수동·자동 조회, 설치 가능 여부와 오프라인 캐시를 검사한다. Edge를 검사하려면 `CHROME_PATH`에 Edge 실행 파일을 지정한다. 수동 검수는 브라우저에서 `http://localhost:8000`을 연다. `file://`로 `index.html`을 직접 열면 JSON fetch와 서비스 워커가 동작하지 않는다.
+
+## PC 앱 설치
+
+- Chrome에서 공개 사이트를 열고 주소창의 설치 아이콘을 누른다. 메뉴에서는 **전송, 저장, 공유 → 페이지를 앱으로 설치**를 선택할 수 있다. [Chrome 도움말](https://support.google.com/chrome/answer/9658361)
+- Edge에서 공개 사이트를 열고 주소창의 앱 아이콘을 누른다. 메뉴에서는 **추가 도구 → 앱 → 이 사이트를 앱으로 설치**를 선택할 수 있다. [Edge 도움말](https://support.microsoft.com/en-US/edge/install-manage-or-uninstall-apps-in-microsoft-edge)
+- 앱은 주소창 없는 독립 창으로 열린다. 1024 CSS 픽셀 미만에서는 경제와 Texans를 위아래로 배치한다. 창이 열린 동안 브리핑을 30분 간격으로 조회하며, 브라우저 절전 상태에 따라 지연될 수 있다. 마지막으로 저장한 자료를 표시할 때는 오프라인 또는 조회 실패가 표시된다.
 
 ## 정기 갱신
 

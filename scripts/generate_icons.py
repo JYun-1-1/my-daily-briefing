@@ -17,27 +17,31 @@ def chunk(kind: bytes, payload: bytes) -> bytes:
 
 def make_icon(size: int, output: Path) -> None:
     white = (255, 255, 255, 255)
-    blue = (139, 201, 238, 255)
     red = (200, 16, 46, 255)
-    navy = (3, 32, 47, 255)
-    pixels = [[white for _ in range(size)] for _ in range(size)]
+    navy = (16, 45, 80, 255)
+    gold = (161, 135, 96, 255)
+    pixels = [[navy for _ in range(size)] for _ in range(size)]
 
     def rect(x1, y1, x2, y2, color):
         for y in range(max(0, y1), min(size, y2)):
             for x in range(max(0, x1), min(size, x2)):
                 pixels[y][x] = color
 
-    unit = size / 512
-    rect(int(64 * unit), int(116 * unit), int(448 * unit), int(140 * unit), blue)
-    rect(int(64 * unit), int(372 * unit), int(448 * unit), int(396 * unit), red)
-    rect(int(120 * unit), int(184 * unit), int(170 * unit), int(336 * unit), navy)
-    rect(int(342 * unit), int(184 * unit), int(392 * unit), int(336 * unit), navy)
-    for y in range(int(184 * unit), int(306 * unit)):
-        progress = (y - int(184 * unit)) / max(1, int(122 * unit))
-        left = int((170 + progress * 86) * unit)
-        right = int((342 - progress * 86) * unit)
-        rect(left, y, min(size, left + max(1, int(16 * unit))), y + 1, navy)
-        rect(max(0, right - max(1, int(16 * unit))), y, right, y + 1, navy)
+    def scale(value):
+        return round(value * size / 512)
+
+    for x1, y1, x2, y2, color in (
+        (138, 128, 374, 384, white), (171, 165, 341, 174, gold),
+        (180, 196, 204, 294, navy), (308, 196, 332, 294, navy),
+        (172, 288, 215, 296, navy), (297, 288, 340, 296, navy),
+        (171, 322, 341, 331, navy), (171, 344, 248, 353, red), (264, 344, 341, 353, navy),
+    ):
+        rect(scale(x1), scale(y1), scale(x2), scale(y2), color)
+    for y in range(scale(196), scale(275)):
+        progress = (y - scale(196)) / (scale(275) - scale(196))
+        left, right = 194 + progress * 52, 318 - progress * 52
+        rect(scale(left), y, scale(left + 20), y + 1, navy)
+        rect(scale(right - 20), y, scale(right), y + 1, navy)
 
     raw = bytearray()
     for row in pixels:
