@@ -3,14 +3,16 @@ from __future__ import annotations
 import logging
 import unittest
 from contextlib import ExitStack
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime, timedelta
+from types import SimpleNamespace
 from unittest.mock import patch
 
-from collector.economy import _parse_fed_range
+from collector.economy import _fed_statement, _parse_bok_statement, _parse_fed_range, fetch_fed
 from collector.article_links import prefer_publisher_links
 from collector.forecasts import collect_forecasts, same_article, select_forecasts
 from collector.main import ROOT, collect, load_json
-from collector.news import deduplicate_and_rank
+from collector.ranking import deduplicate_and_rank
+from scripts.policy_collection_window import should_collect
 from collector.texans import _game_payload
 from collector.utils import clean_text, normalize_title, normalize_url, stable_id
 
@@ -43,9 +45,55 @@ class EconomyTest(unittest.TestCase):
             (5.25, 5.5),
         )
 
+    def test_fed_hike_cut_hold_and_compact_fractions(self):
+        for verb, value, bounds, result in (
+            ("raise", "by 0.25 percentage point to 4 to 4-1/4", (4, 4.25), "인상"),
+            ("lower", "by 1/4 percentage point to 4.25 to 4.50", (4.25, 4.5), "인하"),
+            ("maintain", "at 4¼ to 4½", (4.25, 4.5), "동결"),
+        ):
+            text = f"The Committee decided to {verb} the target range for the federal funds rate {value} percent."
+            self.assertEqual((bounds, result), _fed_statement(text))
+        self.assertEqual((3.25, "동결"), _parse_bok_statement("한국은행 기준금리를 현 수준인 3.25%에서 유지하기로"))
+
+    def test_fed_meeting_lifecycle_and_confirmed_hold(self):
+        def row(month, dates):
+            return f'<div class="fomc-meeting"><div class="fomc-meeting__month">{month}</div><div class="fomc-meeting__date">{dates}</div></div>'
+        def panel(year, rows):
+            return f'<div><div class="panel-heading">{year} FOMC Meetings</div>{rows}</div>'
+        calendar = panel(2026, row("December", "8-9")) + panel(2027, row("January", "26-27"))
+        old = {"rate": "4.00–4.25%", "decision_date": "2026-10-28", "decision": "인상"}
+        cfg = {"fed_calendar": "https://example.org/calendar"}
+        def collect_at(now, published=False):
+            from requests import HTTPError
+            def get(url):
+                if url == cfg["fed_calendar"]:
+                    return SimpleNamespace(text=calendar)
+                if not published:
+                    raise HTTPError("404")
+                return SimpleNamespace(text='<p class="article__time">December 09, 2026</p>'
+                                       'The Committee decided to maintain the target range for the federal funds rate at 4 to 4¼ percent.')
+            return fetch_fed(SimpleNamespace(get=get), cfg, now, old)
+        before = collect_at(datetime(2026, 12, 9, 18, 59, tzinfo=UTC))
+        pending = collect_at(datetime(2026, 12, 9, 19, 5, tzinfo=UTC))
+        after = collect_at(datetime(2026, 12, 9, 19, 5, tzinfo=UTC), True)
+        self.assertEqual(("예정", "2026-12-09"), (before["schedule"][0]["status"], before["next_decision_date"]))
+        self.assertEqual(("결과 확인 중", "2026-10-28", "4.00–4.25%"),
+                         (pending["schedule"][0]["status"], pending["decision_date"], pending["rate"]))
+        self.assertEqual(("완료", "2026-12-09", "동결", "2027-01-27"),
+                         (after["schedule"][0]["status"], after["decision_date"], after["decision"], after["next_decision_date"]))
+
+    def test_supplemental_collection_uses_eastern_dst(self):
+        for month, utc_hour in ((7, 18), (12, 19)):
+            now = datetime(2026, month, 9, utc_hour, 20, tzinfo=UTC)
+            data = {"economy": {"fed": {"next_decision_date": now.date().isoformat()}}}
+            self.assertTrue(should_collect(data, now))
+            self.assertFalse(should_collect(data, now - timedelta(hours=1)))
+
 
 class NewsTest(unittest.TestCase):
-    def test_initial_economy_direct_link_is_macro_relevant(self):
+    rules = load_json(ROOT / "config/settings.json", {})["news"]
+
+    def test_macro_relevance_and_publication_age_bands(self):
         now = datetime(2026, 12, 8, tzinfo=UTC)
         base = {"published_at": "2026-12-07T22:00:00Z"}
         items = [
@@ -56,10 +104,14 @@ class NewsTest(unittest.TestCase):
             {**base, "title": "한국 OECD 가입 30년 1인당 GDP 증가", "score": 20,
              "url": "https://publisher.example/gdp"},
         ]
-        settings = {"initial_count": 1, "retention_days": 30, "max_count": 3, "title_similarity_threshold": 0.91}
-        ranked = deduplicate_and_rank(items, settings, now, economy=True)
-        self.assertEqual(ranked[0]["url"], "https://publisher.example/gdp")
-        self.assertEqual(len(ranked), len(items))
+        for hours, points in ((6, 40), (12, 35), (24, 30), (48, 20), (72, 10), (168, 3)):
+            ranked = deduplicate_and_rank([{**items[0], "published_at": (now - timedelta(hours=hours)).isoformat()}],
+                                          self.rules, now, section="economy")
+            self.assertEqual(points, ranked[0]["rank_breakdown"]["freshness"])
+            self.assertEqual(hours <= 72, ranked[0]["top_eligible"])
+        ranked = deduplicate_and_rank(items, self.rules, now, section="economy")
+        self.assertNotIn("https://publisher.example/local", {item["url"] for item in ranked})
+        self.assertEqual([], deduplicate_and_rank([{**items[0], "published_at": None}], self.rules, now, section="economy"))
 
     def test_resolves_only_one_exact_recent_publisher_match_without_fetching(self):
         relay = "https://news.google.com/rss/articles/item?oc=5"
@@ -94,8 +146,32 @@ class NewsTest(unittest.TestCase):
             {**base, "id": "1", "title": "Federal Reserve holds interest rates steady", "url": "https://example.com/a"},
             {**base, "id": "2", "title": "Federal Reserve holds interest rates steady", "url": "https://example.net/b"},
         ]
-        result = deduplicate_and_rank(items, {"retention_days": 30, "max_count": 32, "title_similarity_threshold": 0.91}, now)
+        result = deduplicate_and_rank(items, self.rules, now, section="economy")
         self.assertEqual(len(result), 1)
+
+    def test_ended_events_and_watch_duplicate_while_analysis_stays(self):
+        now = datetime(2026, 12, 10, 1, tzinfo=UTC)
+        def item(key, title, stamp):
+            return {"url": f"https://example.org/{key}", "title": title, "published_at": stamp}
+        published = "2026-12-09T16:00:00Z"
+        fed = {"decision_date": "2026-12-09", "released_at": "2026-12-09T19:00:00Z"}
+        econ = [item("preview", "FOMC preview: Fed rate hike expected December 9", published),
+                item("result", "Federal Reserve issues FOMC statement", "2026-12-09T19:00:00Z"),
+                item("future", "Fed policy outlook for next year", published)]
+        results = deduplicate_and_rank(econ, self.rules, now, section="economy", policies={"us": fed})
+        self.assertEqual({"result", "future"}, {x["url"].rsplit("/", 1)[-1] for x in results})
+        schedule = {"last_game": {"status": "FINAL", "opponent_name": "Pittsburgh Steelers", "round": "WEEK 13"},
+                    "next_game": {"opponent_name": "Washington Commanders", "game_id": "week14"}}
+        games = [item(key, title, published) for key, title in (
+            ("old-watch", "How to watch Texans vs Steelers"), ("old-preview", "Texans vs Steelers matchup preview"),
+            ("recap", "Texans lose to Steelers: postgame recap"),
+            ("watch-one", "How to watch Texans vs Commanders"), ("watch-two", "Texans at Commanders TV channel"),
+            ("injury", "Texans injury update: Player Test out for season"),
+        )]
+        results = deduplicate_and_rank(games, self.rules, now, section="texans", texans=schedule)
+        self.assertEqual(3, len(results))
+        self.assertEqual({"result", "injury", "watch"}, {x["rank_reason"] for x in results})
+        self.assertTrue(all(not x["top_eligible"] for x in results if x["rank_reason"] == "watch"))
 
 
 class CollectionFallbackTest(unittest.TestCase):
@@ -160,8 +236,8 @@ class ForecastTest(unittest.TestCase):
             self.article("Fed raises rates 25 basis points", "decision"),
         ]
         selected = select_forecasts(items, self.policy, "us", self.settings, self.now)
-        self.assertEqual([item["kind"] for item in selected], ["survey", "official", "analysis", "analysis"])
-        self.assertEqual([item["scope"] for item in selected], ["next", "official", "next", "general"])
+        self.assertEqual([item["kind"] for item in selected], ["official", "survey", "analysis", "analysis"])
+        self.assertEqual([item["scope"] for item in selected], ["official", "next", "next", "general"])
 
     def test_drops_completed_dated_previews_in_both_languages(self):
         kr = [

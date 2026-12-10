@@ -4,6 +4,15 @@ on:
   schedule:
     # 07:00, 12:00, 18:00, 23:00 KST (GitHub schedules use UTC)
     - cron: "0 3,9,14,22 * * *"
+    # Supplemental BOK (10:00 KST) and FOMC (14:00 ET in either offset) checks.
+    - cron: "20 1,2,18,19,20 * * 1-5"
+  push:
+    branches: [main]
+    paths:
+      - "collector/**"
+      - "config/**"
+      - "scripts/policy_collection_window.py"
+      - ".github/workflows/collect-and-deploy.yml"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -35,19 +44,36 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Check release window
+        id: window
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [[ "$CRON" == "20 1,2,18,19,20 * * 1-5" ]]; then
+            echo "collect=$(python scripts/policy_collection_window.py)" >> "$GITHUB_OUTPUT"
+          else
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install collector dependencies
+        if: steps.window.outputs.collect == 'true'
         run: python -m pip install -r requirements.txt
 
       - name: Run unit tests
+        if: steps.window.outputs.collect == 'true'
         run: python -m unittest discover -s tests -v
 
       - name: Collect live data
-        run: python -m collector
+        if: steps.window.outputs.collect == 'true'
+        timeout-minutes: 12
+        run: python -m collector || (sleep 30 && python -m collector)
 
       - name: Validate generated data
+        if: steps.window.outputs.collect == 'true'
         run: python scripts/validate_data.py
 
       - name: Commit refreshed JSON with GITHUB_TOKEN
+        if: steps.window.outputs.collect == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,14 +86,27 @@ jobs:
           fi
 
       - name: Configure GitHub Pages
+        if: steps.window.outputs.collect == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: steps.window.outputs.collect == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
       - name: Deploy to GitHub Pages
         id: deployment
+        if: steps.window.outputs.collect == 'true'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 360000
+
+      - name: Retry Pages deployment once
+        id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 360000
 

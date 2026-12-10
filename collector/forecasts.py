@@ -203,8 +203,13 @@ def select_forecasts(items: list[dict], policy: dict, region: str, settings: dic
         # Re-evaluate inferred targets on every run, including feed outages.
         verified = raw.get("verified_meeting_date") or raw.get("meeting_date")
         meeting = date.fromisoformat(verified) if verified else _meeting_target(raw["title"], region, day, meetings)
-        if meeting and (meeting < today or (completed and meeting <= completed)):
+        if kind != "official" and meeting and (meeting < today or (completed and meeting <= completed)):
             continue
+        if kind != "official" and not meeting and completed and 0 <= (completed - day).days <= 7:
+            same_cycle = re.search(r"이번.{0,10}(회의|금통위|주)|앞두|\b(this week|this meeting|ahead of|next week)\b", raw["title"], re.I)
+            future = re.search(r"내년|차기|다음\s*(회의|달)|\bnext (year|month|meeting)\b", raw["title"], re.I)
+            if same_cycle and not future and PREVIEW.search(raw["title"]):
+                continue
         scope = "official" if kind == "official" else "next" if meeting and meeting == next_meeting else "general"
         item = {
             key: raw[key] for key in ("title", "url", "original_url", "relay_url", "publisher_url",
@@ -218,11 +223,8 @@ def select_forecasts(items: list[dict], policy: dict, region: str, settings: dic
             stale=bool(raw.get("stale")), older=kind != "official" and age > settings["recent_days"],
         )
         # Keep the official series available even outside the news retention window.
-        if not item["older"]:
-            tier = 0 if kind == "survey" and scope == "next" else 1 if kind == "official" else 2 if scope == "next" else 3
-        else:
-            tier = 4
-        ranked.append(((item["stale"], tier, KIND_PRIORITY[kind], item["via_google_news"], -published.timestamp()), item))
+        tier = 0 if kind == "official" else 4 if item["older"] else 1 if kind == "survey" and scope == "next" else 2 if scope == "next" else 3
+        ranked.append(((tier, item["stale"], KIND_PRIORITY[kind], -published.timestamp(), item["via_google_news"]), item))
 
     selected = []
     # Prefer publisher permalinks when multiple feeds carry the same story.

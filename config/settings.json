@@ -5,10 +5,174 @@
     "language": "ko-KR"
   },
   "news": {
-    "initial_count": 8,
+    "initial_count": 5,
     "max_count": 32,
-    "retention_days": 30,
-    "title_similarity_threshold": 0.91
+    "retention_days": 7,
+    "exception_days": 21,
+    "duplicate_window_hours": 72,
+    "title_similarity_threshold": 0.92,
+    "cover_hours": [
+      48,
+      72
+    ],
+    "min_importance": 3,
+    "cover_min_importance": 8,
+    "min_relevance": 10,
+    "weights": {
+      "freshness": 40,
+      "importance": 30,
+      "relevance": 20,
+      "source": 10
+    },
+    "freshness_bands": [
+      [
+        6,
+        40
+      ],
+      [
+        12,
+        35
+      ],
+      [
+        24,
+        30
+      ],
+      [
+        48,
+        20
+      ],
+      [
+        72,
+        10
+      ],
+      [
+        168,
+        3
+      ]
+    ],
+    "default_source_points": 3,
+    "source_tiers": [
+      {
+        "points": 10,
+        "domains": [
+          "federalreserve.gov",
+          "bok.or.kr",
+          "bls.gov",
+          "bea.gov",
+          "houstontexans.com",
+          "nfl.com"
+        ]
+      },
+      {
+        "points": 8,
+        "domains": [
+          "reuters.com",
+          "apnews.com",
+          "einfomax.co.kr",
+          "yna.co.kr",
+          "bloomberg.com",
+          "wsj.com",
+          "ft.com",
+          "espn.com",
+          "theathletic.com",
+          "nytimes.com"
+        ]
+      },
+      {
+        "points": 6,
+        "domains": [
+          "cnbc.com",
+          "hankyung.com",
+          "mk.co.kr",
+          "si.com",
+          "houstonchronicle.com",
+          "cbssports.com",
+          "nbcsports.com",
+          "sedaily.com",
+          "newsis.com"
+        ]
+      }
+    ],
+    "sections": {
+      "economy": {
+        "primary": "기준금리|금통위|통화정책|인플레이션|고용지표|실업률|소비자물가|경제성장률|국내총생산|연준|\\b(fomc|federal reserve|fed|gdp|cpi|pce|inflation|payrolls?|jobs report|unemployment|interest rates?)\\b",
+        "secondary": "증시|환율|국채|원유|경제|나스닥|코스피|채권|관세|\\b(treasury|stocks?|dollar|tariff|economic|oil|bond[s]?)\\b",
+        "secondary_relevance": 12,
+        "default_importance": 12,
+        "ongoing": "경제전망|중기 전망|조건부 금리전망|summary of economic projections|economic outlook",
+        "importance": [
+          {
+            "id": "promotion",
+            "points": 0,
+            "pattern": "index fund|stock picks?|what to buy|should you buy|수익 보장"
+          },
+          {
+            "id": "decision",
+            "points": 30,
+            "pattern": "통화정책방향\\s*\\(20|기준금리.{0,20}(?:인상했다|인하했다|동결했다|결정|상향 조정|하향 조정)|\\b(?:fed|fomc|central bank)\\b.{0,35}\\b(?:raises|hikes|cuts|lowers|holds|keeps|raised|hiked|held)\\b.{0,32}\\b(?:rates?|funds)\\b|fomc statement"
+          },
+          {
+            "id": "release",
+            "points": 30,
+            "pattern": "경제전망보고서|summary of economic projections|(?:소비자물가|고용지표|실업률|경제성장률|GDP|CPI|PCE|payrolls|jobs report).{0,38}(?:발표|상승|하락|둔화|증가|감소|\\b(?:rose|fell|rises|falls|released|shows|beats|misses|report)\\b)"
+          },
+          {
+            "id": "outlook",
+            "points": 23,
+            "pattern": "(?:금리|연준|금통위|한은|통화정책).{0,45}(?:전망|컨센서스|설문|총재|의장|발언|기자간담회|예상)|\\b(?:fed|fomc|rates?)\\b.{0,65}\\b(?:outlook|forecast|poll|expects?|likely|chair|governor|minutes|policy|expected|will)\\b"
+          },
+          {
+            "id": "market_wrap",
+            "points": 8,
+            "pattern": "\\[(?:외환|뉴욕환시|뉴욕채권|마켓|증시)\\]|\\b(?:market wrap|stocks end mixed|dollar (?:edges|eases|inches))\\b|장\\s*초반|시황"
+          }
+        ]
+      },
+      "texans": {
+        "primary": "\\b(?:houston texans|texans)\\b|텍산스",
+        "secondary": "\\b(?:c\\.?\\s*j\\.?\\s+stroud|nico collins|will anderson|demeco ryans|derek stingley|tank dell)\\b",
+        "secondary_relevance": 16,
+        "default_importance": 11,
+        "ongoing": "\\b(?:injur\\w*|concussion|surgery|rehab|injured reserve|return\\w*|recovery)\\b",
+        "importance": [
+          {
+            "id": "promotion",
+            "points": 0,
+            "pattern": "\\b(?:merchandise|giveaway|ticket offer|shop|jersey sale|community event|sweepstakes|promo code|buy tickets)\\b"
+          },
+          {
+            "id": "watch",
+            "points": 3,
+            "pattern": "\\b(?:how to (?:watch|stream|listen)|where to watch|watch live|tv channel|live stream|watch, listen|viewing guide|game day guide)\\b"
+          },
+          {
+            "id": "result",
+            "points": 30,
+            "pattern": "\\b(?:texans|houston)\\b.{0,43}\\b(?:beat|defeat\\w*|lose|lost|loss|win|won|fall to|fell to|rout|upset|recap)\\b|\\b(?:postgame|final score|game recap|instant reactions?)\\b"
+          },
+          {
+            "id": "injury",
+            "points": 30,
+            "pattern": "\\b(?:injur\\w*|concussion|surgery|rehab|questionable|ruled out|injured reserve|activated from|out for season)\\b|부상|복귀"
+          },
+          {
+            "id": "roster",
+            "points": 30,
+            "pattern": "\\b(?:roster moves?|transactions?|depth chart|waiver claim|placed on reserve)\\b"
+          },
+          {
+            "id": "preview",
+            "points": 22,
+            "pattern": "\\b(?:preview|matchup|prediction|odds|keys to the game|by the numbers|what to watch|scouting report|can .{1,35} win|ahead of)\\b"
+          },
+          {
+            "id": "analysis",
+            "points": 22,
+            "pattern": "\\b(?:signs?|released|waiv\\w*|trade[sd]?|coach\\w*|offense|defense|film|playoff|contract|quarterback)\\b"
+          }
+        ]
+      }
+    }
   },
   "forecasts": {
     "recent_days": 14,
@@ -142,7 +306,14 @@
     "policy": {
       "bok_rate": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
       "bok_schedule": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear={year}",
-      "fed_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "bok_statement_rss": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690",
+      "bok_announced_schedule": {
+        "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=11066075",
+        "dates": ["2027-01-14", "2027-02-25", "2027-04-09", "2027-05-27", "2027-07-15", "2027-08-26", "2027-10-15", "2027-11-25"]
+      },
+      "fed_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "fed_non_decision_dates": ["2027-10-27"],
+      "fed_rate_reference": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
     },
     "nfl": {
       "games": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",

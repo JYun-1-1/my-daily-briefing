@@ -93,8 +93,8 @@
     $("#updated-at").textContent = generated
       ? `업데이트 ${formatDateTime(generated)}`
       : "업데이트 시간 없음";
-    if (generated && Date.now() - generated.getTime() > 18 * 60 * 60 * 1000) {
-      showAlert("마지막 정상 업데이트가 18시간 이상 지났습니다. 출처 상태를 확인해 주세요.");
+    if (generated && Date.now() - generated.getTime() > 8 * 60 * 60 * 1000) {
+      showAlert("최신 데이터 확인 지연 · 마지막 정상 자료를 표시합니다.");
     }
   }
 
@@ -120,6 +120,9 @@
     }
     const value = el("p", "rate-value", data.rate || "—");
     const decision = el("p", "rate-decision", `${formatDateOnly(data.decision_date)} · ${data.decision || "결과 미확인"}`);
+    if (data.pending_decision_date) {
+      decision.append(el("span", "", ` · ${formatDateOnly(data.pending_decision_date)} 결과 확인 중`));
+    }
     const facts = el("ul", "rate-facts");
     facts.append(
       fact("다음 결정일", data.next_decision_date ? formatDateOnly(data.next_decision_date) : "공식 일정 미발표"),
@@ -300,7 +303,9 @@
       if (state.bookmarksOnly && !state.bookmarks.has(item.id)) return false;
       return true;
     });
-    const visible = state.expanded[section] ? filtered : filtered.slice(0, state.initialCount);
+    const initial = filtered.filter((item) => state.bookmarksOnly || item.top_eligible !== false)
+      .slice(0, state.data.news_initial_count ?? state.initialCount);
+    const visible = state.expanded[section] ? filtered : initial;
     root.replaceChildren();
     if (!visible.length) {
       const message = state.bookmarksOnly ? "북마크한 기사가 없습니다." : state.hideRead ? "표시할 읽지 않은 기사가 없습니다." : "확인 가능한 뉴스가 없습니다.";
@@ -309,10 +314,10 @@
       visible.forEach((item) => root.append(newsCard(item)));
     }
     countNode.textContent = `${visible.length} / ${filtered.length}건`;
-    moreButton.hidden = filtered.length <= state.initialCount;
+    moreButton.hidden = filtered.length <= initial.length;
     moreButton.textContent = state.expanded[section]
       ? "접기"
-      : section === "economy" ? `경제 뉴스 ${filtered.length - state.initialCount}건 더 보기` : `Texans 뉴스 ${filtered.length - state.initialCount}건 더 보기`;
+      : section === "economy" ? `경제 뉴스 ${filtered.length - initial.length}건 더 보기` : `Texans 뉴스 ${filtered.length - initial.length}건 더 보기`;
   }
 
   function newsCard(item) {

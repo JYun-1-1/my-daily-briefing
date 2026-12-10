@@ -55,6 +55,20 @@ def validate() -> None:
     assert data.get("texans"), "Texans data missing"
     assert re.fullmatch(r"\d+(?:\.\d+)?%", data["economy"]["bok"]["rate"])
     assert re.fullmatch(r"\d+(?:\.\d+)?–\d+(?:\.\d+)?%", data["economy"]["fed"]["rate"])
+    for key in ("bok", "fed"):
+        policy = data["economy"][key]
+        pending = policy.get("pending_decision_date")
+        if pending:
+            assert pending > policy["decision_date"]
+            assert any(row["date"] == pending and row["status"] == "결과 확인 중" for row in policy["schedule"])
+        if "pending_decision_date" in policy:
+            for row in policy["schedule"]:
+                if row["status"] == "완료":
+                    assert row.get("rate") and row.get("result"), f"unconfirmed completed meeting in {key}"
+        if policy.get("next_decision_date"):
+            assert policy["next_decision_date"] > policy["decision_date"]
+        if (policy.get("rate_verification") or {}).get("status") == "matched":
+            assert policy["rate_verification"]["rate"] == policy["rate"]
 
     if groups := data["economy"].get("forecasts"):
         config = read(ROOT / "config/settings.json")["forecasts"]
@@ -81,11 +95,16 @@ def validate() -> None:
 
     for section in ("economy", "texans"):
         ids = set()
-        for item in data.get("news", {}).get(section, []):
+        items = data.get("news", {}).get(section, [])
+        if "news_initial_count" in data:
+            assert sum(item.get("top_eligible", False) for item in items) <= data["news_initial_count"]
+        for item in items:
             assert item["id"] not in ids, f"duplicate article id in {section}: {item['id']}"
             ids.add(item["id"])
             assert item.get("title"), f"missing title in {section}"
             assert_article_links(item, f"{section} article")
+            if points := item.get("rank_breakdown"):
+                assert item["rank"] == sum(points.values()) and 0 <= item["rank"] <= 100
             for field in ("title", "summary"):
                 value = item.get(field) or ""
                 assert "<script" not in value.casefold(), f"unsafe markup in {section} {field}"

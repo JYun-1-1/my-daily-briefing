@@ -14,7 +14,8 @@ from .article_links import link_fields
 from .club_news import fetch_club_news
 from .forecasts import collect_forecasts, same_article
 from .http import HttpClient, HttpConfig
-from .news import deduplicate_and_rank, fetch_feed
+from .news import fetch_feed
+from .ranking import deduplicate_and_rank
 from .texans import fetch_texans
 from .utils import iso_utc, normalize_url
 
@@ -72,8 +73,8 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
     statuses: list[dict] = []
     previous_economy = previous.get("economy", {})
     policy_sources = config["sources"]["policy"]
-    bok = _safe_component("bok-policy", lambda: fetch_bok(client, policy_sources, now), previous_economy.get("bok"), statuses, now)
-    fed = _safe_component("fed-policy", lambda: fetch_fed(client, policy_sources, now), previous_economy.get("fed"), statuses, now)
+    bok = _safe_component("bok-policy", lambda: fetch_bok(client, policy_sources, now, previous_economy.get("bok")), previous_economy.get("bok"), statuses, now)
+    fed = _safe_component("fed-policy", lambda: fetch_fed(client, policy_sources, now, previous_economy.get("fed")), previous_economy.get("fed"), statuses, now)
     texans = _safe_component(
         "nflverse-texans",
         lambda: fetch_texans(client, config["sources"]["nfl"], now),
@@ -82,9 +83,23 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
         now,
     )
 
+    policies = {"kr": bok, "us": fed}
+    for key, policy in policies.items():
+        if policy and policy.get("pending_decision_date"):
+            statuses.append({"id": f"{key}-decision", "ok": False, "checked_at": iso_utc(now),
+                             "message": f"{policy['pending_decision_date']} 결정 결과 확인 중"})
+    economy = {"bok": bok, "fed": fed}
+    featured = []
+    if settings := config.get("forecasts"):
+        forecasts = collect_forecasts(client, settings, policy_sources, policies,
+                                     previous_economy.get("forecasts", {}), now, statuses, LOGGER)
+        economy["forecasts"] = forecasts
+        featured = [item for group in forecasts.values() for item in group["items"][:group["initial_count"]]]
+
     news_result = {}
     for section, config_key in (("economy", "economy_news"), ("texans", "texans_news")):
-        gathered = list(previous.get("news", {}).get(section, []))
+        gathered = [{key: value for key, value in item.items() if key != "forecast_duplicate"}
+                    for item in previous.get("news", {}).get(section, [])]
         successful = 0
         for source in config["sources"][config_key]:
             if not source.get("enabled", True):
@@ -114,22 +129,22 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
                         "message": "피드 응답을 처리하지 못했습니다.",
                     }
                 )
-        if successful:
-            news_result[section] = deduplicate_and_rank(gathered, config["news"], now, economy=section == "economy")
+        if successful or any(item.get("title") for item in gathered):
+            if section == "economy" and featured:
+                gathered = [{**item, "forecast_duplicate": True}
+                            if item.get("title") and any(same_article(item, forecast) for forecast in featured)
+                            else item for item in gathered]
+            news_result[section] = deduplicate_and_rank(
+                [item for item in gathered if item.get("title")], config["news"], now,
+                section=section, policies=policies, texans=texans,
+            )
         else:
             news_result[section] = [
                 normalized for item in previous.get("news", {}).get(section, [])
                 if (normalized := link_fields(item))["url"]
             ]
 
-    economy = {"bok": bok, "fed": fed}
-    if settings := config.get("forecasts"):
-        forecasts = collect_forecasts(
-            client, settings, policy_sources, {"kr": bok, "us": fed},
-            previous_economy.get("forecasts", {}), now, statuses, LOGGER,
-        )
-        economy["forecasts"] = forecasts
-        featured = [item for group in forecasts.values() for item in group["items"][:group["initial_count"]]]
+    if "forecasts" in economy:
         economy["forecast_news_duplicates"] = [
             article["id"] for article in news_result["economy"]
             if any(same_article(article, item) for item in featured)
@@ -145,6 +160,7 @@ def collect(config: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
         "checked_at": checked_at,
         "version_id": version_id,
         "timezone": config["site"]["timezone"],
+        "news_initial_count": config["news"]["initial_count"],
         "economy": economy,
         "texans": texans,
         "news": news_result,
