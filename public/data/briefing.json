@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:22:50Z",
-  "checked_at": "2026-12-10T00:22:50Z",
-  "version_id": "20261210T002250Z",
+  "generated_at": "2026-12-10T00:25:07Z",
+  "checked_at": "2026-12-10T00:25:07Z",
+  "version_id": "20261210T002507Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -1681,33 +1681,6 @@
         "top_eligible": false
       },
       {
-        "id": "07daf426fc1ae3c8bf64",
-        "title": "Texans Make Rough Injury Decision On Veteran RB David Montgomery",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYlIzM0tDNWtKTVdRcm9ZR2JMWlhpYzdzandlekRYellRLUQ4cl90Q3NwTENJUXA4UWwtcnlSOS04b21TVXZvREV2NW1OeHZWTDFGWUJTX1NoazBCMU1sU1dTTGoxdUxBaHBFbE1rcENQZWdPeG8xcjNRdzFCeGs3RUhoZnJXUFNYSy0ta2lITWHSAZABQVVfeXFMT29ELUx4MnB3Qm1XLVVWVWhuZWZ2VnlhalZGckRfWGtDYU5uZXF6WUlHMjVzVXlNMG43enJUMmZpQmVkNktpcUpibElIVnVadEFGRjRZXzFLd2Y1Z255MDhfM1N5dF9WMmhQM0I2d0tVMVBpeGZtaUVJd2JPdlhxV1dyQzBHWEdjcDE3U2l6TkdV?oc=5",
-        "source": "FOX Sports",
-        "publisher_url": "https://www.foxsports.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-09T18:24:06Z",
-        "summary": "Texans Make Rough Injury Decision On Veteran RB David Montgomery FOX Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYlIzM0tDNWtKTVdRcm9ZR2JMWlhpYzdzandlekRYellRLUQ4cl90Q3NwTENJUXA4UWwtcnlSOS04b21TVXZvREV2NW1OeHZWTDFGWUJTX1NoazBCMU1sU1dTTGoxdUxBaHBFbE1rcENQZWdPeG8xcjNRdzFCeGs3RUhoZnJXUFNYSy0ta2lITWHSAZABQVVfeXFMT29ELUx4MnB3Qm1XLVVWVWhuZWZ2VnlhalZGckRfWGtDYU5uZXF6WUlHMjVzVXlNMG43enJUMmZpQmVkNktpcUpibElIVnVadEFGRjRZXzFLd2Y1Z255MDhfM1N5dF9WMmhQM0I2d0tVMVBpeGZtaUVJd2JPdlhxV1dyQzBHWEdjcDE3U2l6TkdV?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "injury",
-        "top_eligible": false
-      },
-      {
         "id": "f1a7b35762faae937d27",
         "title": "Latest Jayden Daniels Injury Update Impacts Texans vs. Commanders Odds for NFL Week 14",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1ZCcF9CaDVEMmp0cVg3MDVadVpEYmlZR2lqejhSQnFRUm0xUnE4aWtRZmxqRHdORktmWFlyUXljM1M4WGJIMWNWeVhYQWd3X3NiT2w5YURLME5SWkFaZkZyS3dSV2NzWHl3Q1JJeXhKUWJiMUdVcXBqc2M2SllHNm4zNDBlcFhFSEs0TEt3YWE5blBaSk56MVlOMFhiekZNaFcwdjNNUEJyQ3NLQ1ZGeFZB?oc=5",
@@ -1975,6 +1948,33 @@
           "source": 3
         },
         "rank_reason": "result",
+        "top_eligible": false
+      },
+      {
+        "id": "07daf426fc1ae3c8bf64",
+        "title": "Texans Make Rough Injury Decision On Veteran RB David Montgomery",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYlIzM0tDNWtKTVdRcm9ZR2JMWlhpYzdzandlekRYellRLUQ4cl90Q3NwTENJUXA4UWwtcnlSOS04b21TVXZvREV2NW1OeHZWTDFGWUJTX1NoazBCMU1sU1dTTGoxdUxBaHBFbE1rcENQZWdPeG8xcjNRdzFCeGs3RUhoZnJXUFNYSy0ta2lITWHSAZABQVVfeXFMT29ELUx4MnB3Qm1XLVVWVWhuZWZ2VnlhalZGckRfWGtDYU5uZXF6WUlHMjVzVXlNMG43enJUMmZpQmVkNktpcUpibElIVnVadEFGRjRZXzFLd2Y1Z255MDhfM1N5dF9WMmhQM0I2d0tVMVBpeGZtaUVJd2JPdlhxV1dyQzBHWEdjcDE3U2l6TkdV?oc=5",
+        "source": "FOX Sports",
+        "publisher_url": "https://www.foxsports.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-09T18:24:06Z",
+        "summary": "Texans Make Rough Injury Decision On Veteran RB David Montgomery FOX Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYlIzM0tDNWtKTVdRcm9ZR2JMWlhpYzdzandlekRYellRLUQ4cl90Q3NwTENJUXA4UWwtcnlSOS04b21TVXZvREV2NW1OeHZWTDFGWUJTX1NoazBCMU1sU1dTTGoxdUxBaHBFbE1rcENQZWdPeG8xcjNRdzFCeGs3RUhoZnJXUFNYSy0ta2lITWHSAZABQVVfeXFMT29ELUx4MnB3Qm1XLVVWVWhuZWZ2VnlhalZGckRfWGtDYU5uZXF6WUlHMjVzVXlNMG43enJUMmZpQmVkNktpcUpibElIVnVadEFGRjRZXzFLd2Y1Z255MDhfM1N5dF9WMmhQM0I2d0tVMVBpeGZtaUVJd2JPdlhxV1dyQzBHWEdjcDE3U2l6TkdV?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
         "top_eligible": false
       },
       {
@@ -2361,140 +2361,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
-      "duration_ms": 7283,
+      "checked_at": "2026-12-10T00:25:07Z",
+      "duration_ms": 7097,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
-      "duration_ms": 1004,
+      "checked_at": "2026-12-10T00:25:07Z",
+      "duration_ms": 537,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
-      "duration_ms": 651,
+      "checked_at": "2026-12-10T00:25:07Z",
+      "duration_ms": 415,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
-      "item_count": 21,
+      "checked_at": "2026-12-10T00:25:07Z",
+      "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 30,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 25,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
-      "item_count": 50,
+      "checked_at": "2026-12-10T00:25:07Z",
+      "item_count": 49,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 16,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-10T00:22:50Z",
+      "checked_at": "2026-12-10T00:25:07Z",
       "item_count": 93,
       "message": null
     }
