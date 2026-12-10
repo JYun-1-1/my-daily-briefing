@@ -156,6 +156,7 @@ class NewsTest(unittest.TestCase):
         published = "2026-12-09T16:00:00Z"
         fed = {"decision_date": "2026-12-09", "released_at": "2026-12-09T19:00:00Z"}
         econ = [item("preview", "FOMC preview: Fed rate hike expected December 9", published),
+                item("kr-preview", "뉴욕증시, 연준 기준금리 결정 앞두고 하락 출발", published),
                 item("result", "Federal Reserve issues FOMC statement", "2026-12-09T19:00:00Z"),
                 item("future", "Fed policy outlook for next year", published)]
         results = deduplicate_and_rank(econ, self.rules, now, section="economy", policies={"us": fed})

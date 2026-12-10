@@ -16,10 +16,12 @@ def urls(item: dict) -> set[str]:
 def _past_policy_preview(title, published, policies):
     if not published or not (PREVIEW.search(title) or re.search(r"결정.{0,12}앞두|앞둔.{0,12}(결정|회의)|\bahead of\b", title, re.I)):
         return False
-    if re.search(r"차기|내년|다음\s*(?:달|회의|금통위)|next (?:year|month|meeting)|in 20\d{2}", title, re.I):
-        return False
+    future = re.search(r"차기|내년|다음\s*(?:달|회의|금통위)|next (?:year|month|meeting)|in 20\d{2}", title, re.I)
+    mentions_us = CENTRAL_BANK["us"].search(title) or re.search(r"연준|연방준비제도", title)
+    mentions_kr = re.search(r"한국은행|한은|금통위|금융통화위원", title)
     for region, policy in policies.items():
-        if not policy or not CENTRAL_BANK[region].search(title) or not policy.get("decision_date"):
+        mentions_bank = mentions_us if region == "us" else mentions_kr or (not mentions_us and CENTRAL_BANK["kr"].search(title))
+        if not policy or not mentions_bank or not policy.get("decision_date"):
             continue
         zone = ZONES[region]
         dates = {date.fromisoformat(row["date"]) for row in policy.get("schedule", [])}
@@ -27,7 +29,7 @@ def _past_policy_preview(title, published, policies):
         dates.add(completed)
         local_day = published.astimezone(zone).date()
         target = _meeting_target(title, region, local_day, dates)
-        if target is None and completed - timedelta(days=7) <= local_day <= completed:
+        if target is None and not future and completed - timedelta(days=7) <= local_day <= completed:
             target = completed
         released = parse_datetime(policy.get("released_at")) or release_at(completed, zone)
         if target and target <= completed and published < released:
@@ -60,7 +62,7 @@ def _same_update(section: str, title: str, reason: str, published: datetime | No
     if section == "texans" and reason == "injury" and re.search(r"\b(injured reserve|placed on IR|season.ending|miss (?:the )?season)\b", title, re.I):
         player = re.search(
             r"\b(?:[A-Z][a-z'’-]+ |(?:RB|QB|WR|TE|CB|LB|DE) )([A-Z][a-z'’-]+)(?=(?:'s)?\s+"
-            r"(?:on (?:injured reserve|IR)|with |will |injury |out |placed |heads? |goes |to miss))",
+            r"(?i:on (?:injured reserve|ir)|with |will |injury\b|out |placed |heads? |goes |to miss))",
             title,
         )
         if player:
