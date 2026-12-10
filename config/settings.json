@@ -6,6 +6,7 @@
   },
   "news": {
     "initial_count": 5,
+    "cover_event_limit": 2,
     "max_count": 32,
     "retention_days": 7,
     "exception_days": 21,

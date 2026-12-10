@@ -1,9 +1,11 @@
 from __future__ import annotations
 
 import re
+from collections import Counter
 from datetime import date, datetime, timedelta
 
 from .article_links import host, prefer_publisher_links
+from .cover_events import cover_event, matches_game
 from .economy import release_at
 from .forecasts import CENTRAL_BANK, PREVIEW, ZONES, _meeting_target
 from .utils import normalize_url, parse_datetime, title_similarity
@@ -35,16 +37,6 @@ def _past_policy_preview(title, published, policies):
         if target and target <= completed and published < released:
             return True
     return False
-
-
-def _matches_game(title: str, game: dict) -> bool:
-    nickname = game.get("opponent_name", "").split()
-    terms = [nickname[-1]] if nickname else []
-    if re.search(r"\b(?:vs\.?|at|against)\b", title, re.I) and game.get("opponent"):
-        terms.append(game["opponent"])
-    if game.get("round", "").startswith("WEEK "):
-        terms.append(game["round"])
-    return bool(terms and re.search(r"\b(?:" + "|".join(map(re.escape, terms)) + r")\b", title, re.I))
 
 
 def _same_update(section: str, title: str, reason: str, published: datetime | None, policies: dict) -> str | None:
@@ -111,9 +103,9 @@ def deduplicate_and_rank(items: list[dict], settings: dict, now: datetime, *, se
         if section == "texans":
             pregame = reason in {"watch", "preview"} or re.search(r"\b(can .+ win|prediction|what to watch|before kickoff)\b", item["title"], re.I)
             still_relevant = re.search(rules["ongoing"], item["title"], re.I)
-            if pregame and not still_relevant and last_game.get("status") == "FINAL" and _matches_game(item["title"], last_game) and not _matches_game(item["title"], next_game):
+            if pregame and not still_relevant and last_game.get("status") == "FINAL" and matches_game(item["title"], last_game) and not matches_game(item["title"], next_game):
                 continue
-            if reason == "watch" and _matches_game(item["title"], next_game):
+            if reason == "watch" and matches_game(item["title"], next_game):
                 event_key = "watch:" + next_game["game_id"] if next_game.get("game_id") else None
         elif _past_policy_preview(item["title"], published, policies or {}):
             continue
@@ -147,13 +139,29 @@ def deduplicate_and_rank(items: list[dict], settings: dict, now: datetime, *, se
             continue
         kept.append((item, age, event))
 
+    # Preserve the existing 48h-first order, then try the existing 72h window before relaxing the quota.
+    eligible = [(item, age) for item, age, _ in kept if age is not None and not item.get("forecast_duplicate") and
+                item["rank_breakdown"]["importance"] >= settings["cover_min_importance"] and
+                any(age <= hours for hours in settings["cover_hours"])]
+    eligible.sort(key=lambda row: next(i for i, hours in enumerate(settings["cover_hours"]) if row[1] <= hours))
     cover = []
-    for max_age in settings["cover_hours"]:
-        for item, age, _ in kept:
-            if len(cover) == settings["initial_count"]:
-                break
-            if (age is not None and age <= max_age and not item["top_eligible"] and not item.get("forecast_duplicate") and
-                    item["rank_breakdown"]["importance"] >= settings["cover_min_importance"]):
-                item["top_eligible"] = True
-                cover.append(item)
+    deferred = []
+    occurrences = Counter()
+    limit = settings.get("cover_event_limit")
+    count = settings["initial_count"]
+    for item, _ in eligible:
+        if len(cover) == count:
+            break
+        event = cover_event(section, item["title"], item["rank_reason"], parse_datetime(item["published_at"]),
+                            policies or {}, texans or {}) if limit else None
+        if event and occurrences[event] >= limit:
+            deferred.append(item)
+            continue
+        if event:
+            occurrences[event] += 1
+        item["top_eligible"] = True
+        cover.append(item)
+    for item in deferred[:count - len(cover)]:
+        item["top_eligible"] = True
+    cover = [item for item, _ in eligible if item["top_eligible"]]
     return (cover + [item for item, _, _ in kept if not item["top_eligible"]])[:settings["max_count"]]

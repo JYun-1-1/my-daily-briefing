@@ -12,6 +12,7 @@ from collector.article_links import prefer_publisher_links
 from collector.forecasts import collect_forecasts, same_article, select_forecasts
 from collector.main import ROOT, collect, load_json
 from collector.ranking import deduplicate_and_rank
+from collector.cover_events import cover_event
 from scripts.policy_collection_window import should_collect
 from collector.texans import _game_payload
 from collector.utils import clean_text, normalize_title, normalize_url, stable_id
@@ -100,6 +101,65 @@ class EconomyTest(unittest.TestCase):
 
 class NewsTest(unittest.TestCase):
     rules = load_json(ROOT / "config/settings.json", {})["news"]
+
+    def test_cover_quota_keeps_highest_scores_and_defers_articles(self):
+        now = datetime(2026, 12, 10, 6, tzinfo=UTC)
+        policies = {"us": {"decision_date": "2026-12-09", "released_at": "2026-12-09T19:00:00Z"}}
+        event_titles = [
+            "VIEW Fed unanimously raises rates; Treasury yields pull back",
+            "연준, 기준금리 0.25%p 인상…내년에도 두 차례 추가 인상 전망",
+            "Why the Fed hiked rates after months of inflation surprises",
+            "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
+            "Stocks lose ground as Federal Reserve raises interest rates",
+        ]
+        alternatives = ["South Korean GDP rose on services demand", "US payrolls report shows hiring slowed",
+                        "미국 11월 소비자물가 상승, 주거비 영향"]
+        articles = [{"title": title, "url": f"https://example.org/news/{i}",
+                     "published_at": (now - timedelta(hours=2 + i * 2)).isoformat()}
+                    for i, title in enumerate(event_titles + alternatives)]
+        # The third replacement is available only in the existing 72-hour window.
+        articles[-1]["published_at"] = (now - timedelta(hours=50)).isoformat()
+        baseline = deduplicate_and_rank(articles, {**self.rules, "cover_event_limit": None}, now,
+                                       section="economy", policies=policies)
+        ranked = deduplicate_and_rank(articles, self.rules, now, section="economy", policies=policies)
+        event_scores = [a["rank"] for a in baseline if a["title"] in event_titles]
+        self.assertEqual(5, len(event_scores))
+        keys = {cover_event("economy", title, "decision", now, policies, {}) for title in event_titles}
+        self.assertEqual({("policy", "us", now.date() - timedelta(days=1))}, keys)
+        cover, extra = ranked[:5], ranked[5:]
+        event_cover = [a for a in cover if a["title"] in event_titles]
+        self.assertEqual(sorted(event_scores, reverse=True)[:2], [a["rank"] for a in event_cover])
+        self.assertEqual(set(alternatives), {a["title"] for a in cover} - set(event_titles))
+        self.assertTrue(all(a["top_eligible"] for a in cover))
+        self.assertTrue(all(not a["top_eligible"] for a in extra))
+        self.assertEqual(len(articles), len({a["url"] for a in ranked}))
+        self.assertEqual({a["url"]: a["rank_breakdown"] for a in baseline}, {a["url"]: a["rank_breakdown"] for a in ranked})
+        fallback = deduplicate_and_rank(articles[:5], self.rules, now, section="economy", policies=policies)
+        self.assertEqual(5, sum(item["top_eligible"] for item in fallback))
+
+    def test_cover_events_distinguish_players_and_event_types(self):
+        published = datetime(2026, 12, 10, tzinfo=UTC)
+        def event(title, reason="injury", section="texans", texans=None):
+            return cover_event(section, title, reason, published, {}, texans or {})
+        first = event("Texans place David Montgomery on injured reserve")
+        self.assertIsNotNone(first)
+        self.assertEqual(first, event("David Montgomery's Injury Status for Rest of Texans' Season"))
+        second = event("Texans place Woody Marks on injured reserve")
+        self.assertIsNotNone(second)
+        self.assertNotEqual(first, second)
+        self.assertIsNone(event("Texans suffer season-ending injury"))
+        self.assertNotEqual(first, event("Texans release David Montgomery", reason="analysis"))
+        us_cpi = event("US November CPI rose as services rebounded", section="economy")
+        self.assertIsNotNone(us_cpi)
+        self.assertEqual(us_cpi, event("미국 11월 소비자물가 상승 발표", section="economy"))
+        self.assertNotEqual(us_cpi, event("미국 10월 소비자물가 상승 발표", section="economy"))
+        self.assertNotEqual(us_cpi, event("미국 11월 고용지표 발표", section="economy"))
+        self.assertNotEqual(us_cpi, event("한국 11월 소비자물가 상승 발표", section="economy"))
+        game = {"next_game": {"game_id": "2026_14_HOU_WAS", "opponent_name": "Washington Commanders", "round": "WEEK 14"}}
+        preview = event("Texans Week 14 at Commanders: matchup preview", "preview", texans=game)
+        self.assertIsNotNone(preview)
+        self.assertIsNone(event("Texans Week 4 at Commanders: matchup preview", "preview", texans=game))
+        self.assertNotEqual(preview, event("How to watch Texans at Commanders", "watch", texans=game))
 
     def test_macro_relevance_and_publication_age_bands(self):
         now = datetime(2026, 12, 8, tzinfo=UTC)
