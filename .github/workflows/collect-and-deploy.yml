@@ -4,6 +4,8 @@ on:
   schedule:
     # 07:00, 12:00, 18:00, 23:00 KST (GitHub schedules use UTC)
     - cron: "0 3,9,14,22 * * *"
+    # Off-hour recovery for delayed/dropped runs or a failed Pages deployment.
+    - cron: "37 3,9,14,22 * * *"
     # Supplemental BOK (10:00 KST) and FOMC (14:00 ET in either offset) checks.
     - cron: "20 1,2,18,19,20 * * 1-5"
   push:
@@ -12,6 +14,7 @@ on:
       - "collector/**"
       - "config/**"
       - "scripts/policy_collection_window.py"
+      - "scripts/regular_collection_recovery.py"
       - "scripts/wait_for_pages_artifact.sh"
       - ".github/workflows/collect-and-deploy.yml"
   workflow_dispatch:
@@ -55,6 +58,10 @@ jobs:
         run: |
           if [[ "$CRON" == "20 1,2,18,19,20 * * 1-5" ]]; then
             echo "collect=$(python scripts/policy_collection_window.py)" >> "$GITHUB_OUTPUT"
+          elif [[ "$CRON" == "0 3,9,14,22 * * *" || "$CRON" == "37 3,9,14,22 * * *" ]]; then
+            collect=$(python scripts/regular_collection_recovery.py)
+            echo "Regular slot requires collection: $collect"
+            echo "collect=$collect" >> "$GITHUB_OUTPUT"
           else
             echo "collect=true" >> "$GITHUB_OUTPUT"
           fi
