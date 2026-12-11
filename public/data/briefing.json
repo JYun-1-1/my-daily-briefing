@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:30:29Z",
-  "checked_at": "2026-12-11T00:30:29Z",
-  "version_id": "20261211T003029Z",
+  "generated_at": "2026-12-11T01:20:11Z",
+  "checked_at": "2026-12-11T01:20:11Z",
+  "version_id": "20261211T012011Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -422,14 +422,14 @@
           },
           {
             "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
             "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
-            "publisher_url": "https://busan.fnnews.com",
-            "source": "부산파이낸셜뉴스",
-            "published_at": "2026-12-09T02:59:00Z",
+            "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+            "publisher_url": "https://www.newsis.com",
+            "source": "뉴시스",
+            "published_at": "2026-12-09T02:58:34Z",
             "source_id": "forecast-kr-analysis",
-            "id": "3c25959487e05cf68bf9",
+            "id": "8dcbc5dacc423f8c5dee",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -476,6 +476,24 @@
             "publication_date": "2026-12-09",
             "meeting_date": null,
             "via_google_news": false,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
+            "publisher_url": "https://www.marketwatch.com",
+            "source": "MarketWatch",
+            "published_at": "2026-12-10T21:18:00Z",
+            "source_id": "forecast-us-analysis",
+            "id": "5ce97048e4e62080744d",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-10",
+            "meeting_date": null,
+            "via_google_news": true,
             "stale": false,
             "older": false
           },
@@ -579,24 +597,6 @@
             "published_at": "2026-12-09T19:49:00Z",
             "source_id": "forecast-us-analysis",
             "id": "7f62cff792c255eb42c1",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-09",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5",
-            "publisher_url": "https://www.bloomberg.com",
-            "source": "Bloomberg",
-            "published_at": "2026-12-09T19:40:21Z",
-            "source_id": "forecast-us-analysis",
-            "id": "fe6da2e014eba4183d3a",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -710,6 +710,87 @@
         "top_eligible": true
       },
       {
+        "id": "b8586894393386ff8573",
+        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "source": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T05:19:07Z",
+        "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high Reuters",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "decision",
+        "top_eligible": true
+      },
+      {
+        "id": "282da7fce323ebb147cd",
+        "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
+        "source": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T01:41:00Z",
+        "summary": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More Bloomberg.com",
+        "image_url": null,
+        "category": "경제",
+        "official": false,
+        "score": 0,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "decision",
+        "top_eligible": true
+      },
+      {
+        "id": "0ebf7d15575986d06c33",
+        "title": "금값 하락세 지속…미국 물가 압력에 연준 추가 금리 인상 전망 강화",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4X3RBb2Z2bzdiaW1NUmhtS0oya3NzQ2tpX0hUNTMzMUJKM2djdzhXNk14dWI4S1JKZDV1TUdOb1pPVWFRNXpyelBEM1ZVQUphdzRlV1Z0cE1lU0JOZnRWdGpNcWhYVGNrcTFuRm5nNWU?oc=5",
+        "source": "Investing.com 한국어",
+        "publisher_url": "https://kr.investing.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-11T00:56:00Z",
+        "summary": "금값 하락세 지속…미국 물가 압력에 연준 추가 금리 인상 전망 강화 Investing.com 한국어",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 42,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4X3RBb2Z2bzdiaW1NUmhtS0oya3NzQ2tpX0hUNTMzMUJKM2djdzhXNk14dWI4S1JKZDV1TUdOb1pPVWFRNXpyelBEM1ZVQUphdzRlV1Z0cE1lU0JOZnRWdGpNcWhYVGNrcTFuRm5nNWU?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": true
+      },
+      {
         "id": "fa1d60830be29aa5bcd0",
         "title": "美 11월 소비자물가 전월比 0.1% 하락…5개월 만에 내려",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12bUVqa093X0dYTEJJbzhBaXVwUFVmV2hmTWRTNGFqMk1xLVFrS3FTeGtKZ3ZHbkY1ampFQ21XaUpkS0pHRGpGN3Y1WEd4VTA3ZjhNSmhzR01qLWJDRXdWclRMdHo?oc=5",
@@ -734,7 +815,7 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
         "id": "ded8d8314ad5a7679e87",
@@ -761,7 +842,7 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
         "id": "62de8e9a62d370fa9979",
@@ -788,7 +869,7 @@
           "source": 6
         },
         "rank_reason": "release",
-        "top_eligible": true
+        "top_eligible": false
       },
       {
         "id": "303f3b7e70b39c9ee395",
@@ -899,6 +980,33 @@
         "top_eligible": false
       },
       {
+        "id": "5a77fe8d2d5c34f43375",
+        "title": "US Consumer Prices Fall Just One Day After the Fed Raises Interest Rates",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWpRdGRKcVZDSEZEM1pzZ3Y1dlZpTFhzbnFKY29rN2FXc0tvSTk3Q05YVGhHcnFpMTdfQVUtcDJkUVZTUWdSV0YzZUlIUmx4TjhVYkNkQmV3bklLS1UwUkRMd29vczFUVzJCNUpsa1VFRVdZSEN5a2lZbkMwclBGTUxuOU1kS3JlMTZpNjNQYWFPdE1uSmFtY1NjT3dnLVRzTWc?oc=5",
+        "source": "Coinpaper",
+        "publisher_url": "https://coinpaper.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T17:36:59Z",
+        "summary": "US Consumer Prices Fall Just One Day After the Fed Raises Interest Rates Coinpaper",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWpRdGRKcVZDSEZEM1pzZ3Y1dlZpTFhzbnFKY29rN2FXc0tvSTk3Q05YVGhHcnFpMTdfQVUtcDJkUVZTUWdSV0YzZUlIUmx4TjhVYkNkQmV3bklLS1UwUkRMd29vczFUVzJCNUpsa1VFRVdZSEN5a2lZbkMwclBGTUxuOU1kS3JlMTZpNjNQYWFPdE1uSmFtY1NjT3dnLVRzTWc?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "decision",
+        "top_eligible": false
+      },
+      {
         "id": "1e917fa8849e4b134d2d",
         "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhZEx0VE9UQ2hSckhWZkFUR3FzUHJGYVFnaXQ2a3RPUURwRjJrWC1MekZieWxTQWkyVUxnV0ZtdVFPQ1NwOFdEUDFQQmppZ2MxM0dtaW5QNjhhNlJkVFlXSTRDSmlZMzZxY0U2TlFXa2lGdw?oc=5",
@@ -923,60 +1031,6 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": false
-      },
-      {
-        "id": "b8586894393386ff8573",
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-        "source": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T05:19:07Z",
-        "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high Reuters",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 30,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "decision",
-        "top_eligible": false
-      },
-      {
-        "id": "282da7fce323ebb147cd",
-        "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
-        "source": "Bloomberg.com",
-        "publisher_url": "https://www.bloomberg.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T01:41:00Z",
-        "summary": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More Bloomberg.com",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 30,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "decision",
         "top_eligible": false
       },
       {
@@ -1031,33 +1085,6 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": false
-      },
-      {
-        "id": "7f225700d98dda313429",
-        "title": "Inflation report will land a day after Fed hikes rates",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHVRVlE4VjZubk50UXNsWlJjTzRLbG9kS1QxLXd1MEdEUVV2emoxWnNsSUNyLUVjUEtGVU9EVERONVNZTjJ1Rm1PWU55ZlJ0dFBSc3Y4M25YWGh4eUFYM3AzT1JOSFljNjRiREFLYUt6SndhTDhLbXJ4VUhtQVI2ZHgxbF9yc1U?oc=5",
-        "source": "ABC11 News",
-        "publisher_url": "https://abc11.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T13:13:39Z",
-        "summary": "Inflation report will land a day after Fed hikes rates ABC11 News",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHVRVlE4VjZubk50UXNsWlJjTzRLbG9kS1QxLXd1MEdEUVV2emoxWnNsSUNyLUVjUEtGVU9EVERONVNZTjJ1Rm1PWU55ZlJ0dFBSc3Y4M25YWGh4eUFYM3AzT1JOSFljNjRiREFLYUt6SndhTDhLbXJ4VUhtQVI2ZHgxbF9yc1U?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "decision",
         "top_eligible": false
       },
       {
@@ -1169,6 +1196,60 @@
         "top_eligible": false
       },
       {
+        "id": "d5bf028e948e7a4b6c6e",
+        "title": "휘발유 가격 내려도 물가는 여전히 고공행진…11월 소비자물가 3.7% 상승",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTWsxcnl5RmRkaTF6bF9BQzRnME9OTnFleF8yUlhoRENiUnlQd2M5NnhRN2VaQ1hOd1FlZXJuQ0x3V2RHMjVVTkdmeUJLSUJEbG9jUXVYQUotSWl6VjlxYUJvZ1c?oc=5",
+        "source": "라디오코리아",
+        "publisher_url": "https://www.radiokorea.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-10T13:52:13Z",
+        "summary": "휘발유 가격 내려도 물가는 여전히 고공행진…11월 소비자물가 3.7% 상승 라디오코리아",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTWsxcnl5RmRkaTF6bF9BQzRnME9OTnFleF8yUlhoRENiUnlQd2M5NnhRN2VaQ1hOd1FlZXJuQ0x3V2RHMjVVTkdmeUJLSUJEbG9jUXVYQUotSWl6VjlxYUJvZ1c?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "release",
+        "top_eligible": false
+      },
+      {
+        "id": "a278b5c8582beaea244a",
+        "title": "韓 최종 기준금리 어디까지…헤지펀드 등 설문·IRS·FRA의 세 가지 신호",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45QzV1d3IxMzQ3UUVXelNCWG84UmRXNnNzR29QUEJTNjlNc0txQnRLSHVRUzg1TjMySmVKdTZqeTBDMVZ3b3JvdFlGQ2MxVHFEV3RIblk5MVBVaENTdXZLY3FhWjdyRHNzVVA2cmVFUGRrZw?oc=5",
+        "source": "KB Think",
+        "publisher_url": "https://kbthink.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-11T00:43:42Z",
+        "summary": "韓 최종 기준금리 어디까지…헤지펀드 등 설문·IRS·FRA의 세 가지 신호 KB Think",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45QzV1d3IxMzQ3UUVXelNCWG84UmRXNnNzR29QUEJTNjlNc0txQnRLSHVRUzg1TjMySmVKdTZqeTBDMVZ3b3JvdFlGQ2MxVHFEV3RIblk5MVBVaENTdXZLY3FhWjdyRHNzVVA2cmVFUGRrZw?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
         "id": "37d0e810137db4b98fd0",
         "title": "트럼프, 기준금리 인상한 연준 의장 비판…“이사회와 맞설 용기가 없다”",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnM3JITWpVZWZWSzFUN09oZXVSZFotUHF5RS1HaEExQS1UNVl3REVyWUNmdGs0ZTh5a1RFUUwyeHZlZmlWR05Rc3ViOHNqVm9FOHNqNEZxcDd1Z0tVZG1tZkdvZGpSeklZbWQ5NQ?oc=5",
@@ -1196,6 +1277,33 @@
         "top_eligible": false
       },
       {
+        "id": "3d06e0905a3d57f69b59",
+        "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
+        "source": "KBS 뉴스",
+        "publisher_url": "https://news.kbs.co.kr",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-11T00:40:00Z",
+        "summary": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다” KBS 뉴스",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 43,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 23,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "outlook",
+        "top_eligible": false
+      },
+      {
         "id": "03f113cb1ab4a4c30ef4",
         "title": "Trump Says Fed ‘Doing Everything Possible To Kill’ American Economy After Central Bank Hikes Rates — Morningstar Sees A Cut In 2027",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDNBNl9ubWdXcFJST3lzTGRrUERUTGNQYmNTQ2ZERHRoZE5aQUdNLXZVSDlxNzNrTnQ2R2FMczJlNlJhTTNGQmhjcGt1aFVRM0x1LTUxaWhIcEFqVVdnWDd0aThxdUlrUEEwTHZscTZzNlJ2cVduOFNES2UxTG1INENHZnZ1SWw1Y3RjX0JZYXBFY3RsanpFdFd6WXA?oc=5",
@@ -1211,6 +1319,33 @@
         "score": 0,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDNBNl9ubWdXcFJST3lzTGRrUERUTGNQYmNTQ2ZERHRoZE5aQUdNLXZVSDlxNzNrTnQ2R2FMczJlNlJhTTNGQmhjcGt1aFVRM0x1LTUxaWhIcEFqVVdnWDd0aThxdUlrUEEwTHZscTZzNlJ2cVduOFNES2UxTG1INENHZnZ1SWw1Y3RjX0JZYXBFY3RsanpFdFd6WXA?oc=5",
+        "via_google_news": true,
+        "rank": 83,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "decision",
+        "top_eligible": false
+      },
+      {
+        "id": "b0b2405341d6944501cf",
+        "title": "The Fed just raised interest rates. Goldman says the next hikes could come even sooner.",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVdIOEk1YkRCSndDZ0syS3VZS2FLbHFvQ3VsdjVRNGZRR2UwU1N5VWVOQ3JSTE1aVVZ6MTByQWZ6SS1FQS1hSjhqT0FWSnJuaFBrM1BQdjRUNlRqVUxpNkZ4Q1ZiRml3ajBFcnFWR19lQUkzMUtTU0twRWI5TlRpejV4UVRELXdEODNiLUI4b0dfTXBzY0QzVWtMSGJBTzB6VUFreVlmN2RaLWpVTDBnaVJlVTBEdlpkNS1RYzZWbHNVTUVUSXhOUTU4QTZhaVVtZFBKZGVCeXM2Zw?oc=5",
+        "source": "Yahoo Finance",
+        "publisher_url": "https://finance.yahoo.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-10T11:31:00Z",
+        "summary": "The Fed just raised interest rates. Goldman says the next hikes could come even sooner. Yahoo Finance",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVdIOEk1YkRCSndDZ0syS3VZS2FLbHFvQ3VsdjVRNGZRR2UwU1N5VWVOQ3JSTE1aVVZ6MTByQWZ6SS1FQS1hSjhqT0FWSnJuaFBrM1BQdjRUNlRqVUxpNkZ4Q1ZiRml3ajBFcnFWR19lQUkzMUtTU0twRWI5TlRpejV4UVRELXdEODNiLUI4b0dfTXBzY0QzVWtMSGJBTzB6VUFreVlmN2RaLWpVTDBnaVJlVTBEdlpkNS1RYzZWbHNVTUVUSXhOUTU4QTZhaVVtZFBKZGVCeXM2Zw?oc=5",
         "via_google_news": true,
         "rank": 83,
         "rank_breakdown": {
@@ -1382,141 +1517,6 @@
         },
         "rank_reason": "general",
         "top_eligible": false
-      },
-      {
-        "id": "f1d5e81c5eb1b664a8bc",
-        "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-        "source": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T20:56:00Z",
-        "summary": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike WSJ",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "cab7d4f7c765a34975f6",
-        "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
-        "source": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T21:10:22Z",
-        "summary": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes Bloomberg",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "25bf365bbb1b37085cb7",
-        "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTFtbTFQSlZBQUlSTmhPbU9kQTNOUUNveEttOFVoY0thYXFLZGlZdjNLNjM3YzBMbW9Sc2VlSnNKS1FTa2k2bGc0cTVaZHVTS180OURzSFY4dkdsS1hLUHBweDk3QUZFSVdCM0tEbVlidW1ib0ptak1STy1VUVJFdTNGSDZtSmgweTA1a2hHano0WE1YSVk3d3RxVFJ3ZXZBRThIRHNkYlZLTkRTc2FNM1pB?oc=5",
-        "source": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T21:07:21Z",
-        "summary": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets Bloomberg",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTFtbTFQSlZBQUlSTmhPbU9kQTNOUUNveEttOFVoY0thYXFLZGlZdjNLNjM3YzBMbW9Sc2VlSnNKS1FTa2k2bGc0cTVaZHVTS180OURzSFY4dkdsS1hLUHBweDk3QUZFSVdCM0tEbVlidW1ib0ptak1STy1VUVJFdTNGSDZtSmgweTA1a2hHano0WE1YSVk3d3RxVFJ3ZXZBRThIRHNkYlZLTkRTc2FNM1pB?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "8c941aea592d28f7531e",
-        "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
-        "source": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T20:14:46Z",
-        "summary": "Inflation Was 3.7% in November, Helped by Falling Gas Prices WSJ",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "6644a58910ce666a79a4",
-        "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5",
-        "source": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-10T22:27:52Z",
-        "summary": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market WSJ",
-        "image_url": null,
-        "category": "경제",
-        "official": false,
-        "score": 0,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "general",
-        "top_eligible": false
       }
     ],
     "texans": [
@@ -1575,48 +1575,21 @@
         "top_eligible": true
       },
       {
-        "id": "377a4ad07c71b36fd0cc",
-        "title": "Texans’ Latest Injury Woes Are the Reason Why Offensive Line and Edge Rusher Lead Offseason Needs",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWlaM3BISmRSelVPNU1GN0xvbzZJMXhXQzUtRUJnaFlycmVNamo3UHV6SFRHckZfYzU0WmVNUEg2YXhic2tGSW5XWnRRUGFfckg5SGV0SGlJVHk4TmVaT1dJdE9IUGF5bkJRU1h2MGxmQUxiaDVXRzEweEIxbFA0cXFtM0tYdHdvbE9fc2N3?oc=5",
+        "id": "234275a35f2b8998beb9",
+        "title": "Commanders’ latest Jayden Daniels injury update all but confirms he will play vs. Texans",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmxmcnBtVldlS1NraFdFYW82b1FtX0RXN3BFa09YRjVqT2ZxSDZBcEZ3LWhoYjdMcHNIRFR2cXhjcEUwMG93aHMwMEdMX1FGYVpGVVhwcmRnVXk4OHR6bk1wOUhCMUV1bzFXVkZhNWRMbGVZVE96MGFHMExXdlBoRUhfLU81ZFFva2drREdydVRCN0pGNEhn?oc=5",
         "source": "Yahoo Sports",
         "publisher_url": "https://sports.yahoo.com",
         "source_id": "google-texans",
         "author": null,
-        "published_at": "2026-12-10T18:54:36Z",
-        "summary": "Texans’ Latest Injury Woes Are the Reason Why Offensive Line and Edge Rusher Lead Offseason Needs Yahoo Sports",
+        "published_at": "2026-12-11T00:14:00Z",
+        "summary": "Commanders’ latest Jayden Daniels injury update all but confirms he will play vs. Texans Yahoo Sports",
         "image_url": null,
         "category": "Texans",
         "official": false,
         "score": 24,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWlaM3BISmRSelVPNU1GN0xvbzZJMXhXQzUtRUJnaFlycmVNamo3UHV6SFRHckZfYzU0WmVNUEg2YXhic2tGSW5XWnRRUGFfckg5SGV0SGlJVHk4TmVaT1dJdE9IUGF5bkJRU1h2MGxmQUxiaDVXRzEweEIxbFA0cXFtM0tYdHdvbE9fc2N3?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "injury",
-        "top_eligible": true
-      },
-      {
-        "id": "3c00e723cb7f53c519e4",
-        "title": "Texans Week 14 Wednesday Injury Report: Houston Could Use Healthy Scratches Against Washington",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVdFTmVNYWp0VllMUWZSdWpyZjROcTlLWlQweXR3U1VBZHJuTVpHdG5fSVFPMUNwYjBNOFd3eWd6V09wc2FMcVFXcWlrSFN6a29Rbno3a3NnTlFucURrRm8tTHZKUzhjOUo0OEd4TGdZcWVibzlybzZ2NUNLbTh4RTRKOHpnN09RU1pBWA?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-10T19:04:10Z",
-        "summary": "Texans Week 14 Wednesday Injury Report: Houston Could Use Healthy Scratches Against Washington Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVdFTmVNYWp0VllMUWZSdWpyZjROcTlLWlQweXR3U1VBZHJuTVpHdG5fSVFPMUNwYjBNOFd3eWd6V09wc2FMcVFXcWlrSFN6a29Rbno3a3NnTlFucURrRm8tTHZKUzhjOUo0OEd4TGdZcWVibzlybzZ2NUNLbTh4RTRKOHpnN09RU1pBWA?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmxmcnBtVldlS1NraFdFYW82b1FtX0RXN3BFa09YRjVqT2ZxSDZBcEZ3LWhoYjdMcHNIRFR2cXhjcEUwMG93aHMwMEdMX1FGYVpGVVhwcmRnVXk4OHR6bk1wOUhCMUV1bzFXVkZhNWRMbGVZVE96MGFHMExXdlBoRUhfLU81ZFFva2drREdydVRCN0pGNEhn?oc=5",
         "via_google_news": true,
         "rank": 93,
         "rank_breakdown": {
@@ -1656,6 +1629,33 @@
         "top_eligible": true
       },
       {
+        "id": "ec7c9e34105428bb6a4c",
+        "title": "Latest on Texans' Danielle Hunter, Tank Dell on Thursday's injury report",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkVlYlItY01HMlhRb283Vm4tUEZteVdZN0k4MTJaRTFmTVB1VWs1TW5GU0FpV29rNFhIaVppT1RJQ2JBNTQtdE5VamFINGRzemEyOTlub0tBbEZWcWpYTGNabWJLNlBkTWEyV0I2MEtqbktnTC00Y3FHVzVFQm1LdGo1TTdKWEY1TWFJV0d6Z2s?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-11T00:48:00Z",
+        "summary": "Latest on Texans' Danielle Hunter, Tank Dell on Thursday's injury report Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkVlYlItY01HMlhRb283Vm4tUEZteVdZN0k4MTJaRTFmTVB1VWs1TW5GU0FpV29rNFhIaVppT1RJQ2JBNTQtdE5VamFINGRzemEyOTlub0tBbEZWcWpYTGNabWJLNlBkTWEyV0I2MEtqbktnTC00Y3FHVzVFQm1LdGo1TTdKWEY1TWFJV0d6Z2s?oc=5",
+        "via_google_news": true,
+        "rank": 93,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": true
+      },
+      {
         "id": "80ac2230320c21c81b3a",
         "title": "Texans vs. Commanders preview Week 14",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pRmptYUxCRjRtOWZneXZTUXBOYktEdVBGNHJERGRfTFY0UHVoSTljTWt0Z05BQUREX1Jza1pnMXpIY0VsYW1KM05sbUVQNk9qRnZmTTdrRnJwQWt0T1F6dEQ0S0JOazhwcjAtVlJCVTRjWE5VRF94aFRTRXg?oc=5",
@@ -1680,33 +1680,6 @@
           "source": 10
         },
         "rank_reason": "preview",
-        "top_eligible": false
-      },
-      {
-        "id": "4467087e71d98d751fbc",
-        "title": "David Montgomery's injury proved one thing. The Texans' offseason was just bad.",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWN6Mmsxd3NLVS1ZQVdtTmQybU42R0p0QWlzQ2xLazhCOTJGUmIxS3VZYVhQSzNrOTBUeklWNHdKcHpHMEdxdnRaVlpRQUMzLWQ1OURSeTh3a293ZzJ5UVA0SFBlc040WHN0QkVBME1lUElEVnF3Um5vRTZ0SmhVa3d3YzVpVTVlUVFFMGNiN3F1V2tLVXI5ZFozM21WNnNpN1pFZ3JGNUJQbkk?oc=5",
-        "source": "Houston Chronicle",
-        "publisher_url": "https://www.houstonchronicle.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-10T13:01:36Z",
-        "summary": "David Montgomery's injury proved one thing. The Texans' offseason was just bad. Houston Chronicle",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWN6Mmsxd3NLVS1ZQVdtTmQybU42R0p0QWlzQ2xLazhCOTJGUmIxS3VZYVhQSzNrOTBUeklWNHdKcHpHMEdxdnRaVlpRQUMzLWQ1OURSeTh3a293ZzJ5UVA0SFBlc040WHN0QkVBME1lUElEVnF3Um5vRTZ0SmhVa3d3YzVpVTVlUVFFMGNiN3F1V2tLVXI5ZFozM21WNnNpN1pFZ3JGNUJQbkk?oc=5",
-        "via_google_news": true,
-        "rank": 91,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "injury",
         "top_eligible": false
       },
       {
@@ -1764,21 +1737,21 @@
         "top_eligible": false
       },
       {
-        "id": "0b62942e1b2aef17a3f0",
-        "title": "Houston Texans place RB David Montgomery on IR, ending season with foot injury | WBNS - Columbus, OH",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFVYUG5FRlBPaTdMeGpSdFdEZ0RDUUczWEVTeE83NF9EYU1uOGpLMzQ4OUhua2dmTE5ucS10YkJVUGNTM0JQM0l4cTRhUjN4Y2lJa2htUWxGVFJfdEduUnpGaExxeVVlMDV0cl9zYXREZDNyRlMyU05RdTlHLXFqMFEtQUM2Q0NqY1VaeDJveFNwY1p0MURXdzlEc1loM2VlTHdnckNpZW5VRWNwdk81QmlYZFR4dw?oc=5",
-        "source": "The Fan",
-        "publisher_url": "https://www.971thefan.com",
+        "id": "377a4ad07c71b36fd0cc",
+        "title": "Texans’ Latest Injury Woes Are the Reason Why Offensive Line and Edge Rusher Lead Offseason Needs",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWlaM3BISmRSelVPNU1GN0xvbzZJMXhXQzUtRUJnaFlycmVNamo3UHV6SFRHckZfYzU0WmVNUEg2YXhic2tGSW5XWnRRUGFfckg5SGV0SGlJVHk4TmVaT1dJdE9IUGF5bkJRU1h2MGxmQUxiaDVXRzEweEIxbFA0cXFtM0tYdHdvbE9fc2N3?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
         "source_id": "google-texans",
         "author": null,
-        "published_at": "2026-12-10T12:55:06Z",
-        "summary": "Houston Texans place RB David Montgomery on IR, ending season with foot injury | WBNS - Columbus, OH The Fan",
+        "published_at": "2026-12-10T18:54:36Z",
+        "summary": "Texans’ Latest Injury Woes Are the Reason Why Offensive Line and Edge Rusher Lead Offseason Needs Yahoo Sports",
         "image_url": null,
         "category": "Texans",
         "official": false,
         "score": 24,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFVYUG5FRlBPaTdMeGpSdFdEZ0RDUUczWEVTeE83NF9EYU1uOGpLMzQ4OUhua2dmTE5ucS10YkJVUGNTM0JQM0l4cTRhUjN4Y2lJa2htUWxGVFJfdEduUnpGaExxeVVlMDV0cl9zYXREZDNyRlMyU05RdTlHLXFqMFEtQUM2Q0NqY1VaeDJveFNwY1p0MURXdzlEc1loM2VlTHdnckNpZW5VRWNwdk81QmlYZFR4dw?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWlaM3BISmRSelVPNU1GN0xvbzZJMXhXQzUtRUJnaFlycmVNamo3UHV6SFRHckZfYzU0WmVNUEg2YXhic2tGSW5XWnRRUGFfckg5SGV0SGlJVHk4TmVaT1dJdE9IUGF5bkJRU1h2MGxmQUxiaDVXRzEweEIxbFA0cXFtM0tYdHdvbE9fc2N3?oc=5",
         "via_google_news": true,
         "rank": 88,
         "rank_breakdown": {
@@ -1786,6 +1759,60 @@
           "importance": 30,
           "relevance": 20,
           "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
+        "id": "3c00e723cb7f53c519e4",
+        "title": "Texans Week 14 Wednesday Injury Report: Houston Could Use Healthy Scratches Against Washington",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVdFTmVNYWp0VllMUWZSdWpyZjROcTlLWlQweXR3U1VBZHJuTVpHdG5fSVFPMUNwYjBNOFd3eWd6V09wc2FMcVFXcWlrSFN6a29Rbno3a3NnTlFucURrRm8tTHZKUzhjOUo0OEd4TGdZcWVibzlybzZ2NUNLbTh4RTRKOHpnN09RU1pBWA?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-10T19:04:10Z",
+        "summary": "Texans Week 14 Wednesday Injury Report: Houston Could Use Healthy Scratches Against Washington Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVdFTmVNYWp0VllMUWZSdWpyZjROcTlLWlQweXR3U1VBZHJuTVpHdG5fSVFPMUNwYjBNOFd3eWd6V09wc2FMcVFXcWlrSFN6a29Rbno3a3NnTlFucURrRm8tTHZKUzhjOUo0OEd4TGdZcWVibzlybzZ2NUNLbTh4RTRKOHpnN09RU1pBWA?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
+        "top_eligible": false
+      },
+      {
+        "id": "4467087e71d98d751fbc",
+        "title": "David Montgomery's injury proved one thing. The Texans' offseason was just bad.",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWN6Mmsxd3NLVS1ZQVdtTmQybU42R0p0QWlzQ2xLazhCOTJGUmIxS3VZYVhQSzNrOTBUeklWNHdKcHpHMEdxdnRaVlpRQUMzLWQ1OURSeTh3a293ZzJ5UVA0SFBlc040WHN0QkVBME1lUElEVnF3Um5vRTZ0SmhVa3d3YzVpVTVlUVFFMGNiN3F1V2tLVXI5ZFozM21WNnNpN1pFZ3JGNUJQbkk?oc=5",
+        "source": "Houston Chronicle",
+        "publisher_url": "https://www.houstonchronicle.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-10T13:01:36Z",
+        "summary": "David Montgomery's injury proved one thing. The Texans' offseason was just bad. Houston Chronicle",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWN6Mmsxd3NLVS1ZQVdtTmQybU42R0p0QWlzQ2xLazhCOTJGUmIxS3VZYVhQSzNrOTBUeklWNHdKcHpHMEdxdnRaVlpRQUMzLWQ1OURSeTh3a293ZzJ5UVA0SFBlc040WHN0QkVBME1lUElEVnF3Um5vRTZ0SmhVa3d3YzVpVTVlUVFFMGNiN3F1V2tLVXI5ZFozM21WNnNpN1pFZ3JGNUJQbkk?oc=5",
+        "via_google_news": true,
+        "rank": 86,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 6
         },
         "rank_reason": "injury",
         "top_eligible": false
@@ -1896,6 +1923,33 @@
           "source": 3
         },
         "rank_reason": "preview",
+        "top_eligible": false
+      },
+      {
+        "id": "0b62942e1b2aef17a3f0",
+        "title": "Houston Texans place RB David Montgomery on IR, ending season with foot injury | WBNS - Columbus, OH",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFVYUG5FRlBPaTdMeGpSdFdEZ0RDUUczWEVTeE83NF9EYU1uOGpLMzQ4OUhua2dmTE5ucS10YkJVUGNTM0JQM0l4cTRhUjN4Y2lJa2htUWxGVFJfdEduUnpGaExxeVVlMDV0cl9zYXREZDNyRlMyU05RdTlHLXFqMFEtQUM2Q0NqY1VaeDJveFNwY1p0MURXdzlEc1loM2VlTHdnckNpZW5VRWNwdk81QmlYZFR4dw?oc=5",
+        "source": "The Fan",
+        "publisher_url": "https://www.971thefan.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-10T12:55:06Z",
+        "summary": "Houston Texans place RB David Montgomery on IR, ending season with foot injury | WBNS - Columbus, OH The Fan",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFVYUG5FRlBPaTdMeGpSdFdEZ0RDUUczWEVTeE83NF9EYU1uOGpLMzQ4OUhua2dmTE5ucS10YkJVUGNTM0JQM0l4cTRhUjN4Y2lJa2htUWxGVFJfdEduUnpGaExxeVVlMDV0cl9zYXREZDNyRlMyU05RdTlHLXFqMFEtQUM2Q0NqY1VaeDJveFNwY1p0MURXdzlEc1loM2VlTHdnckNpZW5VRWNwdk81QmlYZFR4dw?oc=5",
+        "via_google_news": true,
+        "rank": 83,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "injury",
         "top_eligible": false
       },
       {
@@ -2034,33 +2088,6 @@
         "top_eligible": false
       },
       {
-        "id": "89c8e40aa63b306f0efb",
-        "title": "Commanders vs Texans predictions, picks, odds for NFL Week 14 Sunday",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXc4Q1k4Y3JCN3h3ZVk2Zk5PQzg2ODhteDNXWUVXVTYyd25PRUpqUHUzbTgxTEFBek82NC1kNXlEQ3dMaW1vdXZ4c2xtdDlUNzBHdENEVGZma2loTV85SjVCZEJtNGp0Z0VxRk1MeUxpRUxydC1tUlhmYkk5MGZiTGYwV05nV0NXdWl2NmFjNlh0VXRFLXJldDFvOHpwY0FfRVpQN1VCbDlHSXFGdk1PbU1NV1A0c2JoUDBRT3p0bXZUSC1FaU5aaWlIeW50ODZjS2JZ?oc=5",
-        "source": "azcentral.com and The Arizona Republic",
-        "publisher_url": "https://www.azcentral.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-10T12:52:00Z",
-        "summary": "Commanders vs Texans predictions, picks, odds for NFL Week 14 Sunday azcentral.com and The Arizona Republic",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXc4Q1k4Y3JCN3h3ZVk2Zk5PQzg2ODhteDNXWUVXVTYyd25PRUpqUHUzbTgxTEFBek82NC1kNXlEQ3dMaW1vdXZ4c2xtdDlUNzBHdENEVGZma2loTV85SjVCZEJtNGp0Z0VxRk1MeUxpRUxydC1tUlhmYkk5MGZiTGYwV05nV0NXdWl2NmFjNlh0VXRFLXJldDFvOHpwY0FfRVpQN1VCbDlHSXFGdk1PbU1NV1A0c2JoUDBRT3p0bXZUSC1FaU5aaWlIeW50ODZjS2JZ?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "preview",
-        "top_eligible": false
-      },
-      {
         "id": "18419d215ca030c4fc83",
         "title": "Texans' Nico Collins may surface as a potential Raiders offseason trade target",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFFMdVNRMUpoTEdVUXhZMFJSWlFRN3o2a2poT09Gb2V4WlhtcElQTVV5NHdMQkJVVWJZZEVFa1hzS0hkUFVsU2lma21MeHBmWDZSVDBHZFU0VmR2LW9mT0FZNUNkRjZNdWlWNnlPdjVyVGVKbDhBb1pkazBlU2ZTM1RDemk1REFOOHF2aUotdVhrQTgzd2JRRGNkUWVTRXB5NS1hSA?oc=5",
@@ -2193,33 +2220,6 @@
           "source": 8
         },
         "rank_reason": "injury",
-        "top_eligible": false
-      },
-      {
-        "id": "3d02967ad7d390295333",
-        "title": "Why David Montgomery May Have Played His Final Snap for the Texans",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTNhdjg2NkN0SjZTeWhaN293VUpJMkN2TEtEQWZ2TTdraHpLWDBmVmZGX1lvcEdvNFB4alFHVTZCUHlEUjdRTUk3RjZoT2FRYmpibl94Uksybzdhem1Oejg5akczOFF2WXBWRDM3RGlrMjBtQkwzbUFybWdkTWtiWkdZNUhxSTJ4NnJLNkd4Q3ROLXpxVTJwQXU0Uk4yQklieko4?oc=5",
-        "source": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-10T19:00:00Z",
-        "summary": "Why David Montgomery May Have Played His Final Snap for the Texans Sports Illustrated",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTNhdjg2NkN0SjZTeWhaN293VUpJMkN2TEtEQWZ2TTdraHpLWDBmVmZGX1lvcEdvNFB4alFHVTZCUHlEUjdRTUk3RjZoT2FRYmpibl94Uksybzdhem1Oejg5akczOFF2WXBWRDM3RGlrMjBtQkwzbUFybWdkTWtiWkdZNUhxSTJ4NnJLNkd4Q3ROLXpxVTJwQXU0Uk4yQklieko4?oc=5",
-        "via_google_news": true,
-        "rank": 77,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 11,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "general",
         "top_eligible": false
       },
       {
@@ -2390,141 +2390,141 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "duration_ms": 7924,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "duration_ms": 8169,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "duration_ms": 408,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "duration_ms": 248,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "duration_ms": 628,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "duration_ms": 503,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 32,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "item_count": 47,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "item_count": 49,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "item_count": 12,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "item_count": 13,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
+      "checked_at": "2026-12-11T01:20:11Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-11T00:30:29Z",
-      "item_count": 92,
+      "checked_at": "2026-12-11T01:20:11Z",
+      "item_count": 93,
       "message": null
     }
   ]
