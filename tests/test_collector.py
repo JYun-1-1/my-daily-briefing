@@ -13,6 +13,7 @@ from collector.forecasts import collect_forecasts, same_article, select_forecast
 from collector.main import ROOT, collect, load_json
 from collector.ranking import deduplicate_and_rank
 from collector.cover_events import cover_event
+from collector.macro_events import macro_keys
 from scripts.policy_collection_window import should_collect
 from collector.texans import _game_payload
 from collector.utils import clean_text, normalize_title, normalize_url, stable_id
@@ -126,6 +127,8 @@ class NewsTest(unittest.TestCase):
         self.assertEqual(5, len(event_scores))
         keys = {cover_event("economy", title, "decision", now, policies, {}) for title in event_titles}
         self.assertEqual({("policy", "us", now.date() - timedelta(days=1))}, keys)
+        self.assertEqual(keys.pop(), cover_event("economy", "December Fed Rate Decision Recap", "decision", now, policies, {}))
+        self.assertIsNone(cover_event("economy", "October FOMC statement revisited", "decision", now, policies, {}))
         cover, extra = ranked[:5], ranked[5:]
         event_cover = [a for a in cover if a["title"] in event_titles]
         self.assertEqual(sorted(event_scores, reverse=True)[:2], [a["rank"] for a in event_cover])
@@ -135,7 +138,61 @@ class NewsTest(unittest.TestCase):
         self.assertEqual(len(articles), len({a["url"] for a in ranked}))
         self.assertEqual({a["url"]: a["rank_breakdown"] for a in baseline}, {a["url"]: a["rank_breakdown"] for a in ranked})
         fallback = deduplicate_and_rank(articles[:5], self.rules, now, section="economy", policies=policies)
-        self.assertEqual(5, sum(item["top_eligible"] for item in fallback))
+        self.assertEqual(2, sum(item["top_eligible"] for item in fallback))
+        self.assertEqual(5, len(fallback))
+
+    def test_december_11_public_cpi_headlines_share_one_event_without_backfill(self):
+        published = [
+            ("CPI Report Live Updates: Inflation Edges Down", "www.nytimes.com", "2026-12-10T20:41:34Z"),
+            ("美11월 소비자물가, 유가 하락에 오름세 꺾여…전월 대비 0.1%↓(종합)", "www.yna.co.kr", "2026-12-10T14:53:28Z"),
+            ("美 11월 소비자물가 전월比 0.1% 하락…5개월 만에 내려", "www.sentv.co.kr", "2026-12-11T00:05:51Z"),
+            ("소비자물가 5개월 만에 하락‥긴축 기조 유지", "imnews.imbc.com", "2026-12-10T21:34:57Z"),
+            ("미 CPI 인플레 11월에 3.7%로 하락…월간 물가도 0.1% 떨어져 (종합)", "www.newsis.com", "2026-12-10T13:57:16Z"),
+            ("Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1", "finance.yahoo.com", "2026-12-10T14:41:04Z"),
+            ("US inflation remains high, but lower gasoline prices offer some relief", "www.reuters.com", "2026-12-10T20:30:45Z"),
+        ]
+        articles = [{"url": f"https://news.google.com/rss/articles/cpi-{index}", "publisher_url": f"https://{domain}",
+                     "title": title, "published_at": date} for index, (title, domain, date) in enumerate(published)]
+        self.assertEqual({("release", "cpi", "us", "2026-11", None)}, set(macro_keys(articles).values()))
+        now = datetime(2026, 12, 11, 0, 30, tzinfo=UTC)
+        ranked = deduplicate_and_rank(articles, self.rules, now, section="economy")
+        self.assertEqual(2, sum(item["top_eligible"] for item in ranked))
+        self.assertEqual({item["url"] for item in articles}, {item["url"] for item in ranked})
+        self.assertEqual(len(articles), len(ranked))
+
+    def test_macro_releases_separate_country_series_period_and_vintage(self):
+        titles = [
+            "U.S. November Consumer Price Index fell", "미국 11월 소비자물가지수 발표", "한국 11월 소비자물가 상승",
+            "U.S. October CPI report released", "U.S. November Producer Price Index rose", "美 11월 생산자물가지수 상승",
+            "BLS November Nonfarm Payrolls Report Shows Slower Hiring", "미국 11월 비농업 고용지표 발표",
+            "BEA Q3 GDP: second estimate released", "미국 3분기 경제성장률 잠정치 발표", "BEA Q3 GDP: final estimate released",
+            "U.S. November Personal Consumption Expenditures price index rose", "미국 11월 개인소비지출 물가지수 발표",
+            "Consumer Price Index fell in November", "U.S. January CPI report will be released next month",
+        ]
+        articles = [{"url": str(index), "title": title, "published_at": "2026-12-10T14:00:00Z"}
+                    for index, title in enumerate(titles)]
+        keys = macro_keys(articles)
+        for first, second in ((0, 1), (4, 5), (6, 7), (8, 9), (11, 12)):
+            self.assertIsNotNone(keys[str(first)])
+            self.assertEqual(keys[str(first)], keys[str(second)])
+        separate = [keys[str(index)] for index in (0, 2, 3, 4, 6, 8, 10, 11)]
+        self.assertEqual(len(separate), len(set(separate)))
+        self.assertIsNone(keys.get("13"))
+        self.assertIsNone(keys.get("14"))
+
+    def test_texans_injury_quota_keeps_other_players_and_abstains_from_backfill(self):
+        titles = ["Texans injury updates: Danielle Hunter trending up for Commanders game",
+                  "Danielle Hunter injury weighs on Texans defense", "Danielle Hunter questionable in Texans injury update",
+                  "Texans injury update: Woody Marks recovering after ankle injury",
+                  "Texans trade Danielle Hunter in offseason roster shakeup"]
+        articles = [{"title": title, "url": f"https://example.org/injury/{i}", "published_at": "2026-12-10T18:00:00Z"}
+                    for i, title in enumerate(titles)]
+        ranked = deduplicate_and_rank(articles, self.rules, datetime(2026, 12, 11, tzinfo=UTC), section="texans")
+        cover = [item for item in ranked if item["top_eligible"]]
+        self.assertEqual(4, len(cover))
+        self.assertEqual(2, sum(item["rank_reason"] == "injury" and "Danielle Hunter" in item["title"] for item in cover))
+        self.assertTrue(any("Woody Marks" in item["title"] for item in cover))
+        self.assertEqual(len(articles), len(ranked))
 
     def test_cover_events_distinguish_players_and_event_types(self):
         published = datetime(2026, 12, 10, tzinfo=UTC)

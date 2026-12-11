@@ -5,9 +5,10 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 
 from .article_links import host, prefer_publisher_links
-from .cover_events import cover_event, matches_game
+from .cover_events import cover_event, matches_game, policy_event
 from .economy import release_at
 from .forecasts import CENTRAL_BANK, PREVIEW, ZONES, _meeting_target
+from .macro_events import macro_keys
 from .utils import normalize_url, parse_datetime, title_similarity
 
 
@@ -139,29 +140,30 @@ def deduplicate_and_rank(items: list[dict], settings: dict, now: datetime, *, se
             continue
         kept.append((item, age, event))
 
-    # Preserve the existing 48h-first order, then try the existing 72h window before relaxing the quota.
+    # Preserve the existing 48h-first order, then consider the existing 72h window.
     eligible = [(item, age) for item, age, _ in kept if age is not None and not item.get("forecast_duplicate") and
                 item["rank_breakdown"]["importance"] >= settings["cover_min_importance"] and
                 any(age <= hours for hours in settings["cover_hours"])]
     eligible.sort(key=lambda row: next(i for i, hours in enumerate(settings["cover_hours"]) if row[1] <= hours))
     cover = []
-    deferred = []
     occurrences = Counter()
-    limit = settings.get("cover_event_limit")
+    limit = settings.get("cover_event_limit", 2)
     count = settings["initial_count"]
+    releases = macro_keys([item for item, _ in eligible]) if limit and section == "economy" else {}
     for item, _ in eligible:
         if len(cover) == count:
             break
-        event = cover_event(section, item["title"], item["rank_reason"], parse_datetime(item["published_at"]),
-                            policies or {}, texans or {}) if limit else None
-        if event and occurrences[event] >= limit:
-            deferred.append(item)
+        events = ()
+        if limit:
+            published = parse_datetime(item["published_at"])
+            if section == "economy":
+                events = (releases.get(item["url"]), policy_event(item["title"], published, policies or {}))
+            else:
+                events = (cover_event(section, item["title"], item["rank_reason"], published, policies or {}, texans or {}),)
+        keys = tuple(key for key in events if key is not None)
+        if any(occurrences[key] >= limit for key in keys):
             continue
-        if event:
-            occurrences[event] += 1
+        occurrences.update(keys)
         item["top_eligible"] = True
         cover.append(item)
-    for item in deferred[:count - len(cover)]:
-        item["top_eligible"] = True
-    cover = [item for item, _ in eligible if item["top_eligible"]]
     return (cover + [item for item, _, _ in kept if not item["top_eligible"]])[:settings["max_count"]]
