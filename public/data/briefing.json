@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:28:53Z",
-  "checked_at": "2026-12-11T00:28:53Z",
-  "version_id": "20261211T002853Z",
+  "generated_at": "2026-12-11T00:30:29Z",
+  "checked_at": "2026-12-11T00:30:29Z",
+  "version_id": "20261211T003029Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -422,14 +422,14 @@
           },
           {
             "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
             "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-            "publisher_url": "https://www.newsis.com",
-            "source": "뉴시스",
-            "published_at": "2026-12-09T02:58:34Z",
+            "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LaGl5aF8zYXk0MFJVZlZXMVdkUzNFR2ZKZGJWQjl4Mmd4bzlxbF9CVW9GeXhxbTdPVTZWNzZ3U3JkSjNMRlhtUGdxeWJINTBxREoteHUtTHhwLTJK?oc=5",
+            "publisher_url": "https://busan.fnnews.com",
+            "source": "부산파이낸셜뉴스",
+            "published_at": "2026-12-09T02:59:00Z",
             "source_id": "forecast-kr-analysis",
-            "id": "8dcbc5dacc423f8c5dee",
+            "id": "3c25959487e05cf68bf9",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -476,24 +476,6 @@
             "publication_date": "2026-12-09",
             "meeting_date": null,
             "via_google_news": false,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
-            "publisher_url": "https://www.marketwatch.com",
-            "source": "MarketWatch",
-            "published_at": "2026-12-10T21:18:00Z",
-            "source_id": "forecast-us-analysis",
-            "id": "5ce97048e4e62080744d",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-10",
-            "meeting_date": null,
-            "via_google_news": true,
             "stale": false,
             "older": false
           },
@@ -597,6 +579,24 @@
             "published_at": "2026-12-09T19:49:00Z",
             "source_id": "forecast-us-analysis",
             "id": "7f62cff792c255eb42c1",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-09",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
+            "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5",
+            "publisher_url": "https://www.bloomberg.com",
+            "source": "Bloomberg",
+            "published_at": "2026-12-09T19:40:21Z",
+            "source_id": "forecast-us-analysis",
+            "id": "fe6da2e014eba4183d3a",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -2390,140 +2390,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "duration_ms": 9349,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "duration_ms": 7924,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "duration_ms": 187,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "duration_ms": 408,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "duration_ms": 311,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "duration_ms": 628,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "item_count": 33,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "item_count": 32,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 22,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "item_count": 49,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "item_count": 47,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
-      "item_count": 13,
+      "checked_at": "2026-12-11T00:30:29Z",
+      "item_count": 12,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-11T00:28:53Z",
+      "checked_at": "2026-12-11T00:30:29Z",
       "item_count": 92,
       "message": null
     }
