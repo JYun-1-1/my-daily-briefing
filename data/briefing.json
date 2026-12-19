@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T08:51:06Z",
-  "checked_at": "2026-12-19T08:51:06Z",
-  "version_id": "20261219T085106Z",
+  "generated_at": "2026-12-19T09:36:26Z",
+  "checked_at": "2026-12-19T09:36:26Z",
+  "version_id": "20261219T093626Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -368,42 +368,6 @@
             "older": false
           },
           {
-            "title": "영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
-            "publisher_url": "https://www.joongang.co.kr",
-            "source": "중앙일보",
-            "published_at": "2026-12-17T13:13:32Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "d874752d6fb208c1e37f",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-17",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "[속보] 英 중앙은행, 기준금리 4.00% 동결…시장 인상 전망 뒤집었다",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiaU4zN3FBbm1lZTNNbVJlbFZVLU4yRHk1aVkxekt4X0dwczhJUVJ3cjVEMEgzaEVoMm9tLUZtOFgzbTJycS02YkpWQ2hwNmpqbEoyM2Nn?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiaU4zN3FBbm1lZTNNbVJlbFZVLU4yRHk1aVkxekt4X0dwczhJUVJ3cjVEMEgzaEVoMm9tLUZtOFgzbTJycS02YkpWQ2hwNmpqbEoyM2Nn?oc=5",
-            "publisher_url": "https://biz.heraldcorp.com",
-            "source": "헤럴드경제",
-            "published_at": "2026-12-17T12:07:13Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "e4abc55d4756818e8299",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-17",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
             "title": "대만 중앙은행, 시장 예상대로 기준금리 12.5bp 인상",
             "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450176",
             "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450176",
@@ -421,6 +385,42 @@
             "older": false
           },
           {
+            "title": "영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
+            "publisher_url": "https://www.joongang.co.kr",
+            "source": "중앙일보",
+            "published_at": "2026-12-17T13:13:32Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "d874752d6fb208c1e37f",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-17",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": true,
+            "older": false
+          },
+          {
+            "title": "[속보] 英 중앙은행, 기준금리 4.00% 동결…시장 인상 전망 뒤집었다",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiaU4zN3FBbm1lZTNNbVJlbFZVLU4yRHk1aVkxekt4X0dwczhJUVJ3cjVEMEgzaEVoMm9tLUZtOFgzbTJycS02YkpWQ2hwNmpqbEoyM2Nn?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiaU4zN3FBbm1lZTNNbVJlbFZVLU4yRHk1aVkxekt4X0dwczhJUVJ3cjVEMEgzaEVoMm9tLUZtOFgzbTJycS02YkpWQ2hwNmpqbEoyM2Nn?oc=5",
+            "publisher_url": "https://biz.heraldcorp.com",
+            "source": "헤럴드경제",
+            "published_at": "2026-12-17T12:07:13Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "e4abc55d4756818e8299",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-17",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": true,
+            "older": false
+          },
+          {
             "title": "BOJ, 이달 기준금리 1.50%로 인상 전망…내년 추가 인상 주목",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UG40YjRxUXdIZVIxTE1YclNVamUwUllFMGVkalpyUkhpeFpJYmVqaFowN3VkcTQ5R3dFRHk5Z3VuN21XSnVZa0RPVVlhOGtMaGptaGJ3c3NLblVyWTc3NWVIcS1BaWExdW1FS3pfdlk?oc=5",
             "original_url": null,
@@ -435,7 +435,7 @@
             "publication_date": "2026-12-17",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -453,7 +453,7 @@
             "publication_date": "2026-12-11",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           }
         ]
@@ -494,7 +494,7 @@
             "publication_date": "2026-12-15",
             "meeting_date": "2027-01-27",
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -512,7 +512,7 @@
             "publication_date": "2026-12-12",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -530,7 +530,7 @@
             "publication_date": "2026-12-06",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -548,7 +548,7 @@
             "publication_date": "2026-12-18",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -566,7 +566,7 @@
             "publication_date": "2026-12-18",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -584,7 +584,7 @@
             "publication_date": "2026-12-16",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -602,7 +602,7 @@
             "publication_date": "2026-12-15",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           }
         ]
@@ -2389,142 +2389,142 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "duration_ms": 9988,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "duration_ms": 7581,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "duration_ms": 324,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "duration_ms": 156,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "duration_ms": 769,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "duration_ms": 394,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 16,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-kr-analysis",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 30,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 29,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-us-analysis",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 47,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 40,
       "message": null
     },
     {
       "id": "google-economy-ko",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "google-economy-us",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
+      "checked_at": "2026-12-19T09:36:26Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "google-texans",
-      "ok": true,
-      "checked_at": "2026-12-19T08:51:06Z",
-      "item_count": 95,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-19T09:36:26Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     }
   ]
 }
