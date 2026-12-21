@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:55:21Z",
-  "checked_at": "2026-12-21T21:55:21Z",
-  "version_id": "20261221T215521Z",
+  "generated_at": "2026-12-21T22:12:44Z",
+  "checked_at": "2026-12-21T22:12:44Z",
+  "version_id": "20261221T221244Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -552,6 +552,24 @@
             "older": false
           },
           {
+            "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmN4b29mTDlnN3JGS3Jzc2YyT2ZJUFB4ZnhWLTNaekdJSDE1WllSbmZwb0tiWEpsZzhUOFJ2OUQ5UkpIaEpZM0lXYnhsYVljMjM3ZE1oaGZId2dPWTVTNWZ5UDFGcl9UTGRhZlQ3VjExN0FyTmNmLVlXTmN4RDRJOTB2VGxKclZweXJz0gGQAUFVX3lxTFBlNGVPdGxmNXVPZmc0bDRqTVJRa285VXBIT3VtbkdHbF94VUpnc095SGx5YnZKWnBva3h0ZmIxX3Y3bjFnZE1sbnVsUkVtMGptOWcydjYxOTE5UUcyb0FKZTdMa216a3VRRndXVlM2bFRvY2pkWFZXNGtjelJEMC1WbWg3Tm0zMmVfUzBjbTdIVw?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmN4b29mTDlnN3JGS3Jzc2YyT2ZJUFB4ZnhWLTNaekdJSDE1WllSbmZwb0tiWEpsZzhUOFJ2OUQ5UkpIaEpZM0lXYnhsYVljMjM3ZE1oaGZId2dPWTVTNWZ5UDFGcl9UTGRhZlQ3VjExN0FyTmNmLVlXTmN4RDRJOTB2VGxKclZweXJz0gGQAUFVX3lxTFBlNGVPdGxmNXVPZmc0bDRqTVJRa285VXBIT3VtbkdHbF94VUpnc095SGx5YnZKWnBva3h0ZmIxX3Y3bjFnZE1sbnVsUkVtMGptOWcydjYxOTE5UUcyb0FKZTdMa216a3VRRndXVlM2bFRvY2pkWFZXNGtjelJEMC1WbWg3Tm0zMmVfUzBjbTdIVw?oc=5",
+            "publisher_url": "https://www.cnbc.com",
+            "source": "CNBC",
+            "published_at": "2026-12-15T08:00:00Z",
+            "source_id": "forecast-us-analysis",
+            "id": "3f55a5db13374e449504",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-15",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": false,
+            "older": false
+          },
+          {
             "title": "Hawkish Fed dot plot weighs on stock futures.",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTFyZm54Rk5aWXp0SVhmU2kzSVlkQnFzdjR1NXdHNlVJNDlwanQ3SmIydS1KYVpvaWNUaktyVzJtSXJlWXhsbXZBR1VhSnNrZVRReGx4NnJuWXIxVFhOWGNRaTdrNzNLUFdfZk96azBtYUw5TEhKZ3lHT1JYcl9BLUFMc1VWM3R5eEF5UEZtNUpUQVlteW1uQjZ0X21NRVIzVmJN?oc=5",
             "original_url": null,
@@ -579,24 +597,6 @@
             "published_at": "2026-12-09T08:00:00Z",
             "source_id": "forecast-us-polls",
             "id": "fe92e75cce35cbfa1fa0",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-09",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "How the Fed’s Dot Plot Predicts Interest Rates",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
-            "publisher_url": "https://www.bloomberg.com",
-            "source": "Bloomberg.com",
-            "published_at": "2026-12-09T08:00:00Z",
-            "source_id": "forecast-us-polls",
-            "id": "78290d58ad9de423d7ab",
             "kind": "analysis",
             "scope": "general",
             "publication_date": "2026-12-09",
@@ -764,33 +764,6 @@
         "top_eligible": true
       },
       {
-        "id": "370aa2c73db36f6639c7",
-        "title": "[뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWZXNWxvaGR5VFgtNHEzeWxNbm1IMjFSVHBKMUFRNGxkMXJlbG5VNEx2a1hjYU01V0g3V3FLZ3JCZFhfUUVCQzlPOTRQX1lFMF9JVWlMUV9WbTR5dXBoTFZ2d0g0dVBtd25KeENUT3Q1UFFnTDNvak1fbWF0UXdFSWJB?oc=5",
-        "source": "글로벌이코노믹",
-        "publisher_url": "https://www.g-enews.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-20T21:56:11Z",
-        "summary": "[뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각 글로벌이코노믹",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWZXNWxvaGR5VFgtNHEzeWxNbm1IMjFSVHBKMUFRNGxkMXJlbG5VNEx2a1hjYU01V0g3V3FLZ3JCZFhfUUVCQzlPOTRQX1lFMF9JVWlMUV9WbTR5dXBoTFZ2d0g0dVBtd25KeENUT3Q1UFFnTDNvak1fbWF0UXdFSWJB?oc=5",
-        "via_google_news": true,
-        "rank": 83,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "release",
-        "top_eligible": true
-      },
-      {
         "id": "d5b9b71c26ebb2da6dc0",
         "title": "美 증시, 산타랠리 기대 속 물가 주시⋯PCE 발표 촉각 [뉴욕인사이트]",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IRmQxX0U1UWxuM0VmWlRrT1JLaHo5ejBoZGRtRWRRM2NNMU1qYmwxUk1kZWhuYWtQV0Q3enRtX1VCWnA0ZGE0dUp2VjlraVhZQXo0eA?oc=5",
@@ -815,7 +788,7 @@
           "source": 3
         },
         "rank_reason": "release",
-        "top_eligible": false
+        "top_eligible": true
       },
       {
         "id": "79370b28683e781a025f",
@@ -1007,33 +980,6 @@
         "top_eligible": false
       },
       {
-        "id": "bc8f12c0b1d580904706",
-        "title": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
-        "source": "www.stonex.com",
-        "publisher_url": "https://www.stonex.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-21T16:11:01Z",
-        "summary": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play www.stonex.com",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 22,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
-        "via_google_news": true,
-        "rank": 75,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 12,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
         "id": "5e1d059a27a2bdfac683",
         "title": "US Dollar may need more than Fed hikes for another sustained rally",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenpWLUR0ekU0VGpoSFdVb1hCSHRUQUliVV85VWpRaEtPMW43Z09XVzV6a3Y1eXBvcE5OOWs0c1VYS1YzemV5d0RHOF9LQzJVb0h4TWlMQXQ3dXBSbGJoeHdraG9RcUEzN1JocTdadGh1eTFRd19DMFBIMzJaMUs4RklONW9CZThEd1V0aHhlSk5jaU13Smt2OVFtV182UVJLOTNqM1A0ckhncVJxUzRwLVJYSQ?oc=5",
@@ -1061,21 +1007,75 @@
         "top_eligible": false
       },
       {
-        "id": "6c422905a68282eaaf49",
-        "title": "Bank of Korea: U.S. Inflation to Stay Above Fed Target Next Year",
+        "id": "6c4138c5cae78678cf38",
+        "title": "Bank of Korea Expects U.S. Inflation to Stay Above Target Next Year",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWctTFI2RXNzMzhPXzFVc0VHQjd6YTBCaW5VU2lManJVVEd4alo5NHdwTWNzS3g4QUtkRmNyc2dEUmtXc0lCT2dKZ2NOOTVNaTludndsdldVR1F6QV93QUo5emdVQk5CVWNST01TSkg2NkZGS2xYbHNqZk0yNUFnSVpOMFFQZk1HNEt5NDRB?oc=5",
         "source": "조선일보",
         "publisher_url": "https://www.chosun.com",
         "source_id": "google-economy-us",
         "author": null,
-        "published_at": "2026-12-21T20:27:52Z",
-        "summary": "Bank of Korea: U.S. Inflation to Stay Above Fed Target Next Year 조선일보",
+        "published_at": "2026-12-21T21:49:32Z",
+        "summary": "Bank of Korea Expects U.S. Inflation to Stay Above Target Next Year 조선일보",
         "image_url": null,
         "category": "경제지표",
         "official": false,
         "score": 21,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWctTFI2RXNzMzhPXzFVc0VHQjd6YTBCaW5VU2lManJVVEd4alo5NHdwTWNzS3g4QUtkRmNyc2dEUmtXc0lCT2dKZ2NOOTVNaTludndsdldVR1F6QV93QUo5emdVQk5CVWNST01TSkg2NkZGS2xYbHNqZk0yNUFnSVpOMFFQZk1HNEt5NDRB?oc=5",
+        "via_google_news": true,
+        "rank": 75,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 12,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "006039a3942530fce502",
+        "title": "Treasury Yields Hold Nearly Steady Before Inflation Data",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2NqSE9oZGo3bXJzYXpyOTZhTDVQcHVPNVdUU2lZT0l1S21XaVpkQ1YwZlJGeng3ZVdhVXJFRVRpY0pwN2w5NTdSYnptWkVodmVndTdfeTFsZ3FZczAyYnlaajlBRlhFVGUzOFdKTTJqWUJ1NjJTNmk0cENKX0h0MXZpdHU?oc=5",
+        "source": "Oz Arab Media",
+        "publisher_url": "https://ozarab.media",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-21T16:17:17Z",
+        "summary": "Treasury Yields Hold Nearly Steady Before Inflation Data Oz Arab Media",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2NqSE9oZGo3bXJzYXpyOTZhTDVQcHVPNVdUU2lZT0l1S21XaVpkQ1YwZlJGeng3ZVdhVXJFRVRpY0pwN2w5NTdSYnptWkVodmVndTdfeTFsZ3FZczAyYnlaajlBRlhFVGUzOFdKTTJqWUJ1NjJTNmk0cENKX0h0MXZpdHU?oc=5",
+        "via_google_news": true,
+        "rank": 75,
+        "rank_breakdown": {
+          "freshness": 40,
+          "importance": 12,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "b1978ea70ea4428f94b8",
+        "title": "한은 \"내년 美 물가 둔화되나 연준 목표 상당 기간 상회…성장은 AI 투자가 견인\"",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdVFFRnlraXdjYzBGYU5qcFd3MEJjeDM5SVNCTkEwQUtHUnJWcXR5MnYtZUg2VUt1Znl6c0pEa3hoUFJMREpXenNzcm5sMkg3a00xX3RsNTVxTW9F?oc=5",
+        "source": "뉴스핌",
+        "publisher_url": "https://www.newspim.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-21T21:53:00Z",
+        "summary": "한은 \"내년 美 물가 둔화되나 연준 목표 상당 기간 상회…성장은 AI 투자가 견인\" 뉴스핌",
+        "image_url": null,
+        "category": "통화정책",
+        "official": false,
+        "score": 41,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdVFFRnlraXdjYzBGYU5qcFd3MEJjeDM5SVNCTkEwQUtHUnJWcXR5MnYtZUg2VUt1Znl6c0pEa3hoUFJMREpXenNzcm5sMkg3a00xX3RsNTVxTW9F?oc=5",
         "via_google_news": true,
         "rank": 75,
         "rank_breakdown": {
@@ -1193,6 +1193,33 @@
           "source": 3
         },
         "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "370aa2c73db36f6639c7",
+        "title": "[뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWZXNWxvaGR5VFgtNHEzeWxNbm1IMjFSVHBKMUFRNGxkMXJlbG5VNEx2a1hjYU01V0g3V3FLZ3JCZFhfUUVCQzlPOTRQX1lFMF9JVWlMUV9WbTR5dXBoTFZ2d0g0dVBtd25KeENUT3Q1UFFnTDNvak1fbWF0UXdFSWJB?oc=5",
+        "source": "글로벌이코노믹",
+        "publisher_url": "https://www.g-enews.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-20T21:56:11Z",
+        "summary": "[뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각 글로벌이코노믹",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWZXNWxvaGR5VFgtNHEzeWxNbm1IMjFSVHBKMUFRNGxkMXJlbG5VNEx2a1hjYU01V0g3V3FLZ3JCZFhfUUVCQzlPOTRQX1lFMF9JVWlMUV9WbTR5dXBoTFZ2d0g0dVBtd25KeENUT3Q1UFFnTDNvak1fbWF0UXdFSWJB?oc=5",
+        "via_google_news": true,
+        "rank": 73,
+        "rank_breakdown": {
+          "freshness": 20,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "release",
         "top_eligible": false
       },
       {
@@ -1385,6 +1412,33 @@
         "top_eligible": false
       },
       {
+        "id": "bc8f12c0b1d580904706",
+        "title": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
+        "source": "www.stonex.com",
+        "publisher_url": "https://www.stonex.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-21T16:11:01Z",
+        "summary": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play www.stonex.com",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 22,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
+        "via_google_news": true,
+        "rank": 70,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 12,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
         "id": "a052a04c4bc5ba1f65bb",
         "title": "US Dollar: Hawkish Fed limits scope for year-end selling - MUFG",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjU2b0FOd19qTEhqcS1KNEw3N1hWU09XcThaTTZQNTZKZ2xLOWs3aFNCbUhUMkVBMnBfQXdSam9UaDNFRzdnY2tXcHVKaVduY1BRSmpxNWV1RnQ5X2I0dDd4WU9rY3VaVHR5cnhkNmFmU08zTWVUVUtpLUh3bU1nUWpzdlQ1WmgtN1FEakh1RVR3b0F4dUZicHlBSTBDSUtQa0pJMURB?oc=5",
@@ -1461,60 +1515,6 @@
           "importance": 12,
           "relevance": 20,
           "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "8b19f7d2b048301d4146",
-        "title": "원-엔화 환율, 3원 이상 하락하면서 827원 대까지 밀려…달러-엔화 환율은 미국 금리 변화 전망에 161엔 후반대로 내려서",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sYm5zTl9HeGN4ZHQ1Ry1aMUZMd1hFUzJWa0puWC1DcjBlOFBkdTZFN2QwbTZoN1g0NVpkMWY1R2ZFSmoy?oc=5",
-        "source": "산업일보",
-        "publisher_url": "https://kidd.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-21T03:05:45Z",
-        "summary": "원-엔화 환율, 3원 이상 하락하면서 827원 대까지 밀려…달러-엔화 환율은 미국 금리 변화 전망에 161엔 후반대로 내려서 산업일보",
-        "image_url": null,
-        "category": "금융시장",
-        "official": false,
-        "score": 11,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sYm5zTl9HeGN4ZHQ1Ry1aMUZMd1hFUzJWa0puWC1DcjBlOFBkdTZFN2QwbTZoN1g0NVpkMWY1R2ZFSmoy?oc=5",
-        "via_google_news": true,
-        "rank": 68,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 23,
-          "relevance": 12,
-          "source": 3
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "87e38377635ce9fa191b",
-        "title": "내년 일본 기준금리 얼마나 오를까 … 3번째 인상 이후의 행보는?",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTDVNdVI1VlNsbEp4dTFlelktMnhEanV1anNENUVsamFWbFBhaFdzVVhuMHVJOGMxRXVGdUFrMHlaVlNia1I0UHJiNGJVTEdLc2c?oc=5",
-        "source": "매일경제",
-        "publisher_url": "https://www.mk.co.kr",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-21T07:05:56Z",
-        "summary": "내년 일본 기준금리 얼마나 오를까 … 3번째 인상 이후의 행보는? 매일경제",
-        "image_url": null,
-        "category": "통화정책",
-        "official": false,
-        "score": 41,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTDVNdVI1VlNsbEp4dTFlelktMnhEanV1anNENUVsamFWbFBhaFdzVVhuMHVJOGMxRXVGdUFrMHlaVlNia1I0UHJiNGJVTEdLc2c?oc=5",
-        "via_google_news": true,
-        "rank": 68,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 12,
-          "relevance": 20,
-          "source": 6
         },
         "rank_reason": "general",
         "top_eligible": false
@@ -1675,6 +1675,33 @@
           "importance": 30,
           "relevance": 20,
           "source": 6
+        },
+        "rank_reason": "result",
+        "top_eligible": false
+      },
+      {
+        "id": "044055985adbb9abd211",
+        "title": "DeMeco Ryans Not Ready to Evaluate Texans Coaching Staff After 16-10 Loss to Jaguars",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSi1fdVV2eENjeFF1YkMtRDhMamFtSTVleDIyYWtOaWtMbVRfM0xGdEJUbVVtVjh0MGpCazBiS01Ydm9Zalo5bjNyWU13eng4bGR0RG10R3JDQXRXcXptaDQxOElGMmc5N3UyMW53Qjl3NkcxclpvMUZ4NWJfczhueDhUVmlUTGg2MlNaMQ?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-21T14:00:00Z",
+        "summary": "DeMeco Ryans Not Ready to Evaluate Texans Coaching Staff After 16-10 Loss to Jaguars Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSi1fdVV2eENjeFF1YkMtRDhMamFtSTVleDIyYWtOaWtMbVRfM0xGdEJUbVVtVjh0MGpCazBiS01Ydm9Zalo5bjNyWU13eng4bGR0RG10R3JDQXRXcXptaDQxOElGMmc5N3UyMW53Qjl3NkcxclpvMUZ4NWJfczhueDhUVmlUTGg2MlNaMQ?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
         },
         "rank_reason": "result",
         "top_eligible": false
@@ -1884,33 +1911,6 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeG9YZ01yS0l0bllnRGg1VVh0d1YwOEhfTE5TVVp1SUdmZmJ2NE9lMzZLSm1zNUpUSzIydmx3cmx2dFJoZ2w2T1FHcmtHb3hJeTBUNVFQajZBeERsUmFHX25fZzJ6cWs4MFFpcTd3dU1FQUN3RUYteUtnOVFEUmhJT0FmZUZvZnZNNFlGUV8tZUdqTzkyanF6VndfbXk0Zw?oc=5",
-        "via_google_news": true,
-        "rank": 83,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "result",
-        "top_eligible": false
-      },
-      {
-        "id": "7ee9dbb4f5e1ca884aab",
-        "title": "Texans Fall to Jaguars 16-10 and Lose Out on AFC South Title Opportunity",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGk4bkJDNFpfNkRVQnJ6TEFEM2txVlk5Q29nZFZrdHk0bFU0OUhJNF9GRkk2NlZ5ZzlfdktWeVQ5bFYwanV2LTN5TmdTZnZtNjM0blJJeC1QZFNsWFg5dXFIV1ZFWTVxb2Z4ZFVTVGxvMkZlckFLaWRRcWNBVmVJaXZLVGk?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-20T21:55:47Z",
-        "summary": "Texans Fall to Jaguars 16-10 and Lose Out on AFC South Title Opportunity Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGk4bkJDNFpfNkRVQnJ6TEFEM2txVlk5Q29nZFZrdHk0bFU0OUhJNF9GRkk2NlZ5ZzlfdktWeVQ5bFYwanV2LTN5TmdTZnZtNjM0blJJeC1QZFNsWFg5dXFIV1ZFWTVxb2Z4ZFVTVGxvMkZlckFLaWRRcWNBVmVJaXZLVGk?oc=5",
         "via_google_news": true,
         "rank": 83,
         "rank_breakdown": {
@@ -2387,140 +2387,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "duration_ms": 7522,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "duration_ms": 9434,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "duration_ms": 345,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "duration_ms": 323,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "duration_ms": 572,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "duration_ms": 564,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 23,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 29,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "item_count": 29,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "item_count": 28,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "item_count": 42,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "item_count": 43,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
-      "item_count": 14,
+      "checked_at": "2026-12-21T22:12:44Z",
+      "item_count": 13,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2026-12-21T21:55:21Z",
+      "checked_at": "2026-12-21T22:12:44Z",
       "item_count": 96,
       "message": null
     }
