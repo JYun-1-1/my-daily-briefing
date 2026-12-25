@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T09:47:44Z",
-  "checked_at": "2026-12-25T09:47:44Z",
-  "version_id": "20261225T094744Z",
-  "economy_new_count": 13,
-  "texans_new_count": 22,
+  "generated_at": "2026-12-25T19:31:10Z",
+  "checked_at": "2026-12-25T19:31:10Z",
+  "version_id": "20261225T193110Z",
+  "economy_new_count": 5,
+  "texans_new_count": 12,
   "rate_changed": false,
-  "texans_game_result_added": true,
+  "texans_game_result_added": false,
   "successful_sources": 20,
   "failed_sources": 0,
   "new_count_basis": "직전 정상 briefing.json과 비교하여 이번 수집에서 처음 확인된 기사 수"
