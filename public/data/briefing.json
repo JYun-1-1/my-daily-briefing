@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:06:36Z",
-  "checked_at": "2026-12-31T02:06:36Z",
-  "version_id": "20261231T020636Z",
+  "generated_at": "2026-12-31T10:04:41Z",
+  "checked_at": "2026-12-31T10:04:41Z",
+  "version_id": "20261231T100441Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -174,13 +174,13 @@
       "outlook": {
         "label": "확인 가능한 무료·무인증 정형 전망 데이터 없음",
         "type": "unavailable",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "source_url": null
       },
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "schedule_source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "next_decision_date": "2027-01-27",
-      "dday": 28,
+      "dday": 27,
       "pending_decision_date": null,
       "schedule": [
         {
@@ -367,60 +367,6 @@
             "older": false
           },
           {
-            "title": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5",
-            "publisher_url": "https://mobile.newsis.com",
-            "source": "뉴시스",
-            "published_at": "2026-12-30T00:11:06Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "42994e319f675f6fb2c6",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-30",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "美 연준 내년 초 추가 인상 유력…한은은 인상·동결 전망 팽팽",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZUVLbzl5LTlKMEpxS0JxSzNGaXFqUmFSYzJ2MERfWlB6b1BSaEhGWFE2N05Zb3Y3emVnTDVlZ2lsUF9Ld1hDTUdDcU1jWDFKMVVXMXBhV0VRZw?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZUVLbzl5LTlKMEpxS0JxSzNGaXFqUmFSYzJ2MERfWlB6b1BSaEhGWFE2N05Zb3Y3emVnTDVlZ2lsUF9Ld1hDTUdDcU1jWDFKMVVXMXBhV0VRZw?oc=5",
-            "publisher_url": "https://www.ajunews.com",
-            "source": "아주경제",
-            "published_at": "2026-12-29T06:00:10Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "e7be3d117425003b3aa1",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-29",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
-            "title": "피치, 한국 신용등급 유지…내년 기준금리 3.75%까지 인상 전망",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZkR3RWg5M2lidUxtTUx6dkNWeko4MlB2WFJCZHdNcXZrb0FyYUxnQThabkVPQWRTU0dJdERvYzZWY0pjS3ZaVTNZdnYySUlxby1CQ04wckh4UQ?oc=5",
-            "original_url": null,
-            "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZkR3RWg5M2lidUxtTUx6dkNWeko4MlB2WFJCZHdNcXZrb0FyYUxnQThabkVPQWRTU0dJdERvYzZWY0pjS3ZaVTNZdnYySUlxby1CQ04wckh4UQ?oc=5",
-            "publisher_url": "https://www.fnnews.com",
-            "source": "파이낸셜뉴스",
-            "published_at": "2026-12-23T12:17:45Z",
-            "source_id": "forecast-kr-analysis",
-            "id": "157d117495e54a7e4d77",
-            "kind": "analysis",
-            "scope": "general",
-            "publication_date": "2026-12-23",
-            "meeting_date": null,
-            "via_google_news": true,
-            "stale": false,
-            "older": false
-          },
-          {
             "title": "대만 중앙은행, 시장 예상대로 기준금리 12.5bp 인상",
             "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450176",
             "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450176",
@@ -438,6 +384,60 @@
             "older": false
           },
           {
+            "title": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5",
+            "publisher_url": "https://mobile.newsis.com",
+            "source": "뉴시스",
+            "published_at": "2026-12-30T00:11:06Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "42994e319f675f6fb2c6",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-30",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": true,
+            "older": false
+          },
+          {
+            "title": "美 연준 내년 초 추가 인상 유력…한은은 인상·동결 전망 팽팽",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZUVLbzl5LTlKMEpxS0JxSzNGaXFqUmFSYzJ2MERfWlB6b1BSaEhGWFE2N05Zb3Y3emVnTDVlZ2lsUF9Ld1hDTUdDcU1jWDFKMVVXMXBhV0VRZw?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZUVLbzl5LTlKMEpxS0JxSzNGaXFqUmFSYzJ2MERfWlB6b1BSaEhGWFE2N05Zb3Y3emVnTDVlZ2lsUF9Ld1hDTUdDcU1jWDFKMVVXMXBhV0VRZw?oc=5",
+            "publisher_url": "https://www.ajunews.com",
+            "source": "아주경제",
+            "published_at": "2026-12-29T06:00:10Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "e7be3d117425003b3aa1",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-29",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": true,
+            "older": false
+          },
+          {
+            "title": "피치, 한국 신용등급 유지…내년 기준금리 3.75%까지 인상 전망",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZkR3RWg5M2lidUxtTUx6dkNWeko4MlB2WFJCZHdNcXZrb0FyYUxnQThabkVPQWRTU0dJdERvYzZWY0pjS3ZaVTNZdnYySUlxby1CQ04wckh4UQ?oc=5",
+            "original_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZkR3RWg5M2lidUxtTUx6dkNWeko4MlB2WFJCZHdNcXZrb0FyYUxnQThabkVPQWRTU0dJdERvYzZWY0pjS3ZaVTNZdnYySUlxby1CQ04wckh4UQ?oc=5",
+            "publisher_url": "https://www.fnnews.com",
+            "source": "파이낸셜뉴스",
+            "published_at": "2026-12-23T12:17:45Z",
+            "source_id": "forecast-kr-analysis",
+            "id": "157d117495e54a7e4d77",
+            "kind": "analysis",
+            "scope": "general",
+            "publication_date": "2026-12-23",
+            "meeting_date": null,
+            "via_google_news": true,
+            "stale": true,
+            "older": false
+          },
+          {
             "title": "영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
             "original_url": null,
@@ -452,7 +452,7 @@
             "publication_date": "2026-12-17",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           }
         ]
@@ -493,7 +493,7 @@
             "publication_date": "2026-12-30",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -511,7 +511,7 @@
             "publication_date": "2026-12-30",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -529,7 +529,7 @@
             "publication_date": "2026-12-23",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -547,7 +547,7 @@
             "publication_date": "2026-12-23",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -565,7 +565,7 @@
             "publication_date": "2026-12-22",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -583,7 +583,7 @@
             "publication_date": "2026-12-18",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           },
           {
@@ -601,7 +601,7 @@
             "publication_date": "2026-12-18",
             "meeting_date": null,
             "via_google_news": true,
-            "stale": false,
+            "stale": true,
             "older": false
           }
         ]
@@ -670,9 +670,9 @@
         "original_url": "https://www.yna.co.kr/view/AKR20261231017351002",
         "relay_url": null,
         "via_google_news": false,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -696,9 +696,9 @@
         "original_url": "https://www.yna.co.kr/view/AKR20261231028100064",
         "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSUNZQ0ptRDBBanFBY0RjMkVld1lHQzZDTDFHYWM2ZVY2dUpXYnJBZWNZd21obFRuYzZSU1pHQmRncGYxLU4xT3dST1dTRGNPTEhpcHBXU1VoT1HSAWBBVV95cUxNM0hQUVdiSzYtTEMtUXlMbldGV2dsTzE5V0xYMGM5UXRHRzFSekRIcnlQcmRxb0RGeU9lWXhGU0NUUkJFNmhXc1JmbFIyTUYwU0VGSkZ5bkpWdnlMa0laekI?oc=5",
         "via_google_news": false,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -723,9 +723,9 @@
         "original_url": "https://www.yna.co.kr/view/AKR20261231017300002",
         "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sS3h4aml1RjdmSDU1QWg5WjBKbXIyb2YzQ0R4dTFBSTNuNHhFZUwxeTF1Zy1PV09MLUlERFk3YnQtQzhFZzVsYWdaVng5Rml5bFhpUnhWaU53X0nSAWBBVV95cUxNaGh6TkNVck10dHpacGtGNFdQaHQ5S1J5MzQtUWI1cjlMZFE4TlU0cGhhTDZHY3JQZzJpQTRaOGlPcGlhOWhrV2lXWTN5MWhZR0pEVVYxWjl4T1RNNzk2VHg?oc=5",
         "via_google_news": false,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -749,9 +749,9 @@
         "original_url": "https://www.yna.co.kr/view/AKR20261231017500002",
         "relay_url": null,
         "via_google_news": false,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -776,9 +776,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eGVFTVAzd3hoVngya0c3dWhORWN6dXNFa1NLMjEwRC1ZaWJzWGRueE5GUFZORUhUT3otM3RhM1dVU2VyVm8wZTBMSkk4UDVYdWtZQXQxekZ5S2pIZnE0TV9YRDB5LW40UEc1T2Vob3jSAXRBVV95cUxQbHlZMENKNDA5SC1rNngtSmx5OURjeWRzZ2lyWC1uYmJPckVkLWhVNk50eVBscFNHVEJpNnBmdHE5Y2pLUHR3b3VVdWZQQ0RmVV9OazNVdE5mdU9JS1QtSjFkZEJ4aDFERzdrU21XM3FIeW8zdg?oc=5",
         "via_google_news": true,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -803,9 +803,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhbk5zak9EdkdKZUJqWjQtX3hyMkw1NWJwSUNjRHdfcmhORmpsN3BPdFdMUU84TWUwN3dLYzlxV0NPSS1UQmdXZ0h0eDNMMmpMd0lELV91RFVlMXdEQ252M0xCUHp2RlVDVmJ0ci1kSVA?oc=5",
         "via_google_news": true,
-        "rank": 98,
+        "rank": 93,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 8
@@ -830,9 +830,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hb3A1Qnk2ekdGQ0RFQkthb1FpRG1rcGJkcldKXzl5N0k4d3dXaVlpNzlMTnhpVHNlcFdFNkM3Z1FfZzlzR1hvWXp2cENhSGtmYUlhQjJKaWJXdw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -857,9 +857,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QU1p5NGVVVkh2TmYwUHc4NDlZV2p6LU5MWEtYNmVKREJsZlVXeFVkUWx6MWZHRUVxc0JCaXM5YW8ybmgtNVlZNWd5VHZnVk5BLW9iRDVad2JUYjBzblFjYg?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -884,9 +884,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91aDRDa0V5RHJ5SVpVYkc1d0t2WFZwS3VSX3d3LVhmOXFOX2xnZFhfZklsZTFmZHRZVGp1RlAtNGJhVjd0OHZiUmlZVFZPLUFRWlE2cDBDSFZYR1k4aHBLUlJsYk5Ra2RuNk1UVkJPMmg?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -911,9 +911,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkSUNQdHNtZUd5aWRzS1lJX2RSajdicFJaRUJfNm5mMzJmRVFhZUpsbEhlOGpwWU5SQ095X3Z4bHB4RUxRbEhGWUxCaUtRT3Jxb3BRRWw5WXlZTXcxN1QtVnBXZnIxZ0FrUV9J?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -938,9 +938,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2JpRGVYOEhqeTVlNXBJcmVwaC1vZUpNV1MybmtGZlYxUFFuanUyMGs5OUdoYjYtVXp1cjdmLW1RNVNhaXREN0dmNDVEajlIOHc5aUttWXgzQjhBWXhlSWxfeDdKdDEwbW9MZ1VyQTVYLTZYb3JYYVUyRG55UWhpSzl4WDJhNU1TZWppTVpn?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -965,9 +965,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tdTFDZGJldHFlUmRGMTZMdjhjN2htOGVQd0tXdWlYaFUtdmpzZFlhWlBTM2RfOVVJMlRqUjh2UXpBSEVpOHpmTlZEMWFWSnFoRC1WXzJJMkhfVmROLUpURlFJNC1mNHBwY1Vj?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -992,9 +992,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtYkpSMF9udVBDM2s2SXpDS0pUdU5Ld1pFVzJNU2VXc3Y1MXMxbGozNkFOdHhkcDZFbXJCU25NN2t3aW8zREx1c2ZBa0hHUFZHRkE0bG9FRHd1TEZKSktKUm9pNS1Tc0Fpa0trejYtdEhkT2JzZVdsZw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1019,9 +1019,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45MTlIQ1FLQndEaUdoOVNKZHJXOTliUnVyQVphM1JVR3dEUE1XSUJ4S0hmb1VNSklrUEE1MDh6UmpvV0dCOUdQLWl0QVEzdWo4MmxqYTF3WFZhakd0NkllYkd4c2VHWGN4bXc?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1046,9 +1046,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yZ29kaXJSb1pDSEFGc1VlbmRxUmRlallCc3Y3OVRGOWhBaXREbktkeFg5eG9DTlBlQ2RPd2FPSEsyZ1NtNEpuWXB6dmMtLUJtU0dJU0Y3Q2k2dU5rZy12aTlZbW5IdDlSU3c?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1073,9 +1073,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBreWdfQmYzdzViQVJmMnNzR3NvQk1CcG5qWlMyUlpGYnBfSm5aRzBHTGp4NEJ0X3hzcXFmUEdzUGZXMzlScG5ra1VldjhaU0cxamp1NUpYSjhybzh5VER6cXA3RW1zNGdGV1JJWjQ0aw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1100,9 +1100,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUUxmc1ZLSWV0VjdnbUJDcnRObTNKVVhPczc5OVRoSWo5MHVrN3VPQThfdkFQcTVrVXJmazFCWTVpdzFBdVloUEhQWnZxaTdYQTE2UFpsUmpkM1lfandRQkF0U2Z0bVVpa01kWDAwcw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1127,9 +1127,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aQm94RHBwRDVMc29KRU5OaTNHbEJPYW1mTkhmWk1BSC1zY0VvbWpIMDh1WHFkYndPSWtkM1JjTU9WQUM3eldTdDduSVhJaG5JU2Z3Q0VacFVXbW9kbmV0bXlHVTVpa0FGcG00cnFLOTnSAXRBVV95cUxPclVDREs2MnJqR25uZVJQMzFlTzcxSzlNT3NKazJEQ0hCSlI0TG1CWGM3ekRGWlVXNDdLTXR2WmxxVHB6QWZ4YjhkdWhzVWYzY2ZhU2wtdjdId0ZkMDFoVTlYX1lkSDVXNElWUDg5WmFpdG5mcw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1154,9 +1154,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5eGlxSDI2eklJdWthTG8walU1eFNXZWJNLUl5YkxBLVBjSG9iTUdld0VhblpCanFUNlF4T21pOFpUbjZnWVMyZ2FDLWM1dUdiRlBHUUpoT1hRRHBnVENEeWdDRWQwVVplck8wUEcwV09oZw?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1181,9 +1181,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZmpTaHZCOVpSeUxLZWQxUF94ZXJmY0YybDNQMGpVUVg2ZGhCSlNlRmd3Rm8zODFlX2drUHhiWGxSdmowYzFUMEU4N2xyM0x0cGNPalBLQjh3OW5aVktLeQ?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1208,9 +1208,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSzZYZENQMXlhTkVmUjZnYXIxdENjVjJNd2JSMVoxWUZUa0FrOVJPOFJVUG5oMU9fV2lUR1BRalJoQXNNcUtJQ1dueUVzM2JMYW82ckJySXZyeE5MMFFpUG8zSzR5dHRYanBR0gFvQVVfeXFMTlJTbjdNTjJEQzVHR2RkRjg0X1NSM3BpMXltdkU2YUo2MG5HZGNqZ2V0RWJvTjhLNlRyZVBjTENCY1MtYWwxNV9zdHhhUy0wSUMzVkZUdUVwSU5uQ1JxRTM5S3VLMlVfekpQT1VJMTJn?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1235,9 +1235,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxVXkyblNDeGdDRThhemI1UEpDeFZESkFVT0p5ZEhheWtaU19VVDZaZTRpZnZmT3hoSTZtREhDZGlSQ2ZNRTR3MEJ6WllqU05zckk0UWNzcFJCQdIBX0FVX3lxTE52WFEtaFhfN2NfU0cyT1YyWWJ5ajRNYzFVTlRUZm56OXhsX3c4aWt5dmw0YzV3YTFXV2xWN3lJQUtVVWlDOV9xVU1hZmpmblh4Z2wzR3pFOGVLX1EtQ0ZN?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1262,9 +1262,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1dktBRC1vR0p1SlM0TWVyVm5SM0NjNkVDTm4wNVNGZkhkMk56X21HcDVqZ20zT19jeWN2TWxGUDRVQlVhN2F5b19FRDRGV3A1emJRLWhYdkpTajRPbTJaZ2NpNXUxdHR0V2c?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1289,9 +1289,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kekp4Z0NwSUVmMlJ2eEhwbmFrRmRNNHoxamVNMEt2ZlRRYk1kdlhHRXNQdlBHdUl1VDVzQmN6LV92M2JlUldlTlhydVRrNmswRzNWY1hfXzBOOENsV0R6amZJVF9ZUWpRMHd1U1JVS2VfMk5Y?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1316,9 +1316,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PQkk1V0NiSnBkSjh1dXcxLTBlQVJjcDNjdGlGa1JpTTJ0V29qb25OWlYwMmNkekZzN01NSklTdVk4U3ZaNUJLSnVFVFBlTms0VmVWME5MU21HbTYtTTFZZTZ2X2xPbDJBZVJkWnIwXzBaRFBhMFHSAXZBVV95cUxOczJyMzliOVkxcnpqREYxZUJ5NmpwbmtJRS10dDhjY3IwNXEtQU1rNmlfeFlENXJnVFNsVjV1WlhEYTJKN3dub3RRUWVRQkwtdlRCbWVDUHEyczVqc2s3ODNveUN3RllRVEdnelV2RTBNNTRfWFVR?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1343,9 +1343,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13OEJDOGlBTU9QZGdPRHUxQTB1cjVaRkdvUkI2UUszMnJtUUV5MzUtMVFQRFNoY2haVlRXWGh1UkR6eHktSng1ZThsZk5jaVFmVnU2RXZQeEZoZHh1NmxoZWdmSVBya1k?oc=5",
         "via_google_news": true,
-        "rank": 93,
+        "rank": 88,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1369,36 +1369,9 @@
         "original_url": "https://www.yna.co.kr/view/AKR20261231035000002",
         "relay_url": null,
         "via_google_news": false,
-        "rank": 91,
+        "rank": 86,
         "rank_breakdown": {
-          "freshness": 40,
-          "importance": 23,
-          "relevance": 20,
-          "source": 8
-        },
-        "rank_reason": "outlook",
-        "top_eligible": false
-      },
-      {
-        "id": "962d3f86e1ae2539eedc",
-        "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-        "source": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "source_id": "google-economy-us",
-        "author": null,
-        "published_at": "2026-12-30T20:50:41Z",
-        "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-        "via_google_news": true,
-        "rank": 91,
-        "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 35,
           "importance": 23,
           "relevance": 20,
           "source": 8
@@ -1423,14 +1396,41 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrVHp6bUl1UXl2VzNRZUlrVnZZZVlPVkRMbXZiWXVvTzlHbHB5MDY2QnpIOEhRcjlLbm1ObTl5cUFsY1ZZNGZKNUNmbzI2Z1lmcGNVTHgyUHpFVGc?oc=5",
         "via_google_news": true,
-        "rank": 88,
+        "rank": 83,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 30,
           "relevance": 20,
           "source": 3
         },
         "rank_reason": "release",
+        "top_eligible": false
+      },
+      {
+        "id": "962d3f86e1ae2539eedc",
+        "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+        "source": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "source_id": "google-economy-us",
+        "author": null,
+        "published_at": "2026-12-30T20:50:41Z",
+        "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+        "via_google_news": true,
+        "rank": 81,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 23,
+          "relevance": 20,
+          "source": 8
+        },
+        "rank_reason": "outlook",
         "top_eligible": false
       },
       {
@@ -1450,9 +1450,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2fSAe8BQVVfeXFMTjJNM1E0TFBSVVc5Mk1mSjBTc3VYNEQzSVdNeVpBWWFybEZaTEQ4Z0RFYmVDWmlTaTRaYzlRUzZCMktlTEJTMnJnZFhNZ29Edy1jY3BEUGFhVjZReDBURDBVaER6dFRqdVRyZFhsd3pWU2lRT2hVTWpCd29IZ2tUeEd1Skd2N1RlT1c1TWdmaTZwaW5YQldwWGpqRzBsQ281ckhSYW5wc1lvaE9GYnJIUC1vUHBEZ0p4Y21zZC1TV0pIWGIxSXB2bXgxY1cxQlQ0TmYyY3lISzBKZ0V1WkNlV25uT1V4aU5mVzhiQkxFbTg?oc=5",
         "via_google_news": true,
-        "rank": 86,
+        "rank": 76,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 30,
           "importance": 23,
           "relevance": 20,
           "source": 3
@@ -1477,9 +1477,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw?oc=5",
         "via_google_news": true,
-        "rank": 86,
+        "rank": 76,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 30,
           "importance": 23,
           "relevance": 20,
           "source": 3
@@ -1504,9 +1504,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
         "via_google_news": true,
-        "rank": 86,
+        "rank": 76,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 30,
           "importance": 23,
           "relevance": 20,
           "source": 3
@@ -1529,9 +1529,9 @@
         "original_url": "https://www.houstontexans.com/news/houston-texans-transactions-12-30-2026",
         "relay_url": null,
         "via_google_news": false,
-        "rank": 100,
+        "rank": 90,
         "rank_breakdown": {
-          "freshness": 40,
+          "freshness": 30,
           "importance": 30,
           "relevance": 20,
           "source": 10
@@ -1556,9 +1556,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2d2aUx6eGV2OUl2eml1aDExTUoteXpUdnI5X1JqS0p2Mm1NMk1OLVZKNGRXNnY2WnJQQzFsMlVMYVpDczY0YUN6YWxPYjhoTTMyUFU5RUFMT01YY2JQa2tndzFvR29xTGtWLThDMjZ1UVhwbS03ODlfNUVzWFlsZ012R2owOFhBRHE0Sw?oc=5",
         "via_google_news": true,
-        "rank": 88,
+        "rank": 83,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1583,9 +1583,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTJZektRYjNSMUJQNTF5Ry1mODNubVhacU9IUWJXUHZLTloyZmllbUwta29XVnZUVGtaMmpzbXhRX1A3TG5VZWFMT0pyZkQ2ZFo0NHByZ1d6b2N5NEtuQklIUV9MZWFWYVJlNmJabnl4bFY3aGZ0bTBSdDdQZ3FLSUtSU2ZGMHJQeGtR?oc=5",
         "via_google_news": true,
-        "rank": 88,
+        "rank": 83,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1610,9 +1610,9 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOam1jWEdmR0xXakZsWjhJR2dPMlNFWVUtbnJJV3hSMl9xQ0lvZllwN3VJY3ZsNDR3VUlULTkzbkZ0NEx5ZXZsTmsyZmtvNTg1YVgwQXh4YkRsaTVRMl9RZi1scm1pZVJnaENaLWdtbU9IcTdWSlFpRFo1VU5Uc1RNTTdrMm90WkdJclYxS3VROG9rMEVD?oc=5",
         "via_google_news": true,
-        "rank": 88,
+        "rank": 83,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 30,
           "relevance": 20,
           "source": 3
@@ -1637,69 +1637,15 @@
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2psQlBncmpzamxad2pwMDJZVU5FcGZ4T0wxNW5NX1BFSVF0WEtUNGVILVNKQk4yX2Iwb1QzVG1RQ2hXMmlFU3E4eGctVDhuTWFuNWdVM25NWFhBcGl3Wm84SG1nUVBDaDRJVUR5MnQwZ3AxVTU4RS1lZmNwWHBETzFyQXA2RXZYdnhaUDhraWV5MEtLMXpUY3ZfV2dmaFQwVW5feFprZHA?oc=5",
         "via_google_news": true,
-        "rank": 83,
+        "rank": 78,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 22,
           "relevance": 20,
           "source": 6
         },
         "rank_reason": "analysis",
         "top_eligible": true
-      },
-      {
-        "id": "a7e84692769ebc7baa9b",
-        "title": "Texans mailbag: Could Nico Collins be traded? Should Nick Caley go?",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1HNDd5VEdJVlFaUFJodDN0cElaUERmczRBOTItNThQQU9pRWp3bGJZc1NVN2Z1bkRqbmNCZWJxNDhOYlRhbW1fOEdYNmphMnh2dVpnU1lWQUFSSllkMWJBTi1ndzc0bjNIclVHSHotdjIyYkFqa0pURHRqOVAtamY1bExKdEhqNF9qbVdab3hUbldSVjZjTWlnd2lSMlV0VEtwdmNGeVZZZw?oc=5",
-        "source": "Houston Chronicle",
-        "publisher_url": "https://www.houstonchronicle.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T18:18:19Z",
-        "summary": "Texans mailbag: Could Nico Collins be traded? Should Nick Caley go? Houston Chronicle",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1HNDd5VEdJVlFaUFJodDN0cElaUERmczRBOTItNThQQU9pRWp3bGJZc1NVN2Z1bkRqbmNCZWJxNDhOYlRhbW1fOEdYNmphMnh2dVpnU1lWQUFSSllkMWJBTi1ndzc0bjNIclVHSHotdjIyYkFqa0pURHRqOVAtamY1bExKdEhqNF9qbVdab3hUbldSVjZjTWlnd2lSMlV0VEtwdmNGeVZZZw?oc=5",
-        "via_google_news": true,
-        "rank": 83,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 22,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
-      },
-      {
-        "id": "050a4e77bab5f0dadc42",
-        "title": "DeMeco Ryans sees Marvin Harrison Jr. as 'important piece' of Texans' new-look offense",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVZTmM2OTkxNWRxZENPNkVwTU4wRVpNcVVaZ3M2TDA4X3NSVVVHYXhkOUY3Um4ycW1DNl9sS0ltNmpMN2h4MnNMeHZheDJNRXlxN01tUHo4blpUS3pza3h0R3JjNnYtUzN4ZVBYVDBKQVVfa09pSWxiTmhjczljcWhuNGFPbzJYOUVCaEMzS2ExWWhZekJvY0FRenpyMFROdTdTZkg0YS1EUnNrc0p3UVpkcW9BdnlWX1UwcUZra0R0S2RlMTFiclJxNmdYUU5EUV8yNHRLbXdsU196MW1jR3Z4TlJDVWJBZUotYXN2b1pWQkFOeHFfbw?oc=5",
-        "source": "Texans Wire",
-        "publisher_url": "https://texanswire.usatoday.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T18:30:00Z",
-        "summary": "DeMeco Ryans sees Marvin Harrison Jr. as 'important piece' of Texans' new-look offense Texans Wire",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVZTmM2OTkxNWRxZENPNkVwTU4wRVpNcVVaZ3M2TDA4X3NSVVVHYXhkOUY3Um4ycW1DNl9sS0ltNmpMN2h4MnNMeHZheDJNRXlxN01tUHo4blpUS3pza3h0R3JjNnYtUzN4ZVBYVDBKQVVfa09pSWxiTmhjczljcWhuNGFPbzJYOUVCaEMzS2ExWWhZekJvY0FRenpyMFROdTdTZkg0YS1EUnNrc0p3UVpkcW9BdnlWX1UwcUZra0R0S2RlMTFiclJxNmdYUU5EUV8yNHRLbXdsU196MW1jR3Z4TlJDVWJBZUotYXN2b1pWQkFOeHFfbw?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
       },
       {
         "id": "d73a5520a827ea47a2cc",
@@ -1729,30 +1675,80 @@
         "top_eligible": false
       },
       {
-        "id": "77c689edb39048a9c53c",
-        "title": "Predicting Which Texans Make the Pro Bowl and Who Gets Snubbed",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JqWE9zeXBJMkliUXJMWXlFcGZSVEVud1k2REI5OExZamJOTWhwVG85d0Q5LWpsM0NLbmlWd2JzU3NhVlJLdWs4S0JfR1hOT1A5ZWlzQXFMeExaN090M1ZmbVRWbHR2N0lRekhQTGxWbEVJcnppUXMydElic1FQaFViMzdpb3I4cHFwc0hTRWdxUzhDV1JiLUlra053dw?oc=5",
-        "source": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
+        "id": "a7e84692769ebc7baa9b",
+        "title": "Texans mailbag: Could Nico Collins be traded? Should Nick Caley go?",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1HNDd5VEdJVlFaUFJodDN0cElaUERmczRBOTItNThQQU9pRWp3bGJZc1NVN2Z1bkRqbmNCZWJxNDhOYlRhbW1fOEdYNmphMnh2dVpnU1lWQUFSSllkMWJBTi1ndzc0bjNIclVHSHotdjIyYkFqa0pURHRqOVAtamY1bExKdEhqNF9qbVdab3hUbldSVjZjTWlnd2lSMlV0VEtwdmNGeVZZZw?oc=5",
+        "source": "Houston Chronicle",
+        "publisher_url": "https://www.houstonchronicle.com",
         "source_id": "google-texans",
         "author": null,
-        "published_at": "2026-12-30T21:36:49Z",
-        "summary": "Predicting Which Texans Make the Pro Bowl and Who Gets Snubbed Sports Illustrated",
+        "published_at": "2026-12-30T18:18:19Z",
+        "summary": "Texans mailbag: Could Nico Collins be traded? Should Nick Caley go? Houston Chronicle",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1HNDd5VEdJVlFaUFJodDN0cElaUERmczRBOTItNThQQU9pRWp3bGJZc1NVN2Z1bkRqbmNCZWJxNDhOYlRhbW1fOEdYNmphMnh2dVpnU1lWQUFSSllkMWJBTi1ndzc0bjNIclVHSHotdjIyYkFqa0pURHRqOVAtamY1bExKdEhqNF9qbVdab3hUbldSVjZjTWlnd2lSMlV0VEtwdmNGeVZZZw?oc=5",
+        "via_google_news": true,
+        "rank": 78,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 22,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "analysis",
+        "top_eligible": false
+      },
+      {
+        "id": "6f1941a388e29f195ad1",
+        "title": "HOUSTON TEXANS DE WILL ANDERSON JR. AND CB DEREK STINGLEY JR. NAMED TO 2027 PRO BOWL",
+        "url": "https://www.houstontexans.com/news/houston-texans-de-will-anderson-jr-and-cb-derek-stingley-jr-named-to-2027-pro-bowl",
+        "source": "Houston Texans",
+        "source_id": "houston-texans-news",
+        "published_at": "2026-12-31T02:59:55Z",
+        "category": "구단 공식",
+        "official": true,
+        "score": 30,
+        "original_url": "https://www.houstontexans.com/news/houston-texans-de-will-anderson-jr-and-cb-derek-stingley-jr-named-to-2027-pro-bowl",
+        "relay_url": null,
+        "via_google_news": false,
+        "rank": 76,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 11,
+          "relevance": 20,
+          "source": 10
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "050a4e77bab5f0dadc42",
+        "title": "DeMeco Ryans sees Marvin Harrison Jr. as 'important piece' of Texans' new-look offense",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVZTmM2OTkxNWRxZENPNkVwTU4wRVpNcVVaZ3M2TDA4X3NSVVVHYXhkOUY3Um4ycW1DNl9sS0ltNmpMN2h4MnNMeHZheDJNRXlxN01tUHo4blpUS3pza3h0R3JjNnYtUzN4ZVBYVDBKQVVfa09pSWxiTmhjczljcWhuNGFPbzJYOUVCaEMzS2ExWWhZekJvY0FRenpyMFROdTdTZkg0YS1EUnNrc0p3UVpkcW9BdnlWX1UwcUZra0R0S2RlMTFiclJxNmdYUU5EUV8yNHRLbXdsU196MW1jR3Z4TlJDVWJBZUotYXN2b1pWQkFOeHFfbw?oc=5",
+        "source": "Texans Wire",
+        "publisher_url": "https://texanswire.usatoday.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T18:30:00Z",
+        "summary": "DeMeco Ryans sees Marvin Harrison Jr. as 'important piece' of Texans' new-look offense Texans Wire",
         "image_url": null,
         "category": "Texans",
         "official": false,
         "score": 20,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JqWE9zeXBJMkliUXJMWXlFcGZSVEVud1k2REI5OExZamJOTWhwVG85d0Q5LWpsM0NLbmlWd2JzU3NhVlJLdWs4S0JfR1hOT1A5ZWlzQXFMeExaN090M1ZmbVRWbHR2N0lRekhQTGxWbEVJcnppUXMydElic1FQaFViMzdpb3I4cHFwc0hTRWdxUzhDV1JiLUlra053dw?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVZTmM2OTkxNWRxZENPNkVwTU4wRVpNcVVaZ3M2TDA4X3NSVVVHYXhkOUY3Um4ycW1DNl9sS0ltNmpMN2h4MnNMeHZheDJNRXlxN01tUHo4blpUS3pza3h0R3JjNnYtUzN4ZVBYVDBKQVVfa09pSWxiTmhjczljcWhuNGFPbzJYOUVCaEMzS2ExWWhZekJvY0FRenpyMFROdTdTZkg0YS1EUnNrc0p3UVpkcW9BdnlWX1UwcUZra0R0S2RlMTFiclJxNmdYUU5EUV8yNHRLbXdsU196MW1jR3Z4TlJDVWJBZUotYXN2b1pWQkFOeHFfbw?oc=5",
         "via_google_news": true,
-        "rank": 77,
+        "rank": 75,
         "rank_breakdown": {
-          "freshness": 40,
-          "importance": 11,
+          "freshness": 30,
+          "importance": 22,
           "relevance": 20,
-          "source": 6
+          "source": 3
         },
-        "rank_reason": "general",
+        "rank_reason": "analysis",
         "top_eligible": false
       },
       {
@@ -1891,33 +1887,6 @@
         "top_eligible": false
       },
       {
-        "id": "b09c49c3bde2da069dca",
-        "title": "DeMeco Ryans' Praise of Texans WR Marvin Harrison Jr. Speaks Volumes",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnFoWWpnUThjUjVZZ1lHcWRHVXhaZ3UyOEptOGw2WUlDYXFFVzRnNWFmYmlQWFNJeEl3SDhKV2JEZXhYTXBHeGJxMWVseS1UV1R3YnZrQlB5MjF4QW5DREJIZ0Ffd2FfUDhJV0dPQjhhdjV1V2V3YjhPZDVQSl9GMnlRRFh0S3ZFd0o3YnRQUlA1Q0V3X2xEQkxGRjk0VGY2VDA0?oc=5",
-        "source": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T17:33:13Z",
-        "summary": "DeMeco Ryans' Praise of Texans WR Marvin Harrison Jr. Speaks Volumes Sports Illustrated",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnFoWWpnUThjUjVZZ1lHcWRHVXhaZ3UyOEptOGw2WUlDYXFFVzRnNWFmYmlQWFNJeEl3SDhKV2JEZXhYTXBHeGJxMWVseS1UV1R3YnZrQlB5MjF4QW5DREJIZ0Ffd2FfUDhJV0dPQjhhdjV1V2V3YjhPZDVQSl9GMnlRRFh0S3ZFd0o3YnRQUlA1Q0V3X2xEQkxGRjk0VGY2VDA0?oc=5",
-        "via_google_news": true,
-        "rank": 72,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
         "id": "5c6918b768d4c5653bc5",
         "title": "Houston Texans 2026 NFL Playoff Simulator - The Athletic",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEVHVzVGQmVma2s5YTRvaGZCakx1UFBYWXF4eXJDanJNX2gyLWtURXY2X2ZmZUNVR0VfenNwd1hFQklDdFRhblo0X3RRbnk2bGZVNUZXaTRRSllQU1ZqOWd5Q04xdDRtRllXRmpGZ0xTWm1DVW5tTzNCWkFJMUI3TXY2blBGYWVaRmdsUVFPZi1TUUY5Uks3QVRNc3RRVFY3dzgyME9KSFZQLUptR0xDenVIbGE?oc=5",
@@ -1945,136 +1914,28 @@
         "top_eligible": false
       },
       {
-        "id": "5c7cd0e8598582a125fe",
-        "title": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1ZCYmlHMHVJcnN3NFhPenV1YVFBVkRXRGhPbFlhS2U2eHJmWTlDYk9KeVpJaWJMR29mVXo2M2FxVU5YMllPT2hpNjlUSDNNZU9nU0VzSzBtVENrM05SUDhEaEFOYVlOMGtOYndiV2V6SEtMMmxUME5xTFJudzM2MnNGQjk5NXN5NG92eWZiNmNVQ2NzdGdF?oc=5",
-        "source": "Deadline",
-        "publisher_url": "https://deadline.com",
+        "id": "b09c49c3bde2da069dca",
+        "title": "DeMeco Ryans' Praise of Texans WR Marvin Harrison Jr. Speaks Volumes",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnFoWWpnUThjUjVZZ1lHcWRHVXhaZ3UyOEptOGw2WUlDYXFFVzRnNWFmYmlQWFNJeEl3SDhKV2JEZXhYTXBHeGJxMWVseS1UV1R3YnZrQlB5MjF4QW5DREJIZ0Ffd2FfUDhJV0dPQjhhdjV1V2V3YjhPZDVQSl9GMnlRRFh0S3ZFd0o3YnRQUlA1Q0V3X2xEQkxGRjk0VGY2VDA0?oc=5",
+        "source": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
         "source_id": "google-texans",
         "author": null,
-        "published_at": "2026-12-30T19:38:00Z",
-        "summary": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years Deadline",
+        "published_at": "2026-12-30T17:33:13Z",
+        "summary": "DeMeco Ryans' Praise of Texans WR Marvin Harrison Jr. Speaks Volumes Sports Illustrated",
         "image_url": null,
         "category": "Texans",
         "official": false,
         "score": 20,
         "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1ZCYmlHMHVJcnN3NFhPenV1YVFBVkRXRGhPbFlhS2U2eHJmWTlDYk9KeVpJaWJMR29mVXo2M2FxVU5YMllPT2hpNjlUSDNNZU9nU0VzSzBtVENrM05SUDhEaEFOYVlOMGtOYndiV2V6SEtMMmxUME5xTFJudzM2MnNGQjk5NXN5NG92eWZiNmNVQ2NzdGdF?oc=5",
+        "relay_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnFoWWpnUThjUjVZZ1lHcWRHVXhaZ3UyOEptOGw2WUlDYXFFVzRnNWFmYmlQWFNJeEl3SDhKV2JEZXhYTXBHeGJxMWVseS1UV1R3YnZrQlB5MjF4QW5DREJIZ0Ffd2FfUDhJV0dPQjhhdjV1V2V3YjhPZDVQSl9GMnlRRFh0S3ZFd0o3YnRQUlA1Q0V3X2xEQkxGRjk0VGY2VDA0?oc=5",
         "via_google_news": true,
-        "rank": 69,
+        "rank": 67,
         "rank_breakdown": {
-          "freshness": 35,
+          "freshness": 30,
           "importance": 11,
           "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "c76267ace2bf0b3fc8f0",
-        "title": "4 Things to Know About Jordan Love as Texans Face Packers in Week 17",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmNTRUdQOUZaZUhUV0c2Xy0wNmFBU3lYWmR4UzFGTlhTcS1uWGhRamlERGZMd3VRQzl4TW94WDV0QlFRamhPYVdybnA4d0JQWGRHN1laYVBDMzNwSEl1XzdtS2hGalQ1YkltZWFXQjZzU0Y1cGJLcjFpdUt2MU9MN1lzU2w?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T18:21:53Z",
-        "summary": "4 Things to Know About Jordan Love as Texans Face Packers in Week 17 Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmNTRUdQOUZaZUhUV0c2Xy0wNmFBU3lYWmR4UzFGTlhTcS1uWGhRamlERGZMd3VRQzl4TW94WDV0QlFRamhPYVdybnA4d0JQWGRHN1laYVBDMzNwSEl1XzdtS2hGalQ1YkltZWFXQjZzU0Y1cGJLcjFpdUt2MU9MN1lzU2w?oc=5",
-        "via_google_news": true,
-        "rank": 69,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "764eeb2ffe866c4f7691",
-        "title": "DeMeco Ryans reacts to lack of production for Texans WR Nico Collins",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnNHZTNDdkYxWHdxZWIyRXl6dEdRS25ST1JxNV9KZmdaTzE3aExpUy04V0JvWlhSSTdvZm1jdWRENWxOMzR3ZklhOFFwMjkxRE9hSU9NaXh0OUkzOTFVemYzLWZZdXZaTFFkME8xSUVaU1pjTXdZSy1UNU1pd1Y2WFNKbVRaai0zMFdxZnZRR2gyWmRxY3haOGQ3d2lINkpkb2YwdFR6T2pjU1ZVMEZndFY5QnJNdW1OU0MtRGVyLUFyR2xucDY3dzZFNUtUUUI3MHp2VHg5Y0hRcGQ3NFdtT3dyVGJDbmRTT2ZxWUdyc3A?oc=5",
-        "source": "Texans Wire",
-        "publisher_url": "https://texanswire.usatoday.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T19:00:00Z",
-        "summary": "DeMeco Ryans reacts to lack of production for Texans WR Nico Collins Texans Wire",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnNHZTNDdkYxWHdxZWIyRXl6dEdRS25ST1JxNV9KZmdaTzE3aExpUy04V0JvWlhSSTdvZm1jdWRENWxOMzR3ZklhOFFwMjkxRE9hSU9NaXh0OUkzOTFVemYzLWZZdXZaTFFkME8xSUVaU1pjTXdZSy1UNU1pd1Y2WFNKbVRaai0zMFdxZnZRR2gyWmRxY3haOGQ3d2lINkpkb2YwdFR6T2pjU1ZVMEZndFY5QnJNdW1OU0MtRGVyLUFyR2xucDY3dzZFNUtUUUI3MHp2VHg5Y0hRcGQ3NFdtT3dyVGJDbmRTT2ZxWUdyc3A?oc=5",
-        "via_google_news": true,
-        "rank": 69,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "333da65a6124b5cdf236",
-        "title": "Texans Draft LSU OT Jordan Seaton in Updated 2027 NFL Mock Draft",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQci0xM2hBZ0tqbkhyWXZPdjltZkF2MGlpaVFtSS1JQVBVUGthQk9aSkRodXRyQ1FQRnFmeFNoaEN5QkF3bVlGaHlhbDBDczFjNXMydjZRZmRvSUxTRVVMWElTWGVjSVc0Yl91aVI0ZEVRbm5MYVN2bVJDblV5WUIzTEUwLXM3QQ?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T16:51:42Z",
-        "summary": "Texans Draft LSU OT Jordan Seaton in Updated 2027 NFL Mock Draft Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQci0xM2hBZ0tqbkhyWXZPdjltZkF2MGlpaVFtSS1JQVBVUGthQk9aSkRodXRyQ1FQRnFmeFNoaEN5QkF3bVlGaHlhbDBDczFjNXMydjZRZmRvSUxTRVVMWElTWGVjSVc0Yl91aVI0ZEVRbm5MYVN2bVJDblV5WUIzTEUwLXM3QQ?oc=5",
-        "via_google_news": true,
-        "rank": 69,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "d4ae1b5958d565ad90d2",
-        "title": "A Wild Passing-Yard Stat From the Texans-Eagles Game",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGQtMmI3UTViRnBIN01qeFhsSlJOU1BjR0lXNjRMYk0zOFFNejdXZ1R1T1Z5SFBldWNtM1M2VThWYzZidnJQM1Uxb2J6N2t2bEE4WVRmX3JabURZdVAwWVRSRmlNVWtlNkJCaG14dV9KOWg2aXhBX3hmdmRFTmIwbkVySHNhMzUzRVEzbmRacWZmajM3VW1Dbm1sekhRQXdi?oc=5",
-        "source": "Audacy",
-        "publisher_url": "https://www.audacy.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-30T17:20:01Z",
-        "summary": "A Wild Passing-Yard Stat From the Texans-Eagles Game Audacy",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGQtMmI3UTViRnBIN01qeFhsSlJOU1BjR0lXNjRMYk0zOFFNejdXZ1R1T1Z5SFBldWNtM1M2VThWYzZidnJQM1Uxb2J6N2t2bEE4WVRmX3JabURZdVAwWVRSRmlNVWtlNkJCaG14dV9KOWg2aXhBX3hmdmRFTmIwbkVySHNhMzUzRVEzbmRacWZmajM3VW1Dbm1sekhRQXdi?oc=5",
-        "via_google_news": true,
-        "rank": 69,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 3
+          "source": 6
         },
         "rank_reason": "general",
         "top_eligible": false
@@ -2095,6 +1956,33 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQXRhdHdfamtnZk1VTW4tZkczY0JjQklfcC02ZzJEckZ1aGpSY3hoRzhGMUpBNERBdUNIVGNOTm5vUW9BM3ktSjZJd3NaRDhoNFFRcy1WaHR4cTJSNkw3MlU3RGlPazFLVXhaRjNKT3RDZmZiTjBnc0tRMVJVNDNuMktoU2JJUTZ4R25Fc0dRYk1wMUlsTUpfWWF4MjZvX1RBYkxV?oc=5",
+        "via_google_news": true,
+        "rank": 67,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "77c689edb39048a9c53c",
+        "title": "Predicting Which Texans Make the Pro Bowl and Who Gets Snubbed",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JqWE9zeXBJMkliUXJMWXlFcGZSVEVud1k2REI5OExZamJOTWhwVG85d0Q5LWpsM0NLbmlWd2JzU3NhVlJLdWs4S0JfR1hOT1A5ZWlzQXFMeExaN090M1ZmbVRWbHR2N0lRekhQTGxWbEVJcnppUXMydElic1FQaFViMzdpb3I4cHFwc0hTRWdxUzhDV1JiLUlra053dw?oc=5",
+        "source": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T21:36:49Z",
+        "summary": "Predicting Which Texans Make the Pro Bowl and Who Gets Snubbed Sports Illustrated",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JqWE9zeXBJMkliUXJMWXlFcGZSVEVud1k2REI5OExZamJOTWhwVG85d0Q5LWpsM0NLbmlWd2JzU3NhVlJLdWs4S0JfR1hOT1A5ZWlzQXFMeExaN090M1ZmbVRWbHR2N0lRekhQTGxWbEVJcnppUXMydElic1FQaFViMzdpb3I4cHFwc0hTRWdxUzhDV1JiLUlra053dw?oc=5",
         "via_google_news": true,
         "rank": 67,
         "rank_breakdown": {
@@ -2296,33 +2184,6 @@
         "top_eligible": false
       },
       {
-        "id": "4000cff67786daddee17",
-        "title": "Houston Texans Urged to Explore Trade Options for $60 Million Pro Bowler",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUNjTHYwQzlfRVMwdzI2eHFCZXBiWWNRNXAwY2NQZFlTNlEySEgxbTFZemYtRVVVWTNQWEpkZFhJYnhoalVtVFJrcG1namlFQ3pLTFBndWgwLXB1U3F6VkVNNXdZa1FRWTkwMTF4a2tCcGlpZzkwRU5fR3NrVkR0Y2NXd3pjMV96SE04YzVmRG0?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-29T07:57:00Z",
-        "summary": "Houston Texans Urged to Explore Trade Options for $60 Million Pro Bowler Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUNjTHYwQzlfRVMwdzI2eHFCZXBiWWNRNXAwY2NQZFlTNlEySEgxbTFZemYtRVVVWTNQWEpkZFhJYnhoalVtVFJrcG1namlFQ3pLTFBndWgwLXB1U3F6VkVNNXdZa1FRWTkwMTF4a2tCcGlpZzkwRU5fR3NrVkR0Y2NXd3pjMV96SE04YzVmRG0?oc=5",
-        "via_google_news": true,
-        "rank": 65,
-        "rank_breakdown": {
-          "freshness": 20,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
-      },
-      {
         "id": "1e687e76a3bf033d3b78",
         "title": "Packers vs. Texans odds: Opening lines for Week 17 matchup",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlkzcEJZbW1HakFfOWdvRlB0Z0VZQVU3YUhGalAxZElIeDlnQ3o2RU9rYWJLdTUteWI1UzNWMW0wNk5KS29OTEhQVHhETUt5bVRhWklvRTJQRDNzYVNzeWp0MlJ6ZG8xd3hZS0taNS1tZnNiYlltazVPY2UtejFORlNKbzRQOTR3TGRPNlBuMlM?oc=5",
@@ -2375,6 +2236,141 @@
         },
         "rank_reason": "analysis",
         "top_eligible": false
+      },
+      {
+        "id": "5c7cd0e8598582a125fe",
+        "title": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1ZCYmlHMHVJcnN3NFhPenV1YVFBVkRXRGhPbFlhS2U2eHJmWTlDYk9KeVpJaWJMR29mVXo2M2FxVU5YMllPT2hpNjlUSDNNZU9nU0VzSzBtVENrM05SUDhEaEFOYVlOMGtOYndiV2V6SEtMMmxUME5xTFJudzM2MnNGQjk5NXN5NG92eWZiNmNVQ2NzdGdF?oc=5",
+        "source": "Deadline",
+        "publisher_url": "https://deadline.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T19:38:00Z",
+        "summary": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years Deadline",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1ZCYmlHMHVJcnN3NFhPenV1YVFBVkRXRGhPbFlhS2U2eHJmWTlDYk9KeVpJaWJMR29mVXo2M2FxVU5YMllPT2hpNjlUSDNNZU9nU0VzSzBtVENrM05SUDhEaEFOYVlOMGtOYndiV2V6SEtMMmxUME5xTFJudzM2MnNGQjk5NXN5NG92eWZiNmNVQ2NzdGdF?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "c76267ace2bf0b3fc8f0",
+        "title": "4 Things to Know About Jordan Love as Texans Face Packers in Week 17",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmNTRUdQOUZaZUhUV0c2Xy0wNmFBU3lYWmR4UzFGTlhTcS1uWGhRamlERGZMd3VRQzl4TW94WDV0QlFRamhPYVdybnA4d0JQWGRHN1laYVBDMzNwSEl1XzdtS2hGalQ1YkltZWFXQjZzU0Y1cGJLcjFpdUt2MU9MN1lzU2w?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T18:21:53Z",
+        "summary": "4 Things to Know About Jordan Love as Texans Face Packers in Week 17 Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmNTRUdQOUZaZUhUV0c2Xy0wNmFBU3lYWmR4UzFGTlhTcS1uWGhRamlERGZMd3VRQzl4TW94WDV0QlFRamhPYVdybnA4d0JQWGRHN1laYVBDMzNwSEl1XzdtS2hGalQ1YkltZWFXQjZzU0Y1cGJLcjFpdUt2MU9MN1lzU2w?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "764eeb2ffe866c4f7691",
+        "title": "DeMeco Ryans reacts to lack of production for Texans WR Nico Collins",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnNHZTNDdkYxWHdxZWIyRXl6dEdRS25ST1JxNV9KZmdaTzE3aExpUy04V0JvWlhSSTdvZm1jdWRENWxOMzR3ZklhOFFwMjkxRE9hSU9NaXh0OUkzOTFVemYzLWZZdXZaTFFkME8xSUVaU1pjTXdZSy1UNU1pd1Y2WFNKbVRaai0zMFdxZnZRR2gyWmRxY3haOGQ3d2lINkpkb2YwdFR6T2pjU1ZVMEZndFY5QnJNdW1OU0MtRGVyLUFyR2xucDY3dzZFNUtUUUI3MHp2VHg5Y0hRcGQ3NFdtT3dyVGJDbmRTT2ZxWUdyc3A?oc=5",
+        "source": "Texans Wire",
+        "publisher_url": "https://texanswire.usatoday.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T19:00:00Z",
+        "summary": "DeMeco Ryans reacts to lack of production for Texans WR Nico Collins Texans Wire",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnNHZTNDdkYxWHdxZWIyRXl6dEdRS25ST1JxNV9KZmdaTzE3aExpUy04V0JvWlhSSTdvZm1jdWRENWxOMzR3ZklhOFFwMjkxRE9hSU9NaXh0OUkzOTFVemYzLWZZdXZaTFFkME8xSUVaU1pjTXdZSy1UNU1pd1Y2WFNKbVRaai0zMFdxZnZRR2gyWmRxY3haOGQ3d2lINkpkb2YwdFR6T2pjU1ZVMEZndFY5QnJNdW1OU0MtRGVyLUFyR2xucDY3dzZFNUtUUUI3MHp2VHg5Y0hRcGQ3NFdtT3dyVGJDbmRTT2ZxWUdyc3A?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "333da65a6124b5cdf236",
+        "title": "Texans Draft LSU OT Jordan Seaton in Updated 2027 NFL Mock Draft",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQci0xM2hBZ0tqbkhyWXZPdjltZkF2MGlpaVFtSS1JQVBVUGthQk9aSkRodXRyQ1FQRnFmeFNoaEN5QkF3bVlGaHlhbDBDczFjNXMydjZRZmRvSUxTRVVMWElTWGVjSVc0Yl91aVI0ZEVRbm5MYVN2bVJDblV5WUIzTEUwLXM3QQ?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T16:51:42Z",
+        "summary": "Texans Draft LSU OT Jordan Seaton in Updated 2027 NFL Mock Draft Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQci0xM2hBZ0tqbkhyWXZPdjltZkF2MGlpaVFtSS1JQVBVUGthQk9aSkRodXRyQ1FQRnFmeFNoaEN5QkF3bVlGaHlhbDBDczFjNXMydjZRZmRvSUxTRVVMWElTWGVjSVc0Yl91aVI0ZEVRbm5MYVN2bVJDblV5WUIzTEUwLXM3QQ?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "d4ae1b5958d565ad90d2",
+        "title": "A Wild Passing-Yard Stat From the Texans-Eagles Game",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGQtMmI3UTViRnBIN01qeFhsSlJOU1BjR0lXNjRMYk0zOFFNejdXZ1R1T1Z5SFBldWNtM1M2VThWYzZidnJQM1Uxb2J6N2t2bEE4WVRmX3JabURZdVAwWVRSRmlNVWtlNkJCaG14dV9KOWg2aXhBX3hmdmRFTmIwbkVySHNhMzUzRVEzbmRacWZmajM3VW1Dbm1sekhRQXdi?oc=5",
+        "source": "Audacy",
+        "publisher_url": "https://www.audacy.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-30T17:20:01Z",
+        "summary": "A Wild Passing-Yard Stat From the Texans-Eagles Game Audacy",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGQtMmI3UTViRnBIN01qeFhsSlJOU1BjR0lXNjRMYk0zOFFNejdXZ1R1T1Z5SFBldWNtM1M2VThWYzZidnJQM1Uxb2J6N2t2bEE4WVRmX3JabURZdVAwWVRSRmlNVWtlNkJCaG14dV9KOWg2aXhBX3hmdmRFTmIwbkVySHNhMzUzRVEzbmRacWZmajM3VW1Dbm1sekhRQXdi?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
       }
     ]
   },
@@ -2382,142 +2378,142 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "duration_ms": 8283,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "duration_ms": 6764,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "duration_ms": 373,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "duration_ms": 343,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "duration_ms": 618,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "duration_ms": 543,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 16,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-kr-analysis",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 18,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 29,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "forecast-us-analysis",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 45,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "전망 출처를 갱신하지 못했습니다."
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 19,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 12,
       "message": null
     },
     {
       "id": "google-economy-ko",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "google-economy-us",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
+      "checked_at": "2026-12-31T10:04:41Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 100,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     },
     {
       "id": "google-texans",
-      "ok": true,
-      "checked_at": "2026-12-31T02:06:36Z",
-      "item_count": 94,
-      "message": null
+      "ok": false,
+      "checked_at": "2026-12-31T10:04:41Z",
+      "item_count": 0,
+      "message": "피드 응답을 처리하지 못했습니다."
     }
   ]
 }
