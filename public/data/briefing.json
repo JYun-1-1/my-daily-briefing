@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:22:27Z",
-  "checked_at": "2027-01-01T02:22:27Z",
-  "version_id": "20270101T022227Z",
+  "generated_at": "2027-01-01T03:09:33Z",
+  "checked_at": "2027-01-01T03:09:33Z",
+  "version_id": "20270101T030933Z",
   "timezone": "Asia/Seoul",
   "news_initial_count": 5,
   "economy": {
@@ -369,7 +369,7 @@
             "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
             "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327",
             "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327",
-            "relay_url": null,
+            "relay_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5",
             "source": "연합인포맥스",
             "published_at": "2026-12-07T12:20:00+09:00",
             "source_id": "forecast-kr-verified-link",
@@ -583,33 +583,6 @@
   "news": {
     "economy": [
       {
-        "id": "d5c30a5177ce5fee84c6",
-        "title": "[2027년 中 GDP 성장률] ‘4.4%’로 둔화 전망… 무역 장벽·내수 부진 이중고에 정책 수위 주목",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW96dThZcGZpVFdTREs5dFF2UWowVUQwb0dxWUxCeWhiVmFUSXc4T2RybGJ3ZDJEeEI3akJGRkFRRW0tWDZwOHVmVFBZT0YzeFhKVTZvZ1VMTGxmbXNNZHdPbjVYTWhJRTZTR251b1Y4UWpoQVg4X3Q4NDRuckFlMg?oc=5",
-        "source": "글로벌이코노믹",
-        "publisher_url": "https://www.g-enews.com",
-        "source_id": "google-economy-ko",
-        "author": null,
-        "published_at": "2026-12-31T20:25:00Z",
-        "summary": "[2027년 中 GDP 성장률] ‘4.4%’로 둔화 전망… 무역 장벽·내수 부진 이중고에 정책 수위 주목 글로벌이코노믹",
-        "image_url": null,
-        "category": "경제지표",
-        "official": false,
-        "score": 21,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW96dThZcGZpVFdTREs5dFF2UWowVUQwb0dxWUxCeWhiVmFUSXc4T2RybGJ3ZDJEeEI3akJGRkFRRW0tWDZwOHVmVFBZT0YzeFhKVTZvZ1VMTGxmbXNNZHdPbjVYTWhJRTZTR251b1Y4UWpoQVg4X3Q4NDRuckFlMg?oc=5",
-        "via_google_news": true,
-        "rank": 93,
-        "rank_breakdown": {
-          "freshness": 40,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "release",
-        "top_eligible": true
-      },
-      {
         "id": "2a956102c06f76d7402a",
         "title": "\"美 기준금리, 올해 두차례 추가 인상…1분기 말 4.75% 전망\"",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jRFJBU1ZqcGtkTnJDR1lTTFVic1I0SUhvOTRRSUxRWWx3ZEtybFk2Y0wtdndEM29iMThQR2xVSDN1T0FFZGtTdGJ6QWFMelB1LWZFOFNheTMzNUJxbTZwRXc1R3pvQ0tWOEMzamhDZ3Q?oc=5",
@@ -634,6 +607,33 @@
           "source": 8
         },
         "rank_reason": "outlook",
+        "top_eligible": true
+      },
+      {
+        "id": "d5c30a5177ce5fee84c6",
+        "title": "[2027년 中 GDP 성장률] ‘4.4%’로 둔화 전망… 무역 장벽·내수 부진 이중고에 정책 수위 주목",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW96dThZcGZpVFdTREs5dFF2UWowVUQwb0dxWUxCeWhiVmFUSXc4T2RybGJ3ZDJEeEI3akJGRkFRRW0tWDZwOHVmVFBZT0YzeFhKVTZvZ1VMTGxmbXNNZHdPbjVYTWhJRTZTR251b1Y4UWpoQVg4X3Q4NDRuckFlMg?oc=5",
+        "source": "글로벌이코노믹",
+        "publisher_url": "https://www.g-enews.com",
+        "source_id": "google-economy-ko",
+        "author": null,
+        "published_at": "2026-12-31T20:25:00Z",
+        "summary": "[2027년 中 GDP 성장률] ‘4.4%’로 둔화 전망… 무역 장벽·내수 부진 이중고에 정책 수위 주목 글로벌이코노믹",
+        "image_url": null,
+        "category": "경제지표",
+        "official": false,
+        "score": 21,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW96dThZcGZpVFdTREs5dFF2UWowVUQwb0dxWUxCeWhiVmFUSXc4T2RybGJ3ZDJEeEI3akJGRkFRRW0tWDZwOHVmVFBZT0YzeFhKVTZvZ1VMTGxmbXNNZHdPbjVYTWhJRTZTR251b1Y4UWpoQVg4X3Q4NDRuckFlMg?oc=5",
+        "via_google_news": true,
+        "rank": 88,
+        "rank_breakdown": {
+          "freshness": 35,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "release",
         "top_eligible": true
       },
       {
@@ -1496,33 +1496,6 @@
         "top_eligible": true
       },
       {
-        "id": "a7846b2f8ce263db9cc8",
-        "title": "Texans vs Packers: Houston Has Chance to Get Impressive Road Win in Week 17",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY215eXgwZk9UTkh2QURtZndJRUZObUxOZTBfQXNvVWNWaEFhZjF6bURoeFNEYUllS3NEd0w1cDVNSk5QVUZYQk84SV81dXJJMUdoUi15OUNCdHJBUTJQNUtfS2JuTTJfb3dQMjZYQXdLWW45LXBPVnFlcHBsWi1ZNzRiQUEyZ2ZpUktSVy1R?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-31T14:45:00Z",
-        "summary": "Texans vs Packers: Houston Has Chance to Get Impressive Road Win in Week 17 Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY215eXgwZk9UTkh2QURtZndJRUZObUxOZTBfQXNvVWNWaEFhZjF6bURoeFNEYUllS3NEd0w1cDVNSk5QVUZYQk84SV81dXJJMUdoUi15OUNCdHJBUTJQNUtfS2JuTTJfb3dQMjZYQXdLWW45LXBPVnFlcHBsWi1ZNzRiQUEyZ2ZpUktSVy1R?oc=5",
-        "via_google_news": true,
-        "rank": 88,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 30,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "result",
-        "top_eligible": true
-      },
-      {
         "id": "45b8aefc7a0abc6cc766",
         "title": "Packers don't know whether they'll remain in playoff hunt when they host Texans on Monday night",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSFdSX2cyMTV6QW9Ic2p0RHZ5R19UZlNmN19Sdjc5QlJQMmttQkZTbU5Kd2wtTnN0WWNTOUxqR3FOazcxSFFWLXB6blhBWnRuNEFEVEVPZ0k1SlVEckRMbHdrNnVxTmk4ZXRhNjdabDl0M1RYdUtaZjVQMXhCSlYtMHdtX25VNVRucGVKUkNtSVBMZk1scmdPMlFjU3I2aUk2czRLUzNVUGVZZFI0TWpZWnpYUjlKamVTVVJ1aEdGR05LWFVodzVvQThPTkZWSFItX2hPZkRESnF1eHMwTk9TOF9UZFJ4SkVFZHJEc1BkMlc3VzItOGc?oc=5",
@@ -1550,6 +1523,33 @@
         "top_eligible": true
       },
       {
+        "id": "a7846b2f8ce263db9cc8",
+        "title": "Texans vs Packers: Houston Has Chance to Get Impressive Road Win in Week 17",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY215eXgwZk9UTkh2QURtZndJRUZObUxOZTBfQXNvVWNWaEFhZjF6bURoeFNEYUllS3NEd0w1cDVNSk5QVUZYQk84SV81dXJJMUdoUi15OUNCdHJBUTJQNUtfS2JuTTJfb3dQMjZYQXdLWW45LXBPVnFlcHBsWi1ZNzRiQUEyZ2ZpUktSVy1R?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-31T14:45:00Z",
+        "summary": "Texans vs Packers: Houston Has Chance to Get Impressive Road Win in Week 17 Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY215eXgwZk9UTkh2QURtZndJRUZObUxOZTBfQXNvVWNWaEFhZjF6bURoeFNEYUllS3NEd0w1cDVNSk5QVUZYQk84SV81dXJJMUdoUi15OUNCdHJBUTJQNUtfS2JuTTJfb3dQMjZYQXdLWW45LXBPVnFlcHBsWi1ZNzRiQUEyZ2ZpUktSVy1R?oc=5",
+        "via_google_news": true,
+        "rank": 83,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 30,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "result",
+        "top_eligible": true
+      },
+      {
         "id": "802dc7b634742f8bc77c",
         "title": "Houston Texans Transactions (12-30-2026)",
         "url": "https://www.houstontexans.com/news/houston-texans-transactions-12-30-2026",
@@ -1571,33 +1571,6 @@
         },
         "rank_reason": "roster",
         "top_eligible": true
-      },
-      {
-        "id": "b7efcc90b6969dfd0088",
-        "title": "Texans’ 7-round 2027 NFL Draft according to PFF mock draft simulator after playoff elimination",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGktOF8xTzExZ2JYaWxjSzJPSEZ2WUJ5UnR6Qm5uREthS1NCRTdsTEYzcnhDamFSNVFzOFRCUGVyNUVPR1hlMElfaDl5M01XQmxvcWYwVnppSG5sSXJ1bnFxWG1ZNEFNM2lsQWpnLTZsYngxc1lxclJDU3BRbnRQOWVLMkVwR2doNDJ0SFl4UWNqd0FCQk1ra0hfMkc0OUtBRUxmblZYdnd0WXYxdlZUamRHakZQSDlOSHRBbXgxVDJoYXFJUjAw?oc=5",
-        "source": "ClutchPoints",
-        "publisher_url": "https://clutchpoints.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-31T14:22:31Z",
-        "summary": "Texans’ 7-round 2027 NFL Draft according to PFF mock draft simulator after playoff elimination ClutchPoints",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGktOF8xTzExZ2JYaWxjSzJPSEZ2WUJ5UnR6Qm5uREthS1NCRTdsTEYzcnhDamFSNVFzOFRCUGVyNUVPR1hlMElfaDl5M01XQmxvcWYwVnppSG5sSXJ1bnFxWG1ZNEFNM2lsQWpnLTZsYngxc1lxclJDU3BRbnRQOWVLMkVwR2doNDJ0SFl4UWNqd0FCQk1ra0hfMkc0OUtBRUxmblZYdnd0WXYxdlZUamRHakZQSDlOSHRBbXgxVDJoYXFJUjAw?oc=5",
-        "via_google_news": true,
-        "rank": 80,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 22,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "analysis",
-        "top_eligible": false
       },
       {
         "id": "135b3d2bd2455680be05",
@@ -1651,6 +1624,33 @@
           "source": 6
         },
         "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "b7efcc90b6969dfd0088",
+        "title": "Texans’ 7-round 2027 NFL Draft according to PFF mock draft simulator after playoff elimination",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGktOF8xTzExZ2JYaWxjSzJPSEZ2WUJ5UnR6Qm5uREthS1NCRTdsTEYzcnhDamFSNVFzOFRCUGVyNUVPR1hlMElfaDl5M01XQmxvcWYwVnppSG5sSXJ1bnFxWG1ZNEFNM2lsQWpnLTZsYngxc1lxclJDU3BRbnRQOWVLMkVwR2doNDJ0SFl4UWNqd0FCQk1ra0hfMkc0OUtBRUxmblZYdnd0WXYxdlZUamRHakZQSDlOSHRBbXgxVDJoYXFJUjAw?oc=5",
+        "source": "ClutchPoints",
+        "publisher_url": "https://clutchpoints.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-31T14:22:31Z",
+        "summary": "Texans’ 7-round 2027 NFL Draft according to PFF mock draft simulator after playoff elimination ClutchPoints",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGktOF8xTzExZ2JYaWxjSzJPSEZ2WUJ5UnR6Qm5uREthS1NCRTdsTEYzcnhDamFSNVFzOFRCUGVyNUVPR1hlMElfaDl5M01XQmxvcWYwVnppSG5sSXJ1bnFxWG1ZNEFNM2lsQWpnLTZsYngxc1lxclJDU3BRbnRQOWVLMkVwR2doNDJ0SFl4UWNqd0FCQk1ra0hfMkc0OUtBRUxmblZYdnd0WXYxdlZUamRHakZQSDlOSHRBbXgxVDJoYXFJUjAw?oc=5",
+        "via_google_news": true,
+        "rank": 75,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 22,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "analysis",
         "top_eligible": false
       },
       {
@@ -1897,60 +1897,6 @@
         "top_eligible": false
       },
       {
-        "id": "ce7b2c6fdde2beb835fd",
-        "title": "How Texans, Jets can turn the page in 2027",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGNMMkJvU21YOTVCNm9saXJ5ZXFlMDlqc0UwcFFjenMtbDlXUzNJT3cyTGJkcWFiN3BBX29PQmZ1b0NCUVJZTXZRT2w1Z2tiN1ZCTG1tSWRtYmtOZWMwV0ptaW5xMERKandJT0FVSlhkNGplRlZnTFFDb0dvelE0dDBHM1I5dmlIT25CRDFjVlJuTzFpRHMwU0NiemtUVTBkdjFpWUQzXzhiOW1sdzlJ?oc=5",
-        "source": "NBC Sports",
-        "publisher_url": "https://www.nbcsports.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-31T14:45:06Z",
-        "summary": "How Texans, Jets can turn the page in 2027 NBC Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 20,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGNMMkJvU21YOTVCNm9saXJ5ZXFlMDlqc0UwcFFjenMtbDlXUzNJT3cyTGJkcWFiN3BBX29PQmZ1b0NCUVJZTXZRT2w1Z2tiN1ZCTG1tSWRtYmtOZWMwV0ptaW5xMERKandJT0FVSlhkNGplRlZnTFFDb0dvelE0dDBHM1I5dmlIT25CRDFjVlJuTzFpRHMwU0NiemtUVTBkdjFpWUQzXzhiOW1sdzlJ?oc=5",
-        "via_google_news": true,
-        "rank": 72,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 6
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "0197aa24e2b0465b06f4",
-        "title": "HOUSTON TEXANS DE WILL ANDERSON JR. AND CB DEREK STINGLEY JR. NAMED TO 2027 PRO BOWL",
-        "url": "https://www.houstontexans.com/news/houston-texans-de-will-anderson-jr-and-cb-derek-stingley-jr-named-to-2027-pro-bowl",
-        "source": "Houston Texans",
-        "publisher_url": "https://www.houstontexans.com",
-        "source_id": "google-texans-official",
-        "author": null,
-        "published_at": "2026-12-31T03:04:45Z",
-        "summary": "HOUSTON TEXANS DE WILL ANDERSON JR. AND CB DEREK STINGLEY JR. NAMED TO 2027 PRO BOWL Houston Texans",
-        "image_url": null,
-        "category": "구단 공식",
-        "official": true,
-        "score": 30,
-        "original_url": "https://www.houstontexans.com/news/houston-texans-de-will-anderson-jr-and-cb-derek-stingley-jr-named-to-2027-pro-bowl",
-        "relay_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3AxUVdwNU0zMHVudU1abHFNMGw5Q1hIRXE2VjNsaW1MTC1hMU1kZnhIcTZwT1dRRWxmenBCU0RobHJsVGpwanNJM09FXzRWVmEtaUZaNUlILXd1T0h3VEpUMWhXc29SenR2VDRoVFlPcE1LeFBUbTBrVHBiTnZZbVhtMFlMVFdKdmFpdFhmeFJJZTB0bS1NSDVFVFVRVDhtYVV0QTBzdnNYbXRNRWlGOHFiSEszUFVD?oc=5",
-        "via_google_news": false,
-        "rank": 71,
-        "rank_breakdown": {
-          "freshness": 30,
-          "importance": 11,
-          "relevance": 20,
-          "source": 10
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
         "id": "7fdc7d63936db3e88fa3",
         "title": "Houston Texans' Will Anderson Jr. and Derek Stingley selected for the 2027 Pro Bowl in Los Angeles",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUYxYlFRaTBiVWNzYV9vRXRJbXZFaWh5Q0pQalBnTkQyNEhrSUk2by1nY1VDSlljUWgxYUItVXU2NXl5YWk5MnBiMDlIV2JwcnRhUUxNbjctM2UzelBRX1dkeXd1Q2p0eFpNbElQQTZZb2ZtWWJZUU9MdlhZeTB1aUVDdXpONDdLU3lGTGh3d1Zybk1VUGFWeWNtQXFmNFAzRnJoWFR2cmZUaDBMUkVyZ2g4VEx0dw?oc=5",
@@ -2020,33 +1966,6 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1pyQW1ySDFQbU1XTnBlS0hLVUdPTW5PeGF3WWg0TzZJdU13M1JycF9IclY2QjBIcnpvNmdwNDJOVy1jWmxDSGQyYXBXUDNPRDBjVHl0S2s0T0tMN05XYmM3TEcwTEx3Zng0b0pRaXdFUVRrYlNFb3RZc2VaamtHNGJ3?oc=5",
-        "via_google_news": true,
-        "rank": 69,
-        "rank_breakdown": {
-          "freshness": 35,
-          "importance": 11,
-          "relevance": 20,
-          "source": 3
-        },
-        "rank_reason": "general",
-        "top_eligible": false
-      },
-      {
-        "id": "019f4d78244257331cf3",
-        "title": "How a Win or Loss at Green Bay Moves the Texans in the 2027 NFL Draft Order",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUpIRHJWazFHTFJyWFpIX1JRVUNtZ0NkV3h6ZkVVQTVfUm14Y2k4U0hEVlpnQUZ5Y09PalRnRTJJWmpweHI0bm9xSTdFUlQwR3F3MGIwbm1uYmV2b3VQZk12Z2VSLXZmWm9rdTNSQnJ3S0JVUjNWR1N4V3loMGJzMDV2OA?oc=5",
-        "source": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "source_id": "google-texans",
-        "author": null,
-        "published_at": "2026-12-31T15:05:39Z",
-        "summary": "How a Win or Loss at Green Bay Moves the Texans in the 2027 NFL Draft Order Yahoo Sports",
-        "image_url": null,
-        "category": "Texans",
-        "official": false,
-        "score": 24,
-        "original_url": null,
-        "relay_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUpIRHJWazFHTFJyWFpIX1JRVUNtZ0NkV3h6ZkVVQTVfUm14Y2k4U0hEVlpnQUZ5Y09PalRnRTJJWmpweHI0bm9xSTdFUlQwR3F3MGIwbm1uYmV2b3VQZk12Z2VSLXZmWm9rdTNSQnJ3S0JVUjNWR1N4V3loMGJzMDV2OA?oc=5",
         "via_google_news": true,
         "rank": 69,
         "rank_breakdown": {
@@ -2194,6 +2113,33 @@
         "top_eligible": false
       },
       {
+        "id": "ce7b2c6fdde2beb835fd",
+        "title": "How Texans, Jets can turn the page in 2027",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGNMMkJvU21YOTVCNm9saXJ5ZXFlMDlqc0UwcFFjenMtbDlXUzNJT3cyTGJkcWFiN3BBX29PQmZ1b0NCUVJZTXZRT2w1Z2tiN1ZCTG1tSWRtYmtOZWMwV0ptaW5xMERKandJT0FVSlhkNGplRlZnTFFDb0dvelE0dDBHM1I5dmlIT25CRDFjVlJuTzFpRHMwU0NiemtUVTBkdjFpWUQzXzhiOW1sdzlJ?oc=5",
+        "source": "NBC Sports",
+        "publisher_url": "https://www.nbcsports.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-31T14:45:06Z",
+        "summary": "How Texans, Jets can turn the page in 2027 NBC Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGNMMkJvU21YOTVCNm9saXJ5ZXFlMDlqc0UwcFFjenMtbDlXUzNJT3cyTGJkcWFiN3BBX29PQmZ1b0NCUVJZTXZRT2w1Z2tiN1ZCTG1tSWRtYmtOZWMwV0ptaW5xMERKandJT0FVSlhkNGplRlZnTFFDb0dvelE0dDBHM1I5dmlIT25CRDFjVlJuTzFpRHMwU0NiemtUVTBkdjFpWUQzXzhiOW1sdzlJ?oc=5",
+        "via_google_news": true,
+        "rank": 67,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 6
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
         "id": "050a4e77bab5f0dadc42",
         "title": "DeMeco Ryans sees Marvin Harrison Jr. as 'important piece' of Texans' new-look offense",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNUVZTmM2OTkxNWRxZENPNkVwTU4wRVpNcVVaZ3M2TDA4X3NSVVVHYXhkOUY3Um4ycW1DNl9sS0ltNmpMN2h4MnNMeHZheDJNRXlxN01tUHo4blpUS3pza3h0R3JjNnYtUzN4ZVBYVDBKQVVfa09pSWxiTmhjczljcWhuNGFPbzJYOUVCaEMzS2ExWWhZekJvY0FRenpyMFROdTdTZkg0YS1EUnNrc0p3UVpkcW9BdnlWX1UwcUZra0R0S2RlMTFiclJxNmdYUU5EUV8yNHRLbXdsU196MW1jR3Z4TlJDVWJBZUotYXN2b1pWQkFOeHFfbw?oc=5",
@@ -2236,6 +2182,33 @@
         "score": 20,
         "original_url": null,
         "relay_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHU5aDl0OHE2NlJERW1sb0c0Ti1FOXNOZzRYLXAzb1h4c2c5ajlSM1cwWE51aURtdU1xOWEwRFRrN1AyYjB0eVhEU1FZTjJkejMtbkhiZUZHRTlBNi14WlFvc1NFWldLTkZ3U3htOFFlekw3SzFjVWdaQ1dicE9XQW9uekQ3REJoRy1Zck8zUklWN0E?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
+      },
+      {
+        "id": "019f4d78244257331cf3",
+        "title": "How a Win or Loss at Green Bay Moves the Texans in the 2027 NFL Draft Order",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUpIRHJWazFHTFJyWFpIX1JRVUNtZ0NkV3h6ZkVVQTVfUm14Y2k4U0hEVlpnQUZ5Y09PalRnRTJJWmpweHI0bm9xSTdFUlQwR3F3MGIwbm1uYmV2b3VQZk12Z2VSLXZmWm9rdTNSQnJ3S0JVUjNWR1N4V3loMGJzMDV2OA?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-31T15:05:39Z",
+        "summary": "How a Win or Loss at Green Bay Moves the Texans in the 2027 NFL Draft Order Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 24,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUpIRHJWazFHTFJyWFpIX1JRVUNtZ0NkV3h6ZkVVQTVfUm14Y2k4U0hEVlpnQUZ5Y09PalRnRTJJWmpweHI0bm9xSTdFUlQwR3F3MGIwbm1uYmV2b3VQZk12Z2VSLXZmWm9rdTNSQnJ3S0JVUjNWR1N4V3loMGJzMDV2OA?oc=5",
         "via_google_news": true,
         "rank": 64,
         "rank_breakdown": {
@@ -2300,6 +2273,33 @@
         },
         "rank_reason": "general",
         "top_eligible": false
+      },
+      {
+        "id": "5d76814330f552779705",
+        "title": "Here's What Should Scare the Texans About the Packers",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3RZWHZsMEpKRm54bGUtQVVMWmxudFhJVldid3JTX2xvYlEtenYyMzNNOW54dURHMjJ0anBVVy1LQ0FtOGlPQlNvVFZaTkRpSGQ3QUU3WGE4V0taQ1ZyMEk5VnBNY2thWVFBZWxzMkN2eW5ZUkVTa1ZTdlgxNFp3d0FTRThHZw?oc=5",
+        "source": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "source_id": "google-texans",
+        "author": null,
+        "published_at": "2026-12-31T11:34:33Z",
+        "summary": "Here's What Should Scare the Texans About the Packers Yahoo Sports",
+        "image_url": null,
+        "category": "Texans",
+        "official": false,
+        "score": 20,
+        "original_url": null,
+        "relay_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3RZWHZsMEpKRm54bGUtQVVMWmxudFhJVldid3JTX2xvYlEtenYyMzNNOW54dURHMjJ0anBVVy1LQ0FtOGlPQlNvVFZaTkRpSGQ3QUU3WGE4V0taQ1ZyMEk5VnBNY2thWVFBZWxzMkN2eW5ZUkVTa1ZTdlgxNFp3d0FTRThHZw?oc=5",
+        "via_google_news": true,
+        "rank": 64,
+        "rank_breakdown": {
+          "freshness": 30,
+          "importance": 11,
+          "relevance": 20,
+          "source": 3
+        },
+        "rank_reason": "general",
+        "top_eligible": false
       }
     ]
   },
@@ -2307,140 +2307,140 @@
     {
       "id": "bok-policy",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
-      "duration_ms": 2695,
+      "checked_at": "2027-01-01T03:09:33Z",
+      "duration_ms": 2952,
       "message": null
     },
     {
       "id": "fed-policy",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
-      "duration_ms": 365,
+      "checked_at": "2027-01-01T03:09:33Z",
+      "duration_ms": 355,
       "message": null
     },
     {
       "id": "nflverse-texans",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
-      "duration_ms": 341,
+      "checked_at": "2027-01-01T03:09:33Z",
+      "duration_ms": 408,
       "message": null
     },
     {
       "id": "forecast-kr-official",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-kr-infomax",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-yonhap",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 120,
       "message": null
     },
     {
       "id": "forecast-kr-polls",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 20,
       "message": null
     },
     {
       "id": "forecast-kr-analysis",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 17,
       "message": null
     },
     {
       "id": "forecast-us-official",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 1,
       "message": null
     },
     {
       "id": "forecast-us-polls",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 30,
       "message": null
     },
     {
       "id": "forecast-us-analysis",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 43,
       "message": null
     },
     {
       "id": "bok-monetary",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "bok-statistics",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "fed-monetary",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 15,
       "message": null
     },
     {
       "id": "yonhap-economy",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 12,
       "message": null
     },
     {
       "id": "google-economy-ko",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-economy-us",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "houston-texans-news",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 4,
       "message": null
     },
     {
       "id": "google-texans-official",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 100,
       "message": null
     },
     {
       "id": "google-texans",
       "ok": true,
-      "checked_at": "2027-01-01T02:22:27Z",
+      "checked_at": "2027-01-01T03:09:33Z",
       "item_count": 94,
       "message": null
     }
